@@ -418,6 +418,304 @@
     "status": "active"
   },
   {
+    "id": "epic-luftrausers-3305b04d0f",
+    "title": "Epic 免费游戏: Luftrausers",
+    "category": "games",
+    "source_url": "https://store.epicgames.com/zh-CN/free-games",
+    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-01",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Games Store 限时免费 | 2026-11-27 ~ 2026-12-01",
+    "tags": [],
+    "discovered_at": "2026-11-24T13:18:45.211656+08:00",
+    "last_seen": "2026-11-24",
+    "status": "active"
+  },
+  {
+    "id": "epic-rpg-c1ff81e3f3",
+    "title": "Epic 免费游戏: 火之石 – 放置点击英雄RPG",
+    "category": "games",
+    "source_url": "https://store.epicgames.com/zh-CN/free-games",
+    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
+    "start_date": "2026-11-26",
+    "end_date": "2026-12-03",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Games Store 限时免费 | 2026-11-26 ~ 2026-12-03",
+    "tags": [],
+    "discovered_at": "2026-11-24T13:18:45.211565+08:00",
+    "last_seen": "2026-11-24",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-bread-fred-5734a727d4",
+    "title": "[Epic Game Store] Bread & Fred（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/bread-and-fred/info/",
+    "claim_url": "https://isthereanydeal.com/game/bread-and-fred/info/",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Bread & Fred",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-kick-the-pinata-8926f71111",
+    "title": "[itch.io] Kick The Pinata（限免）",
+    "category": "games",
+    "source_url": "https://eduardscarpato.itch.io/kick-the-pinata",
+    "claim_url": "https://eduardscarpato.itch.io/kick-the-pinata",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Kick The Pinata",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-hamburger-hill-c71b8cbdfd",
+    "title": "[itch.io] Hamburger Hill（限免）",
+    "category": "games",
+    "source_url": "https://weswaregames.itch.io/hamburger-hill",
+    "claim_url": "https://weswaregames.itch.io/hamburger-hill",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Hamburger Hill",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-repurpose-ab34aa7eff",
+    "title": "[itch.io] Repurpose（限免）",
+    "category": "games",
+    "source_url": "https://residentrabbit.itch.io/repurpose",
+    "claim_url": "https://residentrabbit.itch.io/repurpose",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Repurpose",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-riftborne-3cc4d95136",
+    "title": "[itch.io] Riftborne（限免）",
+    "category": "games",
+    "source_url": "https://riftborne.itch.io/riftborne",
+    "claim_url": "https://riftborne.itch.io/riftborne",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Riftborne",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-doe-44c99e8ab9",
+    "title": "[itch.io] Doe（限免）",
+    "category": "games",
+    "source_url": "https://hofstudios.itch.io/doe",
+    "claim_url": "https://hofstudios.itch.io/doe",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Doe",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-pieces-of-me-d72a5d723b",
+    "title": "[itch.io] Pieces Of Me（限免）",
+    "category": "games",
+    "source_url": "https://emika-games.itch.io/pieces-of-me",
+    "claim_url": "https://emika-games.itch.io/pieces-of-me",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Pieces Of Me",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-hypnospace-outlaw-4721145d35",
+    "title": "[itch.io] Hypnospace Outlaw（限免）",
+    "category": "games",
+    "source_url": "https://jay-tholen.itch.io/hypnospace-outlaw",
+    "claim_url": "https://jay-tholen.itch.io/hypnospace-outlaw",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Hypnospace Outlaw",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-prerolled-b70aad0c31",
+    "title": "[itch.io] Prerolled（限免）",
+    "category": "games",
+    "source_url": "https://red-sauce.itch.io/prerolled",
+    "claim_url": "https://red-sauce.itch.io/prerolled",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Prerolled",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-solitomb-571db9048f",
+    "title": "[itch.io] Solitomb（限免）",
+    "category": "games",
+    "source_url": "https://krajzeg.itch.io/solitomb",
+    "claim_url": "https://krajzeg.itch.io/solitomb",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Solitomb",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-detective-beebo-night-2e9ec3f1f7",
+    "title": "[itch.io] Detective Beebo Night At The Mansion（限免）",
+    "category": "games",
+    "source_url": "https://bwobbers.itch.io/detective-beebo-night-at-the-mansion",
+    "claim_url": "https://bwobbers.itch.io/detective-beebo-night-at-the-mansion",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Detective Beebo Night At The Mansion",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-1001-vies-d6616142a0",
+    "title": "[itch.io] 1001 Vies（限免）",
+    "category": "games",
+    "source_url": "https://bimicerika.itch.io/1001-vies",
+    "claim_url": "https://bimicerika.itch.io/1001-vies",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: 1001 Vies",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-arcade-spirits-the-ne-c1337026de",
+    "title": "[itch.io] Arcade Spirits The New Challengers（限免）",
+    "category": "games",
+    "source_url": "https://fictionfactorygames.itch.io/arcade-spirits-the-new-challengers",
+    "claim_url": "https://fictionfactorygames.itch.io/arcade-spirits-the-new-challengers",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Arcade Spirits The New Challengers",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-mesmalie-e975f8b97e",
+    "title": "[itch.io] Mesmalie（限免）",
+    "category": "games",
+    "source_url": "https://orbitaldot.itch.io/mesmalie",
+    "claim_url": "https://orbitaldot.itch.io/mesmalie",
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-06",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Mesmalie",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "status": "active"
+  },
+  {
     "id": "epic-terrascape-f2be507133",
     "title": "Epic 免费游戏: TerraScape",
     "category": "games",
@@ -565,38 +863,6 @@
     ],
     "discovered_at": "2026-11-18T00:00:00.000000+08:00",
     "last_seen": "2026-11-18",
-    "status": "active"
-  },
-  {
-    "id": "epic-luftrausers-3305b04d0f",
-    "title": "Epic 免费游戏: Luftrausers",
-    "category": "games",
-    "source_url": "https://store.epicgames.com/zh-CN/free-games",
-    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
-    "start_date": "2026-11-27",
-    "end_date": "2026-12-01",
-    "value": "",
-    "requirements": [],
-    "description": "Epic Games Store 限时免费 | 2026-11-27 ~ 2026-12-01",
-    "tags": [],
-    "discovered_at": "2026-11-24T13:18:45.211656+08:00",
-    "last_seen": "2026-11-24",
-    "status": "active"
-  },
-  {
-    "id": "epic-rpg-c1ff81e3f3",
-    "title": "Epic 免费游戏: 火之石 – 放置点击英雄RPG",
-    "category": "games",
-    "source_url": "https://store.epicgames.com/zh-CN/free-games",
-    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
-    "start_date": "2026-11-26",
-    "end_date": "2026-12-03",
-    "value": "",
-    "requirements": [],
-    "description": "Epic Games Store 限时免费 | 2026-11-26 ~ 2026-12-03",
-    "tags": [],
-    "discovered_at": "2026-11-24T13:18:45.211565+08:00",
-    "last_seen": "2026-11-24",
     "status": "active"
   },
   {
