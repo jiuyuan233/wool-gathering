@@ -26,6 +26,7 @@
 | 工具 | 简介 |
 |------|------|
 | [yetone/magpie](https://github.com/yetone/magpie) ⭐42.3k | 本地 LLM 网关（MIT 开源）：把 Claude/ChatGPT/Copilot/GLM/Kimi 等订阅套餐与 API Key 池化，任何 Agent（Claude Code/Codex/Gemini CLI 等）都能调用池内任意模型，额度用完自动切换下一个；支持 macOS/Windows/Linux/Docker |
+| [XDTrees/dsh-xdpool](https://github.com/XDTrees/dsh-xdpool) ⭐639 | 把能白嫖的模型额度接进同一个池：76 家免费额度聚合、WorkBuddy 多账号自动容错、十四家扫码登录、用量看板、模型路由、本地 OpenAI 网关 |
 
 ### 云服务 / SaaS 免费层
 
@@ -62,6 +63,15 @@
 
 ---
 
+## 🤝 友情推广 · 同类聚合项目
+
+> 与本站定位相同或互补的自动聚合项目，互相推广、共同收录羊毛生态。
+
+| 项目 | 简介 |
+|------|------|
+| [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) ⭐3.2k | 白嫖与资讯资源聚合雷达：100+ 源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 |
+| [luobinger/PerkRadar](https://github.com/luobinger/PerkRadar) ⭐555 | 自托管优惠聚合器：每 2 小时抓取 freebies / 限时优惠 / 折扣，带源状态跟踪、过期处理与个人书签 |
+| [buguoshixc/ai-deals-aggregator](https://github.com/buguoshixc/ai-deals-aggregator) | AI 大模型优惠聚合：新用户免费额度 / 免费模型 / 学生教师折扣与限时促销，GitHub Actions 每日两次采集后发布到 Pages（与本站 ai 板块同类） |
 
 ---
 
