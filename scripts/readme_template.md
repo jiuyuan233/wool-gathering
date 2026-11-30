@@ -27,6 +27,7 @@
 |------|------|
 | [yetone/magpie](https://github.com/yetone/magpie) ⭐42.3k | 本地 LLM 网关（MIT 开源）：把 Claude/ChatGPT/Copilot/GLM/Kimi 等订阅套餐与 API Key 池化，任何 Agent（Claude Code/Codex/Gemini CLI 等）都能调用池内任意模型，额度用完自动切换下一个；支持 macOS/Windows/Linux/Docker |
 | [XDTrees/dsh-xdpool](https://github.com/XDTrees/dsh-xdpool) ⭐639 | 把能白嫖的模型额度接进同一个池：76 家免费额度聚合、WorkBuddy 多账号自动容错、十四家扫码登录、用量看板、模型路由、本地 OpenAI 网关 |
+| [ctxinf/freetier-rotate-middleware](https://github.com/ctxinf/freetier-rotate-middleware) ⭐3 | 个人免费额度聚合 AI 网关：火山引擎 / 英伟达 / Gemini 等免费 API 聚合在一起，自动切换使用 |
 
 ### 云服务 / SaaS 免费层
 
@@ -47,7 +48,12 @@
 | 项目 | 简介 |
 |------|------|
 | [eikowagenknecht/lootscraper](https://github.com/eikowagenknecht/lootscraper) ⭐320 | 免费 game/loot offers 的 RSS feeds（Steam/Epic/GOG/itchio） |
-| [DoSpamu/free-games-claimer](https://github.com/DoSpamu/free-games-claimer) | 自动领取 Epic/Prime/GOG/Steam 免费游戏 |
+| [vogler/free-games-claimer](https://github.com/vogler/free-games-claimer) ⭐4.3k | 自动领取 Epic / Amazon Prime / GOG / Steam 免费游戏与 DLC，支持容器化部署 |
+| [Revadike/epicgames-freebies-claimer](https://github.com/Revadike/epicgames-freebies-claimer) ⭐2.2k | Epic 免费游戏一键领取（经典老牌项目） |
+| [claabs/epicgames-freegames-node](https://github.com/claabs/epicgames-freegames-node) ⭐1.9k | Epic 自动登录领取免费游戏，支持邮件 / Discord 通知 |
+| [QIN2DIM/epic-awesome-gamer](https://github.com/QIN2DIM/epic-awesome-gamer) ⭐1.1k | 优雅地领取 Epic 周免游戏与月度会员内容 |
+| [Ronchy2000/epic-freebies-helper](https://github.com/Ronchy2000/epic-freebies-helper) ⭐273 | GitHub Actions 自动领取 Epic 每周免费游戏 |
+| [thinakaranmanokaran/free_epic_games](https://github.com/thinakaranmanokaran/free_epic_games) ⭐59 | Epic 限免游戏跟踪与展示工具 |
 
 ### 自托管开源软件
 
@@ -72,6 +78,22 @@
 | [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) ⭐3.2k | 白嫖与资讯资源聚合雷达：100+ 源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 |
 | [luobinger/PerkRadar](https://github.com/luobinger/PerkRadar) ⭐555 | 自托管优惠聚合器：每 2 小时抓取 freebies / 限时优惠 / 折扣，带源状态跟踪、过期处理与个人书签 |
 | [buguoshixc/ai-deals-aggregator](https://github.com/buguoshixc/ai-deals-aggregator) | AI 大模型优惠聚合：新用户免费额度 / 免费模型 / 学生教师折扣与限时促销，GitHub Actions 每日两次采集后发布到 Pages（与本站 ai 板块同类） |
+| [justjavac/free-models](https://github.com/justjavac/free-models) ⭐33 | 只收录免费额度的 LLM 中转站 / 聚合网关：注册赠送、每日签到、部分模型免费、无限免费 |
+| [sanbeitixigua123/token-free](https://github.com/sanbeitixigua123/token-free) ⭐1 | AI 大模型免费额度每日聚合站 |
+| [CuisTreX/coding-wool-nav](https://github.com/CuisTreX/coding-wool-nav) ⭐1 | 编程羊毛导航：AI 编程工具 Coding Plan / 免费额度聚合，查询更新、统计图表与方案对比 |
+
+### 羊毛自动化脚本
+
+> 青龙面板 / AutoJS 等定时任务脚本生态：自动签到、领券、抽奖与限免推送。
+
+| 项目 | 简介 |
+|------|------|
+| [linbailo/zyqinglong](https://github.com/linbailo/zyqinglong) ⭐1.9k | 青龙面板薅羊毛脚本自用库：滴滴领券/签到、美团、饿了么、得物、顺丰等 |
+| [TonyJiangWJ/Unify-Sign](https://github.com/TonyJiangWJ/Unify-Sign) ⭐728 | 聚合签到 AutoJS 脚本，多 App 签到统一管理 |
+| [rongchenlin/BiliBili-Lucky-Draw](https://github.com/rongchenlin/BiliBili-Lucky-Draw) ⭐546 | B 站抽奖自动转发 / 关注脚本，自动参与 Up 主抽奖活动 |
+| [shidahuilang/QL-](https://github.com/shidahuilang/QL-) ⭐466 | 青龙面板一键搭建 + 京东羊毛脚本依赖拉库，傻瓜式部署 |
+| [lucienyida/yida](https://github.com/lucienyida/yida) ⭐343 | 收集全网薅羊毛脚本 |
+| [mgmg22/QinglongMy](https://github.com/mgmg22/QinglongMy) ⭐166 | 青龙脚本库：Epic 限免推送、微博热搜、聚合签到与全网羊毛活动 |
 
 ---
 
