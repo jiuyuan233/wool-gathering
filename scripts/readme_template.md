@@ -43,6 +43,13 @@
 | [dakshshah96/awesome-startup-credits](https://github.com/dakshshah96/awesome-startup-credits) ⭐3k | 创业公司免费/折扣计划合集 |
 | [t3-sh/cloudcredits.io](https://github.com/t3-sh/cloudcredits.io) | 云/SaaS/工具的免费信用额度与折扣列表 |
 
+### 学生 / 教育优惠
+
+| 项目 | 简介 |
+|------|------|
+| [ivmm/Student-resources](https://github.com/ivmm/Student-resources) ⭐6.2k | 学生 / 教职工身份可享的教育优惠权益大汇总 |
+| [wowlusitong/awesome-education](https://github.com/wowlusitong/awesome-education) ⭐2.2k | 学生福利：收集支持教育优惠的软件与服务 |
+
 ### 游戏免费聚合
 
 | 项目 | 简介 |
@@ -54,6 +61,11 @@
 | [QIN2DIM/epic-awesome-gamer](https://github.com/QIN2DIM/epic-awesome-gamer) ⭐1.1k | 优雅地领取 Epic 周免游戏与月度会员内容 |
 | [Ronchy2000/epic-freebies-helper](https://github.com/Ronchy2000/epic-freebies-helper) ⭐273 | GitHub Actions 自动领取 Epic 每周免费游戏 |
 | [thinakaranmanokaran/free_epic_games](https://github.com/thinakaranmanokaran/free_epic_games) ⭐59 | Epic 限免游戏跟踪与展示工具 |
+| [Citrinate/FreePackages](https://github.com/Citrinate/FreePackages) ⭐364 | ASF 插件：自动查找并领取免费 Steam 游戏 / DLC |
+| [5x/easy-steam-free-packages](https://github.com/5x/easy-steam-free-packages) ⭐119 | 一键激活 Steam 免费包（游戏、影片、DLC 等） |
+| [C4illin/ASFclaim](https://github.com/C4illin/ASFclaim) ⭐118 | 使用 ASF 自动领取 Steam 免费游戏 |
+| [louisa-uno/claim-free-steam-packages](https://github.com/louisa-uno/claim-free-steam-packages) ⭐115 | Steam 免费包自动激活工具 |
+| [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) ⭐94 | 浏览器扩展：自动领取 Epic 免费游戏 |
 
 ### 自托管开源软件
 
@@ -81,6 +93,7 @@
 | [justjavac/free-models](https://github.com/justjavac/free-models) ⭐33 | 只收录免费额度的 LLM 中转站 / 聚合网关：注册赠送、每日签到、部分模型免费、无限免费 |
 | [sanbeitixigua123/token-free](https://github.com/sanbeitixigua123/token-free) ⭐1 | AI 大模型免费额度每日聚合站 |
 | [CuisTreX/coding-wool-nav](https://github.com/CuisTreX/coding-wool-nav) ⭐1 | 编程羊毛导航：AI 编程工具 Coding Plan / 免费额度聚合，查询更新、统计图表与方案对比 |
+| [tryubma/xianbao-directory](https://github.com/tryubma/xianbao-directory) ⭐3 | 薅羊毛 / 线报 / 网赚目录站群静态生成器 |
 
 ### 羊毛自动化脚本
 
@@ -88,6 +101,9 @@
 
 | 项目 | 简介 |
 |------|------|
+| [Sitoi/dailycheckin](https://github.com/Sitoi/dailycheckin) ⭐8.8k | 基于 Docker / 青龙面板 / 群晖的每日签到脚本（多平台多账号）：爱奇艺、Bilibili、百度贴吧等 |
+| [Wenmoux/checkbox](https://github.com/Wenmoux/checkbox) ⭐2.6k | 签到本地 / 云函数 / 青龙脚本合集，覆盖众多站点 |
+| [hex-ci/smzdm_script](https://github.com/hex-ci/smzdm_script) ⭐1.7k | smzdm 青龙脚本：App 签到、转盘抽奖、每日任务 |
 | [linbailo/zyqinglong](https://github.com/linbailo/zyqinglong) ⭐1.9k | 青龙面板薅羊毛脚本自用库：滴滴领券/签到、美团、饿了么、得物、顺丰等 |
 | [TonyJiangWJ/Unify-Sign](https://github.com/TonyJiangWJ/Unify-Sign) ⭐728 | 聚合签到 AutoJS 脚本，多 App 签到统一管理 |
 | [rongchenlin/BiliBili-Lucky-Draw](https://github.com/rongchenlin/BiliBili-Lucky-Draw) ⭐546 | B 站抽奖自动转发 / 关注脚本，自动参与 Up 主抽奖活动 |
