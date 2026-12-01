@@ -8307,5 +8307,21 @@
     "discovered_at": "2026-11-23",
     "last_seen": "2026-11-23",
     "status": "ended"
+  },
+  {
+    "id": "epic-luftrausers-3305b04d0f",
+    "title": "Epic 免费游戏: Luftrausers",
+    "category": "games",
+    "source_url": "https://store.epicgames.com/zh-CN/free-games",
+    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-01",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Games Store 限时免费 | 2026-11-27 ~ 2026-12-01",
+    "tags": [],
+    "discovered_at": "2026-11-24T13:18:45.211656+08:00",
+    "last_seen": "2026-11-24",
+    "status": "ended"
   }
 ]
