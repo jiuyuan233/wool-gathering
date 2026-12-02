@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-12-02",
     "status": "active"
   },
   {
@@ -444,6 +444,101 @@
     ],
     "discovered_at": "2026-11-15",
     "last_seen": "2026-11-15",
+    "status": "active"
+  },
+  {
+    "id": "pve-9-3-proxmox-ve-30ada6007d",
+    "title": "PVE 9.3 (Proxmox VE) 虚拟机系统 - 开源免费！同时安装运行多个不同操作系统",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/pve.html",
+    "claim_url": "https://www.iplaysoft.com/pve.html",
+    "start_date": "2026-12-02",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "status": "active"
+  },
+  {
+    "id": "idm-5-mdm-bt-mac-40edf21109",
+    "title": "比 IDM 快 5 倍的平替？免费开源下载器 MDM (支持 BT 磁力/视频嗅探/跨平台Mac)",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/mdm.html",
+    "claim_url": "https://www.iplaysoft.com/mdm.html",
+    "start_date": "2026-12-02",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "status": "active"
+  },
+  {
+    "id": "15-3-58-star-file-browser-file-2a6e0bbaab",
+    "title": "15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/file-browser-quantum/",
+    "claim_url": "https://www.appinn.com/file-browser-quantum/",
+    "start_date": "2026-12-02",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "status": "active"
+  },
+  {
+    "id": "10-mac-6e8d84ba8f",
+    "title": "10 款热门开源项目｜旧手机当控制面板，Mac 刘海变文件架",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/open-source-roundup-20261128/",
+    "claim_url": "https://www.appinn.com/open-source-roundup-20261128/",
+    "start_date": "2026-12-02",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "status": "active"
+  },
+  {
+    "id": "snapfind-ocr-bbbf31c613",
+    "title": "SnapFind – 只做截图文字识别的开源工具，本地离线 OCR",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/snapfind/",
+    "claim_url": "https://www.appinn.com/snapfind/",
+    "start_date": "2026-12-02",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-02",
     "status": "active"
   }
 ]
