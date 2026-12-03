@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="1660" viewBox="0 0 940 1660" font-family="-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
-<rect width="940" height="1660" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="1632" viewBox="0 0 940 1632" font-family="-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<rect width="940" height="1632" fill="#ffffff"/>
 <text x="20" y="28" font-size="16" font-weight="600" fill="#24292f">📅 活动时间轴（2026年12月）</text>
-<text x="20" y="48" font-size="11" fill="#6e7681">更新于 2026-12-03 · 有时间限制活动 51 条，开源工具 28 条不显示 · 红线 = 今天 · 超一个月顶满</text>
+<text x="20" y="48" font-size="11" fill="#6e7681">更新于 2026-12-04 · 有时间限制活动 50 条，开源工具 28 条不显示 · 红线 = 今天 · 超一个月顶满</text>
 <line x1="250" y1="76" x2="920" y2="76" stroke="#d0d7de" stroke-width="1"/>
 <line x1="250.0" y1="72" x2="250.0" y2="76" stroke="#d0d7de" stroke-width="1"/>
 <text x="250.0" y="68" font-size="9" fill="#6e7681" text-anchor="middle">11-30</text>
@@ -17,324 +17,318 @@
 <text x="794.375" y="68" font-size="9" fill="#6e7681" text-anchor="middle">12-26</text>
 <line x1="920.0" y1="72" x2="920.0" y2="76" stroke="#d0d7de" stroke-width="1"/>
 <text x="920.0" y="68" font-size="9" fill="#6e7681" text-anchor="middle">01-01</text>
-<line x1="312.8125" y1="74" x2="312.8125" y2="1594" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/>
-<text x="312.8125" y="70" font-size="9" fill="#ef4444" text-anchor="middle" font-weight="600">今天</text>
+<line x1="333.75" y1="74" x2="333.75" y2="1566" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/>
+<text x="333.75" y="70" font-size="9" fill="#ef4444" text-anchor="middle" font-weight="600">今天</text>
 <rect x="10" y="84" width="920" height="20" rx="4" fill="#f97316" opacity="0.12"/>
 <text x="20" y="98" font-size="13" font-weight="600" fill="#f97316">AI / 云服务（30 条）</text>
 <line x1="10" y1="138" x2="930" y2="138" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="124" r="3" fill="#f97316"/>
 <text x="24" y="128" font-size="12" fill="#24292f">🟢 RackNerd 性价比 VPS 服务器「…</text>
 <rect x="291.875" y="115" width="146.5625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="291.875" y="115" width="36.640625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="365.15625" y="127.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 6 天</text>
+<rect x="291.875" y="115" width="54.9609375" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="365.15625" y="127.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 5 天</text>
 <line x1="10" y1="166" x2="930" y2="166" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="152" r="3" fill="#f97316"/>
 <text x="24" y="156" font-size="12" fill="#24292f">🟢 2026 黑五 Mac 软件大促：Bund…</text>
 <rect x="291.875" y="143" width="146.5625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="291.875" y="143" width="36.640625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="365.15625" y="155.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 6 天</text>
+<rect x="291.875" y="143" width="54.9609375" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="365.15625" y="155.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 5 天</text>
 <line x1="10" y1="194" x2="930" y2="194" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="180" r="3" fill="#f97316"/>
 <text x="24" y="184" font-size="12" fill="#24292f">🟢 下载工具不必装一堆！FluxDown …</text>
 <rect x="291.875" y="171" width="146.5625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="291.875" y="171" width="36.640625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="365.15625" y="183.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 6 天</text>
+<rect x="291.875" y="171" width="54.9609375" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="365.15625" y="183.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 5 天</text>
 <line x1="10" y1="222" x2="930" y2="222" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="208" r="3" fill="#f97316"/>
 <text x="24" y="212" font-size="12" fill="#24292f">🟢 RackNerd 2026 黑五特价 15.9…</text>
 <rect x="291.875" y="199" width="146.5625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="291.875" y="199" width="36.640625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="365.15625" y="211.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 6 天</text>
+<rect x="291.875" y="199" width="54.9609375" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="365.15625" y="211.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 5 天</text>
 <line x1="10" y1="250" x2="930" y2="250" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="236" r="3" fill="#f97316"/>
 <text x="24" y="240" font-size="12" fill="#24292f">🟢 阿里百炼·通义千问新用户免费额…</text>
 <rect x="250" y="227" width="649.0625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="227" width="403.716875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="574.53125" y="239.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 28 天</text>
+<rect x="250" y="227" width="412.1546875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="239.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 27 天</text>
 <line x1="10" y1="278" x2="930" y2="278" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="264" r="3" fill="#f97316"/>
 <text x="24" y="268" font-size="12" fill="#24292f">🟢 DeepSeek·新用户赠送余额+低价…</text>
 <rect x="250" y="255" width="649.0625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="255" width="403.716875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="574.53125" y="267.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 28 天</text>
+<rect x="250" y="255" width="412.1546875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="267.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 27 天</text>
 <line x1="10" y1="306" x2="930" y2="306" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="292" r="3" fill="#f97316"/>
 <text x="24" y="296" font-size="12" fill="#24292f">🟢 腾讯混元·新用户免费额度</text>
 <rect x="250" y="283" width="649.0625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="283" width="403.716875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="574.53125" y="295.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 28 天</text>
+<rect x="250" y="283" width="412.1546875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="295.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 27 天</text>
 <line x1="10" y1="334" x2="930" y2="334" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="320" r="3" fill="#f97316"/>
 <text x="24" y="324" font-size="12" fill="#24292f">🟢 百度千帆·文心新用户免费额度</text>
 <rect x="250" y="311" width="649.0625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="311" width="403.716875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="574.53125" y="323.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 28 天</text>
+<rect x="250" y="311" width="412.1546875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="323.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 27 天</text>
 <line x1="10" y1="362" x2="930" y2="362" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="348" r="3" fill="#f97316"/>
 <text x="24" y="352" font-size="12" fill="#24292f">🟢 讯飞星火·免费调用次数</text>
 <rect x="250" y="339" width="649.0625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="339" width="403.716875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="574.53125" y="351.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 28 天</text>
+<rect x="250" y="339" width="412.1546875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="351.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 27 天</text>
 <line x1="10" y1="390" x2="930" y2="390" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="376" r="3" fill="#f97316"/>
 <text x="24" y="380" font-size="12" fill="#24292f">🟢 MiniMax·新用户赠送额度</text>
 <rect x="250" y="367" width="649.0625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="367" width="403.716875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="574.53125" y="379.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 28 天</text>
+<rect x="250" y="367" width="412.1546875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="379.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 27 天</text>
 <line x1="10" y1="418" x2="930" y2="418" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="404" r="3" fill="#f97316"/>
 <text x="24" y="408" font-size="12" fill="#24292f">🟢 360智脑·免费额度</text>
 <rect x="250" y="395" width="649.0625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="395" width="403.716875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="574.53125" y="407.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 28 天</text>
+<rect x="250" y="395" width="412.1546875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="407.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 27 天</text>
 <line x1="10" y1="446" x2="930" y2="446" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="432" r="3" fill="#f97316"/>
 <text x="24" y="436" font-size="12" fill="#24292f">🟢 月之暗面Kimi·新用户免费额度</text>
 <rect x="250" y="423" width="649.0625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="423" width="403.716875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="574.53125" y="435.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 28 天</text>
+<rect x="250" y="423" width="412.1546875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="435.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 27 天</text>
 <line x1="10" y1="474" x2="930" y2="474" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="460" r="3" fill="#f97316"/>
 <text x="24" y="464" font-size="12" fill="#24292f">🟢 华为云CodeArts·免费试用</text>
 <rect x="250" y="451" width="649.0625" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="451" width="403.716875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="574.53125" y="463.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 28 天</text>
+<rect x="250" y="451" width="412.1546875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="463.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 27 天</text>
 <line x1="10" y1="502" x2="930" y2="502" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="488" r="3" fill="#f97316"/>
 <text x="24" y="492" font-size="12" fill="#24292f">🟢 华为云·免费试用</text>
 <rect x="250" y="479" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="479" width="405.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="491.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 30 天</text>
+<rect x="250" y="479" width="414.06" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="491.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 29 天</text>
 <line x1="10" y1="530" x2="930" y2="530" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="516" r="3" fill="#f97316"/>
 <text x="24" y="520" font-size="12" fill="#24292f">🟢 阿里云·免费试用</text>
 <rect x="250" y="507" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="507" width="405.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="519.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 30 天</text>
+<rect x="250" y="507" width="414.06" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="519.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 29 天</text>
 <line x1="10" y1="558" x2="930" y2="558" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="544" r="3" fill="#f97316"/>
 <text x="24" y="548" font-size="12" fill="#24292f">🟢 华为云·老用户权益</text>
 <rect x="250" y="535" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="535" width="405.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="547.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 30 天</text>
+<rect x="250" y="535" width="414.06" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="547.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 29 天</text>
 <line x1="10" y1="586" x2="930" y2="586" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="572" r="3" fill="#f97316"/>
 <text x="24" y="576" font-size="12" fill="#24292f">🟢 华为云·组合购</text>
 <rect x="250" y="563" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="563" width="405.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="575.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 30 天</text>
+<rect x="250" y="563" width="414.06" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="575.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 29 天</text>
 <line x1="10" y1="614" x2="930" y2="614" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="600" r="3" fill="#f97316"/>
 <text x="24" y="604" font-size="12" fill="#24292f">🟢 阿里云·高校计划</text>
 <rect x="250" y="591" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="591" width="405.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="603.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 30 天</text>
+<rect x="250" y="591" width="414.06" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="603.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 29 天</text>
 <line x1="10" y1="642" x2="930" y2="642" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="628" r="3" fill="#f97316"/>
 <text x="24" y="632" font-size="12" fill="#24292f">🟢 阿里云·新人特惠</text>
 <rect x="250" y="619" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="619" width="405.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="631.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 30 天</text>
+<rect x="250" y="619" width="414.06" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="631.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 29 天</text>
 <line x1="10" y1="670" x2="930" y2="670" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="656" r="3" fill="#f97316"/>
 <text x="24" y="660" font-size="12" fill="#24292f">🟢 腾讯·WorkBuddy AI办公</text>
 <rect x="250" y="647" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="647" width="405.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="659.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 30 天</text>
+<rect x="250" y="647" width="414.06" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="659.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 29 天</text>
 <line x1="10" y1="698" x2="930" y2="698" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="684" r="3" fill="#f97316"/>
 <text x="24" y="688" font-size="12" fill="#24292f">🟢 腾讯云·大促代金券</text>
 <rect x="250" y="675" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="675" width="405.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="687.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 30 天</text>
+<rect x="250" y="675" width="414.06" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="687.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 29 天</text>
 <line x1="10" y1="726" x2="930" y2="726" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="712" r="3" fill="#f97316"/>
 <text x="24" y="716" font-size="12" fill="#24292f">🟢 腾讯云·校园计划</text>
 <rect x="250" y="703" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="703" width="405.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="715.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 30 天</text>
+<rect x="250" y="703" width="414.06" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="715.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 29 天</text>
 <line x1="10" y1="754" x2="930" y2="754" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="740" r="3" fill="#f97316"/>
 <text x="24" y="744" font-size="12" fill="#24292f">🟢 腾讯云·免费体验</text>
 <rect x="250" y="731" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="731" width="405.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="743.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 30 天</text>
+<rect x="250" y="731" width="414.06" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="743.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 29 天</text>
 <line x1="10" y1="782" x2="930" y2="782" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="768" r="3" fill="#f97316"/>
 <text x="24" y="772" font-size="12" fill="#24292f">🟢 腾讯云·开发者</text>
 <rect x="250" y="759" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="759" width="405.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="771.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 30 天</text>
+<rect x="250" y="759" width="414.06" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="771.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 29 天</text>
 <line x1="10" y1="810" x2="930" y2="810" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="796" r="3" fill="#f97316"/>
 <text x="24" y="800" font-size="12" fill="#24292f">🟢 智谱BigModel·GLM-4-Flash永…</text>
 <rect x="250" y="787" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="787" width="70.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="799.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 393 天</text>
+<rect x="250" y="787" width="71.69" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="799.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 392 天</text>
 <line x1="10" y1="838" x2="930" y2="838" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="824" r="3" fill="#f97316"/>
 <text x="24" y="828" font-size="12" fill="#24292f">🟢 字节扣子Coze·免费搭建智能体</text>
 <rect x="250" y="815" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="815" width="70.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="827.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 393 天</text>
+<rect x="250" y="815" width="71.69" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="827.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 392 天</text>
 <line x1="10" y1="866" x2="930" y2="866" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="852" r="3" fill="#f97316"/>
 <text x="24" y="856" font-size="12" fill="#24292f">🟢 Google Gemini·免费版</text>
 <rect x="250" y="843" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="843" width="70.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="855.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 393 天</text>
+<rect x="250" y="843" width="71.69" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="855.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 392 天</text>
 <line x1="10" y1="894" x2="930" y2="894" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="880" r="3" fill="#f97316"/>
 <text x="24" y="884" font-size="12" fill="#24292f">🟢 OpenAI ChatGPT·免费版</text>
 <rect x="250" y="871" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="871" width="70.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="883.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 393 天</text>
+<rect x="250" y="871" width="71.69" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="883.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 392 天</text>
 <line x1="10" y1="922" x2="930" y2="922" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="908" r="3" fill="#f97316"/>
 <text x="24" y="912" font-size="12" fill="#24292f">🟢 Cursor·免费tier（代码Agent）</text>
 <rect x="250" y="899" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="899" width="70.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="911.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 393 天</text>
+<rect x="250" y="899" width="71.69" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="911.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 392 天</text>
 <line x1="10" y1="950" x2="930" y2="950" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="936" r="3" fill="#f97316"/>
 <text x="24" y="940" font-size="12" fill="#24292f">🟢 腾讯WorkBuddy·免费使用</text>
 <rect x="250" y="927" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
-<rect x="250" y="927" width="70.35" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="585.0" y="939.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 393 天</text>
+<rect x="250" y="927" width="71.69" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="585.0" y="939.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 392 天</text>
 <rect x="10" y="950" width="920" height="20" rx="4" fill="#14b8a6" opacity="0.12"/>
 <text x="20" y="964" font-size="13" font-weight="600" fill="#14b8a6">开车线报（2 条）</text>
 <line x1="10" y1="1004" x2="930" y2="1004" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="990" r="3" fill="#14b8a6"/>
 <text x="24" y="994" font-size="12" fill="#24292f">🟢 超低倍率 Ai 中转聚合站全天绿…</text>
 <rect x="250" y="981" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
-<rect x="250" y="981" width="73.28125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="323.28125" y="993.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 4 天</text>
+<rect x="250" y="981" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="323.28125" y="993.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
 <line x1="10" y1="1032" x2="930" y2="1032" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1018" r="3" fill="#14b8a6"/>
 <text x="24" y="1022" font-size="12" fill="#24292f">🟢 上车 99 年费的哈基米 pro 套餐…</text>
 <rect x="250" y="1009" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
-<rect x="250" y="1009" width="73.28125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="323.28125" y="1021.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 4 天</text>
+<rect x="250" y="1009" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="323.28125" y="1021.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
 <rect x="10" y="1032" width="920" height="20" rx="4" fill="#22c55e" opacity="0.12"/>
-<text x="20" y="1046" font-size="13" font-weight="600" fill="#22c55e">游戏喜加一（19 条）</text>
+<text x="20" y="1046" font-size="13" font-weight="600" fill="#22c55e">游戏喜加一（18 条）</text>
 <line x1="10" y1="1086" x2="930" y2="1086" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1072" r="3" fill="#22c55e"/>
-<text x="24" y="1076" font-size="12" fill="#24292f">🟢 Epic 免费游戏: 火之石 – 放置…</text>
-<rect x="250" y="1063" width="62.8125" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1063" width="62.8125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="281.40625" y="1075.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 0 天</text>
+<text x="24" y="1076" font-size="12" fill="#24292f" textLength="220" lengthAdjust="spacingAndGlyphs">🟢 [Epic Game Store] Bread &amp; F…</text>
+<rect x="250" y="1063" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="250" y="1063" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1075.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1114" x2="930" y2="1114" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1100" r="3" fill="#22c55e"/>
-<text x="24" y="1104" font-size="12" fill="#24292f" textLength="220" lengthAdjust="spacingAndGlyphs">🟢 [Epic Game Store] Bread &amp; F…</text>
+<text x="24" y="1104" font-size="12" fill="#24292f">🟢 [itch.io] Kick The Pinata（…</text>
 <rect x="250" y="1091" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1091" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1103.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1091" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1103.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1142" x2="930" y2="1142" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1128" r="3" fill="#22c55e"/>
-<text x="24" y="1132" font-size="12" fill="#24292f">🟢 [itch.io] Kick The Pinata（…</text>
+<text x="24" y="1132" font-size="12" fill="#24292f">🟢 [itch.io] Hamburger Hill（…</text>
 <rect x="250" y="1119" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1119" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1131.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1119" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1131.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1170" x2="930" y2="1170" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1156" r="3" fill="#22c55e"/>
-<text x="24" y="1160" font-size="12" fill="#24292f">🟢 [itch.io] Hamburger Hill（…</text>
+<text x="24" y="1160" font-size="12" fill="#24292f">🟢 [itch.io] Repurpose（限免）</text>
 <rect x="250" y="1147" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1147" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1159.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1147" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1159.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1198" x2="930" y2="1198" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1184" r="3" fill="#22c55e"/>
-<text x="24" y="1188" font-size="12" fill="#24292f">🟢 [itch.io] Repurpose（限免）</text>
+<text x="24" y="1188" font-size="12" fill="#24292f">🟢 [itch.io] Riftborne（限免）</text>
 <rect x="250" y="1175" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1175" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1187.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1175" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1187.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1226" x2="930" y2="1226" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1212" r="3" fill="#22c55e"/>
-<text x="24" y="1216" font-size="12" fill="#24292f">🟢 [itch.io] Riftborne（限免）</text>
+<text x="24" y="1216" font-size="12" fill="#24292f">🟢 [itch.io] Doe（限免）</text>
 <rect x="250" y="1203" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1203" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1215.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1203" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1215.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1254" x2="930" y2="1254" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1240" r="3" fill="#22c55e"/>
-<text x="24" y="1244" font-size="12" fill="#24292f">🟢 [itch.io] Doe（限免）</text>
+<text x="24" y="1244" font-size="12" fill="#24292f">🟢 [itch.io] Pieces Of Me（限…</text>
 <rect x="250" y="1231" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1231" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1243.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1231" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1243.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1282" x2="930" y2="1282" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1268" r="3" fill="#22c55e"/>
-<text x="24" y="1272" font-size="12" fill="#24292f">🟢 [itch.io] Pieces Of Me（限…</text>
+<text x="24" y="1272" font-size="12" fill="#24292f">🟢 [itch.io] Hypnospace Outlaw…</text>
 <rect x="250" y="1259" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1259" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1271.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1259" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1271.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1310" x2="930" y2="1310" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1296" r="3" fill="#22c55e"/>
-<text x="24" y="1300" font-size="12" fill="#24292f">🟢 [itch.io] Hypnospace Outlaw…</text>
+<text x="24" y="1300" font-size="12" fill="#24292f">🟢 [itch.io] Prerolled（限免）</text>
 <rect x="250" y="1287" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1287" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1299.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1287" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1299.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1338" x2="930" y2="1338" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1324" r="3" fill="#22c55e"/>
-<text x="24" y="1328" font-size="12" fill="#24292f">🟢 [itch.io] Prerolled（限免）</text>
+<text x="24" y="1328" font-size="12" fill="#24292f">🟢 [itch.io] Solitomb（限免）</text>
 <rect x="250" y="1315" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1315" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1327.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1315" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1327.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1366" x2="930" y2="1366" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1352" r="3" fill="#22c55e"/>
-<text x="24" y="1356" font-size="12" fill="#24292f">🟢 [itch.io] Solitomb（限免）</text>
+<text x="24" y="1356" font-size="12" fill="#24292f">🟢 [itch.io] Detective Beebo N…</text>
 <rect x="250" y="1343" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1343" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1355.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1343" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1355.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1394" x2="930" y2="1394" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1380" r="3" fill="#22c55e"/>
-<text x="24" y="1384" font-size="12" fill="#24292f">🟢 [itch.io] Detective Beebo N…</text>
+<text x="24" y="1384" font-size="12" fill="#24292f">🟢 [itch.io] 1001 Vies（限免）</text>
 <rect x="250" y="1371" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1371" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1383.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1371" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1383.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1422" x2="930" y2="1422" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1408" r="3" fill="#22c55e"/>
-<text x="24" y="1412" font-size="12" fill="#24292f">🟢 [itch.io] 1001 Vies（限免）</text>
+<text x="24" y="1412" font-size="12" fill="#24292f">🟢 [itch.io] Arcade Spirits Th…</text>
 <rect x="250" y="1399" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1399" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1411.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1399" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1411.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1450" x2="930" y2="1450" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1436" r="3" fill="#22c55e"/>
-<text x="24" y="1440" font-size="12" fill="#24292f">🟢 [itch.io] Arcade Spirits Th…</text>
+<text x="24" y="1440" font-size="12" fill="#24292f">🟢 [itch.io] Mesmalie（限免）</text>
 <rect x="250" y="1427" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1427" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1439.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<rect x="250" y="1427" width="94.21875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="312.8125" y="1439.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1478" x2="930" y2="1478" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1464" r="3" fill="#22c55e"/>
-<text x="24" y="1468" font-size="12" fill="#24292f">🟢 [itch.io] Mesmalie（限免）</text>
-<rect x="250" y="1455" width="125.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1455" width="78.515625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="312.8125" y="1467.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<text x="24" y="1468" font-size="12" fill="#24292f">🟢 Epic 免费游戏: Strange Anti…</text>
+<rect x="312.8125" y="1455" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="312.8125" y="1455" width="36.640625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="386.09375" y="1467.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 6 天</text>
 <line x1="10" y1="1506" x2="930" y2="1506" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1492" r="3" fill="#22c55e"/>
-<text x="24" y="1496" font-size="12" fill="#24292f">🟢 Epic 免费游戏: Strange Anti…</text>
-<rect x="312.8125" y="1483" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="312.8125" y="1483" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="386.09375" y="1495.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<text x="24" y="1496" font-size="12" fill="#24292f">🟢 Epic 免费游戏: TerraScape</text>
+<rect x="250" y="1483" width="439.6875" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="250" y="1483" width="198.73875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="469.84375" y="1495.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 17 天</text>
 <line x1="10" y1="1534" x2="930" y2="1534" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1520" r="3" fill="#22c55e"/>
-<text x="24" y="1524" font-size="12" fill="#24292f">🟢 Epic 免费游戏: TerraScape</text>
-<rect x="250" y="1511" width="439.6875" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="1511" width="184.2290625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="469.84375" y="1523.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 18 天</text>
+<text x="24" y="1524" font-size="12" fill="#24292f">🟡 Epic 免费游戏: 《幽灵行者 2》</text>
+<rect x="459.375" y="1511" width="460.625" height="18" rx="4" fill="none" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="4,2" opacity="0.6"/>
 <line x1="10" y1="1562" x2="930" y2="1562" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
 <circle cx="14" cy="1548" r="3" fill="#22c55e"/>
-<text x="24" y="1552" font-size="12" fill="#24292f">🟡 Epic 免费游戏: 《幽灵行者 2》</text>
+<text x="24" y="1552" font-size="12" fill="#24292f">🟡 Epic 免费游戏: Bread and Fr…</text>
 <rect x="459.375" y="1539" width="460.625" height="18" rx="4" fill="none" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="4,2" opacity="0.6"/>
-<line x1="10" y1="1590" x2="930" y2="1590" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1576" r="3" fill="#22c55e"/>
-<text x="24" y="1580" font-size="12" fill="#24292f">🟡 Epic 免费游戏: Bread and Fr…</text>
-<rect x="459.375" y="1567" width="460.625" height="18" rx="4" fill="none" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="4,2" opacity="0.6"/>
-<rect x="250" y="1602" width="14" height="10" rx="2" fill="#f97316"/><text x="270" y="1611" font-size="10" fill="#24292f">AI / 云服务</text>
-<rect x="345" y="1602" width="14" height="10" rx="2" fill="#eab308"/><text x="365" y="1611" font-size="10" fill="#24292f">购物</text>
-<rect x="405" y="1602" width="14" height="10" rx="2" fill="#ec4899"/><text x="425" y="1611" font-size="10" fill="#24292f">视频会员</text>
-<rect x="480" y="1602" width="14" height="10" rx="2" fill="#f43f5e"/><text x="500" y="1611" font-size="10" fill="#24292f">网盘</text>
-<rect x="540" y="1602" width="14" height="10" rx="2" fill="#14b8a6"/><text x="560" y="1611" font-size="10" fill="#24292f">开车</text>
-<rect x="600" y="1602" width="14" height="10" rx="2" fill="#22c55e"/><text x="620" y="1611" font-size="10" fill="#24292f">游戏</text>
-<rect x="660" y="1602" width="14" height="10" rx="2" fill="#8b5cf6"/><text x="680" y="1611" font-size="10" fill="#24292f">游戏打折</text>
-<rect x="745" y="1602" width="14" height="10" rx="2" fill="none" stroke="#888" stroke-dasharray="3,2"/><text x="765" y="1611" font-size="10" fill="#24292f">未开始</text>
-<line x1="835" y1="1600" x2="835" y2="1614" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/><text x="843" y="1611" font-size="10" fill="#24292f">今天</text>
-<text x="20" y="1634" font-size="10" fill="#6e7681">另有 49 条活动缺少明确日期，未在时间轴显示（见下方表格）</text>
+<rect x="250" y="1574" width="14" height="10" rx="2" fill="#f97316"/><text x="270" y="1583" font-size="10" fill="#24292f">AI / 云服务</text>
+<rect x="345" y="1574" width="14" height="10" rx="2" fill="#eab308"/><text x="365" y="1583" font-size="10" fill="#24292f">购物</text>
+<rect x="405" y="1574" width="14" height="10" rx="2" fill="#ec4899"/><text x="425" y="1583" font-size="10" fill="#24292f">视频会员</text>
+<rect x="480" y="1574" width="14" height="10" rx="2" fill="#f43f5e"/><text x="500" y="1583" font-size="10" fill="#24292f">网盘</text>
+<rect x="540" y="1574" width="14" height="10" rx="2" fill="#14b8a6"/><text x="560" y="1583" font-size="10" fill="#24292f">开车</text>
+<rect x="600" y="1574" width="14" height="10" rx="2" fill="#22c55e"/><text x="620" y="1583" font-size="10" fill="#24292f">游戏</text>
+<rect x="660" y="1574" width="14" height="10" rx="2" fill="#8b5cf6"/><text x="680" y="1583" font-size="10" fill="#24292f">游戏打折</text>
+<rect x="745" y="1574" width="14" height="10" rx="2" fill="none" stroke="#888" stroke-dasharray="3,2"/><text x="765" y="1583" font-size="10" fill="#24292f">未开始</text>
+<line x1="835" y1="1572" x2="835" y2="1586" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/><text x="843" y="1583" font-size="10" fill="#24292f">今天</text>
+<text x="20" y="1606" font-size="10" fill="#6e7681">另有 49 条活动缺少明确日期，未在时间轴显示（见下方表格）</text>
 </svg>
