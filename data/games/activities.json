@@ -34,7 +34,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-11-29",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-06",
     "status": "active"
   },
   {
@@ -279,6 +279,405 @@
     "tags": [],
     "discovered_at": "2026-12-02T13:08:40.006247+08:00",
     "last_seen": "2026-12-03",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-strange-antiq-63a7541f29",
+    "title": "[Epic Game Store] Strange Antiquities（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/strange-antiquities/info/",
+    "claim_url": "https://isthereanydeal.com/game/strange-antiquities/info/",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Strange Antiquities",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "steam-edge-of-memories-legacy-095676b9aa",
+    "title": "[Steam] Edge of Memories - Legacy Costume Pack（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/edge-of-memories-legacy-costume-pack/info/",
+    "claim_url": "https://isthereanydeal.com/game/edge-of-memories-legacy-costume-pack/info/",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: Edge of Memories - Legacy Costume Pack",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "steam-world-of-warships-start-922b7c5eb5",
+    "title": "[Steam] World of Warships — Starter Pack: Ishizuchi（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/world-of-warships-starter-pack-ishizuchi/info/",
+    "claim_url": "https://isthereanydeal.com/game/world-of-warships-starter-pack-ishizuchi/info/",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: World of Warships — Starter Pack: Ishizuchi",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-trench-engr-9876bff8a8",
+    "title": "[itch.io] Trench Engr（限免）",
+    "category": "games",
+    "source_url": "https://turkraftgames.itch.io/trench-engr",
+    "claim_url": "https://turkraftgames.itch.io/trench-engr",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Trench Engr",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-newfound-courage-61e1884a20",
+    "title": "[itch.io] Newfound Courage（限免）",
+    "category": "games",
+    "source_url": "https://cafe-empty.itch.io/newfound-courage",
+    "claim_url": "https://cafe-empty.itch.io/newfound-courage",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Newfound Courage",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-teddy-ebaf683478",
+    "title": "[itch.io] Teddy（限免）",
+    "category": "games",
+    "source_url": "https://ji10-games.itch.io/teddy",
+    "claim_url": "https://ji10-games.itch.io/teddy",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Teddy",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-lonely-christmas-4eb4c3c12b",
+    "title": "[itch.io] Lonely Christmas（限免）",
+    "category": "games",
+    "source_url": "https://askgames.itch.io/lonely-christmas",
+    "claim_url": "https://askgames.itch.io/lonely-christmas",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Lonely Christmas",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-night-clerk-a4750df4ac",
+    "title": "[itch.io] Night Clerk（限免）",
+    "category": "games",
+    "source_url": "https://grantrimi.itch.io/night-clerk",
+    "claim_url": "https://grantrimi.itch.io/night-clerk",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Night Clerk",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-transportit-154f0133f7",
+    "title": "[itch.io] Transportit（限免）",
+    "category": "games",
+    "source_url": "https://fabianxr.itch.io/transportit",
+    "claim_url": "https://fabianxr.itch.io/transportit",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Transportit",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-april-24th-8b6bc897c0",
+    "title": "[itch.io] April 24th（限免）",
+    "category": "games",
+    "source_url": "https://emika-games.itch.io/april-24th",
+    "claim_url": "https://emika-games.itch.io/april-24th",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: April 24th",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-family-secrets-1-empt-db333b3921",
+    "title": "[itch.io] Family Secrets 1 Empty Plate（限免）",
+    "category": "games",
+    "source_url": "https://badcat-games.itch.io/family-secrets-1-empty-plate",
+    "claim_url": "https://badcat-games.itch.io/family-secrets-1-empty-plate",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Family Secrets 1 Empty Plate",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-blankrelish2-16d3c07827",
+    "title": "[itch.io] Blankrelish2（限免）",
+    "category": "games",
+    "source_url": "https://keyrif.itch.io/blankrelish2",
+    "claim_url": "https://keyrif.itch.io/blankrelish2",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Blankrelish2",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-ddp-ca5c5aeb77",
+    "title": "[itch.io] Ddp（限免）",
+    "category": "games",
+    "source_url": "https://fymm-game.itch.io/ddp",
+    "claim_url": "https://fymm-game.itch.io/ddp",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Ddp",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-yuhas-nightmares-6fe3ca20f3",
+    "title": "[itch.io] Yuhas Nightmares（限免）",
+    "category": "games",
+    "source_url": "https://supr.itch.io/yuhas-nightmares",
+    "claim_url": "https://supr.itch.io/yuhas-nightmares",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Yuhas Nightmares",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-the-last-delivery-4efcb86296",
+    "title": "[itch.io] The Last Delivery（限免）",
+    "category": "games",
+    "source_url": "https://nilano.itch.io/the-last-delivery",
+    "claim_url": "https://nilano.itch.io/the-last-delivery",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: The Last Delivery",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-the-hollowed-patient-0f91af71eb",
+    "title": "[itch.io] The Hollowed Patient（限免）",
+    "category": "games",
+    "source_url": "https://heianhorrorlabs.itch.io/the-hollowed-patient",
+    "claim_url": "https://heianhorrorlabs.itch.io/the-hollowed-patient",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: The Hollowed Patient",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-phobolis-77cf35fb93",
+    "title": "[itch.io] Phobolis（限免）",
+    "category": "games",
+    "source_url": "https://enkida-iva.itch.io/phobolis",
+    "claim_url": "https://enkida-iva.itch.io/phobolis",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Phobolis",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-bunny-hill-horror-c77c681ec8",
+    "title": "[itch.io] Bunny Hill Horror（限免）",
+    "category": "games",
+    "source_url": "https://krunchyfriedgames.itch.io/bunny-hill-horror",
+    "claim_url": "https://krunchyfriedgames.itch.io/bunny-hill-horror",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Bunny Hill Horror",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-spare-parts-episode-2-d471944cb4",
+    "title": "[itch.io] Spare Parts Episode 2（限免）",
+    "category": "games",
+    "source_url": "https://sopy.itch.io/spare-parts-episode-2",
+    "claim_url": "https://sopy.itch.io/spare-parts-episode-2",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Spare Parts Episode 2",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-b1tmachine-9cb194bec2",
+    "title": "[itch.io] B1tmachine（限免）",
+    "category": "games",
+    "source_url": "https://madcoder1.itch.io/b1tmachine",
+    "claim_url": "https://madcoder1.itch.io/b1tmachine",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: B1tmachine",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-linda-joan-prologue-7e72ce3fae",
+    "title": "[itch.io] Linda Joan Prologue（限免）",
+    "category": "games",
+    "source_url": "https://falsevacuum.itch.io/linda-joan-prologue",
+    "claim_url": "https://falsevacuum.itch.io/linda-joan-prologue",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-13",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Linda Joan Prologue",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-06",
+    "last_seen": "2026-12-06",
     "status": "active"
   },
   {
