@@ -1,43 +1,5 @@
 [
   {
-    "id": "racknerd-vps-9dd1f327e1",
-    "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/p/racknerd",
-    "claim_url": "https://www.iplaysoft.com/p/racknerd",
-    "start_date": "2026-12-02",
-    "end_date": "2026-12-09",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-02",
-    "status": "active"
-  },
-  {
-    "id": "2026-mac-bundlehunt-44-app-5fb002372d",
-    "title": "2026 黑五 Mac 软件大促：BundleHunt 44 款 App 全场任选",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/news/6651",
-    "claim_url": "https://www.iplaysoft.com/news/6651",
-    "start_date": "2026-12-02",
-    "end_date": "2026-12-09",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-02",
-    "status": "active"
-  },
-  {
     "id": "fluxdown-69-631a3c1bc1",
     "title": "下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元",
     "category": "ai",
@@ -57,13 +19,51 @@
     "status": "active"
   },
   {
+    "id": "racknerd-vps-9dd1f327e1",
+    "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/p/racknerd",
+    "claim_url": "https://www.iplaysoft.com/p/racknerd",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "2026-mac-bundlehunt-44-app-5fb002372d",
+    "title": "2026 黑五 Mac 软件大促：BundleHunt 44 款 App 全场任选",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/news/6651",
+    "claim_url": "https://www.iplaysoft.com/news/6651",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
     "id": "racknerd-2026-15-98-vps-2026-1-7d5d343632",
     "title": "RackNerd 2026 黑五特价 15.98 刀/年，高性价比（廉价）VPS 提供商，支持支付宝、银联卡[2026.11.22]",
     "category": "ai",
     "source_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
     "claim_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
     "start_date": "2026-12-02",
-    "end_date": "2026-12-09",
+    "end_date": "2026-12-15",
     "value": "",
     "requirements": [],
     "description": "来源: 小众软件",
@@ -72,7 +72,45 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "30-ai-agent-21142da738",
+    "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/qwenwork.html",
+    "claim_url": "https://www.iplaysoft.com/qwenwork.html",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "ai-ai-35-15-c2a3c49cdc",
+    "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/jiaotuai-61258/",
+    "claim_url": "https://www.appinn.com/jiaotuai-61258/",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
     "status": "active"
   },
   {

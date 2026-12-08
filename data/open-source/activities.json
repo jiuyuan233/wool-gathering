@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-08",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-08",
     "status": "active"
   },
   {
@@ -481,7 +481,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-08",
     "status": "active"
   },
   {
@@ -539,6 +539,44 @@
     ],
     "discovered_at": "2026-12-02",
     "last_seen": "2026-12-02",
+    "status": "active"
+  },
+  {
+    "id": "crossdesk-uu-4k-ai-a0c2038297",
+    "title": "CrossDesk 开源免费远程控制软件！UU 平替 (局域网直连/4K低延迟/自托管/AI)",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/crossdesk.html",
+    "claim_url": "https://www.iplaysoft.com/crossdesk.html",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "b-up-72772b5b37",
+    "title": "B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/",
+    "claim_url": "https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
     "status": "active"
   }
 ]
