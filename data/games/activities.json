@@ -788,7 +788,7 @@
     "tags": [],
     "discovered_at": "2026-10-19T11:17:11.082882+08:00",
     "last_seen": "2026-12-09",
-    "status": "upcoming"
+    "status": "active"
   },
   {
     "id": "epic-bread-and-fred-288ff839ce",
@@ -804,6 +804,6 @@
     "tags": [],
     "discovered_at": "2026-11-24T13:18:45.211585+08:00",
     "last_seen": "2026-12-03",
-    "status": "upcoming"
+    "status": "active"
   }
 ]

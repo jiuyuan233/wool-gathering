@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T23:29:57.061560+08:00",
-  "today": "2026-12-09",
+  "generated_at": "2026-12-10T03:22:00.284948+08:00",
+  "today": "2026-12-10",
   "repository": "jiuyuan233/wool-gathering",
-  "total": 157,
+  "total": 156,
   "by_category": {
     "ai": {
-      "total": 46,
-      "active": 46,
+      "total": 45,
+      "active": 45,
       "upcoming": 0,
       "ended": 0
     },
@@ -24,8 +24,8 @@
     },
     "games": {
       "total": 43,
-      "active": 41,
-      "upcoming": 2,
+      "active": 43,
+      "upcoming": 0,
       "ended": 0
     },
     "shopping": {

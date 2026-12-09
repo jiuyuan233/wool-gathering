@@ -8643,5 +8643,24 @@
     "discovered_at": "2026-11-30",
     "last_seen": "2026-11-30",
     "status": "ended"
+  },
+  {
+    "id": "fluxdown-69-631a3c1bc1",
+    "title": "下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/fluxdown/",
+    "claim_url": "https://www.appinn.com/fluxdown/",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-09",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "status": "ended"
   }
 ]
