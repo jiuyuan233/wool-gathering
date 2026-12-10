@@ -8662,5 +8662,21 @@
     "discovered_at": "2026-12-02",
     "last_seen": "2026-12-02",
     "status": "ended"
+  },
+  {
+    "id": "epic-strange-antiquities-596574c840",
+    "title": "Epic 免费游戏: Strange Antiquities",
+    "category": "games",
+    "source_url": "https://store.epicgames.com/zh-CN/free-games",
+    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-10",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Games Store 限时免费 | 2026-12-03 ~ 2026-12-10",
+    "tags": [],
+    "discovered_at": "2026-12-02T13:08:40.006247+08:00",
+    "last_seen": "2026-12-09",
+    "status": "ended"
   }
 ]
