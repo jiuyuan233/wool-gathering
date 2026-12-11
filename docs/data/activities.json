@@ -1,93 +1,5 @@
 [
   {
-    "id": "racknerd-vps-9dd1f327e1",
-    "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/p/racknerd",
-    "claim_url": "https://www.iplaysoft.com/p/racknerd",
-    "start_date": "2026-12-02",
-    "end_date": "2026-12-15",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-08",
-    "status": "active",
-    "progress_pct": 71.4,
-    "total_days": 14,
-    "days_left": 4
-  },
-  {
-    "id": "2026-mac-bundlehunt-44-app-5fb002372d",
-    "title": "2026 黑五 Mac 软件大促：BundleHunt 44 款 App 全场任选",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/news/6651",
-    "claim_url": "https://www.iplaysoft.com/news/6651",
-    "start_date": "2026-12-02",
-    "end_date": "2026-12-15",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-08",
-    "status": "active",
-    "progress_pct": 71.4,
-    "total_days": 14,
-    "days_left": 4
-  },
-  {
-    "id": "racknerd-2026-15-98-vps-2026-1-7d5d343632",
-    "title": "RackNerd 2026 黑五特价 15.98 刀/年，高性价比（廉价）VPS 提供商，支持支付宝、银联卡[2026.11.22]",
-    "category": "ai",
-    "source_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
-    "claim_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
-    "start_date": "2026-12-02",
-    "end_date": "2026-12-15",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 小众软件",
-    "tags": [
-      "blog",
-      "小众软件"
-    ],
-    "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-08",
-    "status": "active",
-    "progress_pct": 71.4,
-    "total_days": 14,
-    "days_left": 4
-  },
-  {
-    "id": "30-ai-agent-21142da738",
-    "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/qwenwork.html",
-    "claim_url": "https://www.iplaysoft.com/qwenwork.html",
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-15",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "status": "active",
-    "progress_pct": 50.0,
-    "total_days": 8,
-    "days_left": 4
-  },
-  {
     "id": "ai-ai-35-15-c2a3c49cdc",
     "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
     "category": "ai",
@@ -108,6 +20,94 @@
     "progress_pct": 50.0,
     "total_days": 8,
     "days_left": 4
+  },
+  {
+    "id": "racknerd-vps-9dd1f327e1",
+    "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/p/racknerd",
+    "claim_url": "https://www.iplaysoft.com/p/racknerd",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-18",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-11",
+    "status": "active",
+    "progress_pct": 58.8,
+    "total_days": 17,
+    "days_left": 7
+  },
+  {
+    "id": "2026-mac-bundlehunt-44-app-5fb002372d",
+    "title": "2026 黑五 Mac 软件大促：BundleHunt 44 款 App 全场任选",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/news/6651",
+    "claim_url": "https://www.iplaysoft.com/news/6651",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-18",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-11",
+    "status": "active",
+    "progress_pct": 58.8,
+    "total_days": 17,
+    "days_left": 7
+  },
+  {
+    "id": "racknerd-2026-15-98-vps-2026-1-7d5d343632",
+    "title": "RackNerd 2026 黑五特价 15.98 刀/年，高性价比（廉价）VPS 提供商，支持支付宝、银联卡[2026.11.22]",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
+    "claim_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-18",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-11",
+    "status": "active",
+    "progress_pct": 58.8,
+    "total_days": 17,
+    "days_left": 7
+  },
+  {
+    "id": "30-ai-agent-21142da738",
+    "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/qwenwork.html",
+    "claim_url": "https://www.iplaysoft.com/qwenwork.html",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-18",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-11",
+    "status": "active",
+    "progress_pct": 36.4,
+    "total_days": 11,
+    "days_left": 7
   },
   {
     "id": "ai-agent-5cecfcac",
@@ -326,7 +326,7 @@
     "source_url": "https://activity.huaweicloud.com/free_test/index.html",
     "claim_url": "https://activity.huaweicloud.com/free_test/index.html",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-10",
     "value": "",
     "requirements": [],
     "description": "华为云产品0元试用活动，免费试用AI、云安全、云会议等云计算产品。为用户提供免费的云服务试用机会，帮助企业和个人轻松享受云服务。",
@@ -335,11 +335,11 @@
       "免费试用"
     ],
     "discovered_at": "2026-10-19T11:37:08.835788+08:00",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
-    "progress_pct": 66.7,
-    "total_days": 81,
-    "days_left": 27
+    "progress_pct": 64.3,
+    "total_days": 84,
+    "days_left": 30
   },
   {
     "id": "cloud_b9088095b507",
@@ -348,7 +348,7 @@
     "source_url": "https://free.aliyun.com",
     "claim_url": "https://free.aliyun.com",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-10",
     "value": "",
     "requirements": [],
     "description": "阿里云免费试用提供多种产品免费，包括免费云服务器、免费云存储、免费数据库以及AI试用等。飞天免费试用计划，全栈产品体验，让企业和个人轻松享受云服务。",
@@ -357,11 +357,11 @@
       "免费试用"
     ],
     "discovered_at": "2026-10-19T11:37:12.559443+08:00",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
-    "progress_pct": 66.7,
-    "total_days": 81,
-    "days_left": 27
+    "progress_pct": 64.3,
+    "total_days": 84,
+    "days_left": 30
   },
   {
     "id": "cloud_e75f23a2006f",
@@ -370,7 +370,7 @@
     "source_url": "https://activity.huaweicloud.com/member.html",
     "claim_url": "https://activity.huaweicloud.com/member.html",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-10",
     "value": "",
     "requirements": [],
     "description": "老用户专属优惠页面全新升级，为您带来前所未有的超值体验！尊享Flexus云服务会员中心全新上线，畅享服务器续费9折、购买热销产品享8折、升级享7折，还有超值折扣套餐和限时特惠活动。立即登录，领取您的专属福利，助力您的业务飞跃新高度。",
@@ -379,11 +379,11 @@
       "老用户权益"
     ],
     "discovered_at": "2026-10-19T13:16:14.748266+08:00",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
-    "progress_pct": 66.7,
-    "total_days": 81,
-    "days_left": 27
+    "progress_pct": 64.3,
+    "total_days": 84,
+    "days_left": 30
   },
   {
     "id": "cloud_4d4fd319df26",
@@ -392,7 +392,7 @@
     "source_url": "https://activity.huaweicloud.com/group-purchase/index.html",
     "claim_url": "https://activity.huaweicloud.com/group-purchase/index.html",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-10",
     "value": "",
     "requirements": [],
     "description": "组合购,上云场景,热销专区,弹性云服务器,ECS,云服务器,华为云上云场景专区热销场景组合折上折！业务上云推荐云服务器ECS+主机安全组合优惠价",
@@ -401,11 +401,11 @@
       "组合购"
     ],
     "discovered_at": "2026-10-19T13:16:15.804000+08:00",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
-    "progress_pct": 66.7,
-    "total_days": 81,
-    "days_left": 27
+    "progress_pct": 64.3,
+    "total_days": 84,
+    "days_left": 30
   },
   {
     "id": "cloud_3dfb1407dfbe",
@@ -414,7 +414,7 @@
     "source_url": "https://university.aliyun.com",
     "claim_url": "https://university.aliyun.com",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-10",
     "value": "",
     "requirements": [],
     "description": "“云工开物”是由阿里云发起的高校用云支持计划，支持AI时代高校人才培养和科研创新。与高校合作共建人工智能通识课，为大学生送免费算力资源。",
@@ -423,11 +423,11 @@
       "高校计划"
     ],
     "discovered_at": "2026-10-19T13:16:18.485054+08:00",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
-    "progress_pct": 66.7,
-    "total_days": 81,
-    "days_left": 27
+    "progress_pct": 64.3,
+    "total_days": 84,
+    "days_left": 30
   },
   {
     "id": "cloud_5cfd79b201c8",
@@ -436,7 +436,7 @@
     "source_url": "https://www.aliyun.com/activity/new",
     "claim_url": "https://www.aliyun.com/activity/new",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-10",
     "value": "",
     "requirements": [],
     "description": "Qwen3.8-Flash 首发尝鲜，个企双版本低至 39 元/月",
@@ -445,11 +445,11 @@
       "新人特惠"
     ],
     "discovered_at": "2026-10-19T13:16:22.768559+08:00",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
-    "progress_pct": 66.7,
-    "total_days": 81,
-    "days_left": 27
+    "progress_pct": 64.3,
+    "total_days": 84,
+    "days_left": 30
   },
   {
     "id": "cloud_8ff1ec8d1772",
@@ -458,7 +458,7 @@
     "claim_url": "https://workbuddy.tencent.com/",
     "description": "腾讯 WorkBuddy - AI Agent 办公新范式。AI 办公助手，支持自定义 API 中转站",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-10",
     "value": "免费版",
     "category": "ai",
     "tags": [
@@ -467,11 +467,11 @@
     ],
     "status": "active",
     "discovered_at": "2026-10-19T16:30:00+08:00",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "requirements": [],
-    "progress_pct": 66.7,
-    "total_days": 81,
-    "days_left": 27
+    "progress_pct": 64.3,
+    "total_days": 84,
+    "days_left": 30
   },
   {
     "id": "cloud_a6638bd2c0cc",
@@ -480,7 +480,7 @@
     "source_url": "https://cloud.tencent.com/act/new",
     "claim_url": "https://cloud.tencent.com/act/new",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-10",
     "value": "",
     "requirements": [],
     "description": "腾讯云推出大促优惠活动：免费领取5455元代金券礼包；4核4G服务器新客 38元/年起，支持 OpenClaw/Hermes 等热门镜像；Token Plan 低至28元/月，多种主流模型极速调用；云数据库、COS等上云必备产品，低至1折",
@@ -489,11 +489,11 @@
       "大促代金券"
     ],
     "discovered_at": "2026-10-19T16:46:02.531627+08:00",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
-    "progress_pct": 66.7,
-    "total_days": 81,
-    "days_left": 27
+    "progress_pct": 64.3,
+    "total_days": 84,
+    "days_left": 30
   },
   {
     "id": "cloud_4b7a798bd85e",
@@ -502,7 +502,7 @@
     "source_url": "https://cloud.tencent.com/act/campus",
     "claim_url": "https://cloud.tencent.com/act/campus",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-10",
     "value": "",
     "requirements": [],
     "description": "云+校园计划是腾讯云为在校学生推出的专项扶持计划。该计划内容主要包括：学生云服务器+mysql数据库优惠套餐，云计算在线学习，云开发实验室…",
@@ -511,11 +511,11 @@
       "校园计划"
     ],
     "discovered_at": "2026-10-19T16:46:04.603884+08:00",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
-    "progress_pct": 66.7,
-    "total_days": 81,
-    "days_left": 27
+    "progress_pct": 64.3,
+    "total_days": 84,
+    "days_left": 30
   },
   {
     "id": "cloud_8a5fcce5d067",
@@ -524,7 +524,7 @@
     "source_url": "https://cloud.tencent.com/act/free",
     "claim_url": "https://cloud.tencent.com/act/free",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-10",
     "value": "",
     "requirements": [],
     "description": "腾讯云推出了个人云产品体验馆：云服务器，云数据库，云安全等70+云产品免费试用，续费1年3.3折起….",
@@ -533,11 +533,11 @@
       "免费体验"
     ],
     "discovered_at": "2026-10-19T16:46:06.353735+08:00",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
-    "progress_pct": 66.7,
-    "total_days": 81,
-    "days_left": 27
+    "progress_pct": 64.3,
+    "total_days": 84,
+    "days_left": 30
   },
   {
     "id": "cloud_e9c81e3c3f4a",
@@ -546,7 +546,7 @@
     "source_url": "https://cloud.tencent.com/act/developer",
     "claim_url": "https://cloud.tencent.com/act/developer",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-10",
     "value": "",
     "requirements": [],
     "description": "腾讯云最新活动_腾讯云促销优惠_代金券-腾讯云官网入口",
@@ -555,11 +555,11 @@
       "开发者"
     ],
     "discovered_at": "2026-10-19T16:46:07.791323+08:00",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
-    "progress_pct": 66.7,
-    "total_days": 81,
-    "days_left": 27
+    "progress_pct": 64.3,
+    "total_days": 84,
+    "days_left": 30
   },
   {
     "id": "ai-agent-cefaaa69",
@@ -1216,7 +1216,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1600,7 +1600,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1622,7 +1622,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1710,7 +1710,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1732,7 +1732,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
