@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="2304" viewBox="0 0 940 2304" font-family="-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
-<rect width="940" height="2304" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="3002" viewBox="0 0 940 3002" font-family="-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<rect width="940" height="3002" fill="#ffffff"/>
 <text x="20" y="28" font-size="16" font-weight="600" fill="#24292f">📅 活动时间轴（2026年12月）</text>
-<text x="20" y="48" font-size="11" fill="#6e7681">更新于 2026-12-12 · 有时间限制活动 74 条，开源工具 30 条不显示 · 红线 = 今天 · 超一个月顶满</text>
+<text x="20" y="48" font-size="11" fill="#6e7681">更新于 2026-12-12 · 有时间限制活动 98 条，开源工具 30 条不显示 · 红线 = 今天 · 超一个月顶满</text>
 <line x1="250" y1="76" x2="920" y2="76" stroke="#d0d7de" stroke-width="1"/>
 <line x1="250.0" y1="72" x2="250.0" y2="76" stroke="#d0d7de" stroke-width="1"/>
 <text x="250.0" y="68" font-size="9" fill="#6e7681" text-anchor="middle">11-30</text>
@@ -17,7 +17,7 @@
 <text x="794.375" y="68" font-size="9" fill="#6e7681" text-anchor="middle">12-26</text>
 <line x1="920.0" y1="72" x2="920.0" y2="76" stroke="#d0d7de" stroke-width="1"/>
 <text x="920.0" y="68" font-size="9" fill="#6e7681" text-anchor="middle">01-01</text>
-<line x1="501.25" y1="74" x2="501.25" y2="2238" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/>
+<line x1="501.25" y1="74" x2="501.25" y2="2936" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/>
 <text x="501.25" y="70" font-size="9" fill="#ef4444" text-anchor="middle" font-weight="600">今天</text>
 <rect x="10" y="84" width="920" height="20" rx="4" fill="#f97316" opacity="0.12"/>
 <text x="20" y="98" font-size="13" font-weight="600" fill="#f97316">AI / 云服务（31 条）</text>
@@ -207,276 +207,422 @@
 <rect x="250" y="955" width="670" height="18" rx="4" fill="#f97316" opacity="0.85"/>
 <rect x="250" y="955" width="83.75" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
 <text x="585.0" y="967.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 384 天</text>
-<rect x="10" y="978" width="920" height="20" rx="4" fill="#14b8a6" opacity="0.12"/>
-<text x="20" y="992" font-size="13" font-weight="600" fill="#14b8a6">开车线报（9 条）</text>
+<rect x="10" y="978" width="920" height="20" rx="4" fill="#eab308" opacity="0.12"/>
+<text x="20" y="992" font-size="13" font-weight="600" fill="#eab308">购物优惠（1 条）</text>
 <line x1="10" y1="1032" x2="930" y2="1032" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1018" r="3" fill="#14b8a6"/>
-<text x="24" y="1022" font-size="12" fill="#24292f">🟢 做了 Claude 网页对话站，免费…</text>
-<rect x="354.6875" y="1009" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
-<rect x="354.6875" y="1009" width="146.5625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="427.96875" y="1021.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 0 天</text>
-<line x1="10" y1="1060" x2="930" y2="1060" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1046" r="3" fill="#14b8a6"/>
-<text x="24" y="1050" font-size="12" fill="#24292f">🟢 细糠 IP！免费送几个 独享纯净…</text>
-<rect x="354.6875" y="1037" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
-<rect x="354.6875" y="1037" width="146.5625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="427.96875" y="1049.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 0 天</text>
-<line x1="10" y1="1088" x2="930" y2="1088" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1074" r="3" fill="#14b8a6"/>
-<text x="24" y="1078" font-size="12" fill="#24292f">🟢 福利继续 优惠大大的力度的纯净…</text>
-<rect x="354.6875" y="1065" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
-<rect x="354.6875" y="1065" width="146.5625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="427.96875" y="1077.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 0 天</text>
-<line x1="10" y1="1116" x2="930" y2="1116" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1102" r="3" fill="#14b8a6"/>
-<text x="24" y="1106" font-size="12" fill="#24292f">🟢 无审无甲模型上新！ 送试用福利…</text>
-<rect x="354.6875" y="1093" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
-<rect x="354.6875" y="1093" width="146.5625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="427.96875" y="1105.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 0 天</text>
-<line x1="10" y1="1144" x2="930" y2="1144" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1130" r="3" fill="#14b8a6"/>
-<text x="24" y="1134" font-size="12" fill="#24292f">🟢 Muse AI 账号购买：10 亿/310 …</text>
-<rect x="354.6875" y="1121" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
-<rect x="354.6875" y="1121" width="146.5625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="427.96875" y="1133.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 0 天</text>
-<line x1="10" y1="1172" x2="930" y2="1172" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1158" r="3" fill="#14b8a6"/>
-<text x="24" y="1162" font-size="12" fill="#24292f">🟢 [新站推广] NatieAPI | 新人福…</text>
-<rect x="375.625" y="1149" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
-<rect x="375.625" y="1149" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1161.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1200" x2="930" y2="1200" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1186" r="3" fill="#14b8a6"/>
-<text x="24" y="1190" font-size="12" fill="#24292f">🟢 [新人福利] NatieAPI 中转站 |…</text>
-<rect x="375.625" y="1177" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
-<rect x="375.625" y="1177" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1189.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1228" x2="930" y2="1228" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1214" r="3" fill="#14b8a6"/>
-<text x="24" y="1218" font-size="12" fill="#24292f">🟢 暖冬家宽福利！不限流/不限量/…</text>
-<rect x="396.5625" y="1205" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
-<rect x="396.5625" y="1205" width="109.921875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="469.84375" y="1217.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
-<line x1="10" y1="1256" x2="930" y2="1256" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1242" r="3" fill="#14b8a6"/>
-<text x="24" y="1246" font-size="12" fill="#24292f">🟢 [HyperAPI 中转站]这周继续送…</text>
-<rect x="396.5625" y="1233" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
-<rect x="396.5625" y="1233" width="109.921875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="469.84375" y="1245.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
-<rect x="10" y="1256" width="920" height="20" rx="4" fill="#22c55e" opacity="0.12"/>
-<text x="20" y="1270" font-size="13" font-weight="600" fill="#22c55e">游戏喜加一（34 条）</text>
+<circle cx="14" cy="1018" r="3" fill="#eab308"/>
+<text x="24" y="1022" font-size="12" fill="#24292f">🟢 支付宝黄金活动（领 18、15 无…</text>
+<rect x="501.25" y="1009" width="146.5625" height="18" rx="4" fill="#eab308" opacity="0.85"/>
+<rect x="501.25" y="1009" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="1021.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<rect x="10" y="1032" width="920" height="20" rx="4" fill="#14b8a6" opacity="0.12"/>
+<text x="20" y="1046" font-size="13" font-weight="600" fill="#14b8a6">开车线报（13 条）</text>
+<line x1="10" y1="1086" x2="930" y2="1086" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1072" r="3" fill="#14b8a6"/>
+<text x="24" y="1076" font-size="12" fill="#24292f">🟢 做了 Claude 网页对话站，免费…</text>
+<rect x="354.6875" y="1063" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="354.6875" y="1063" width="146.5625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="427.96875" y="1075.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 0 天</text>
+<line x1="10" y1="1114" x2="930" y2="1114" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1100" r="3" fill="#14b8a6"/>
+<text x="24" y="1104" font-size="12" fill="#24292f">🟢 细糠 IP！免费送几个 独享纯净…</text>
+<rect x="354.6875" y="1091" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="354.6875" y="1091" width="146.5625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="427.96875" y="1103.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 0 天</text>
+<line x1="10" y1="1142" x2="930" y2="1142" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1128" r="3" fill="#14b8a6"/>
+<text x="24" y="1132" font-size="12" fill="#24292f">🟢 福利继续 优惠大大的力度的纯净…</text>
+<rect x="354.6875" y="1119" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="354.6875" y="1119" width="146.5625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="427.96875" y="1131.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 0 天</text>
+<line x1="10" y1="1170" x2="930" y2="1170" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1156" r="3" fill="#14b8a6"/>
+<text x="24" y="1160" font-size="12" fill="#24292f">🟢 无审无甲模型上新！ 送试用福利…</text>
+<rect x="354.6875" y="1147" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="354.6875" y="1147" width="146.5625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="427.96875" y="1159.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 0 天</text>
+<line x1="10" y1="1198" x2="930" y2="1198" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1184" r="3" fill="#14b8a6"/>
+<text x="24" y="1188" font-size="12" fill="#24292f">🟢 Muse AI 账号购买：10 亿/310 …</text>
+<rect x="354.6875" y="1175" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="354.6875" y="1175" width="146.5625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="427.96875" y="1187.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 0 天</text>
+<line x1="10" y1="1226" x2="930" y2="1226" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1212" r="3" fill="#14b8a6"/>
+<text x="24" y="1216" font-size="12" fill="#24292f">🟢 [新站推广] NatieAPI | 新人福…</text>
+<rect x="375.625" y="1203" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="375.625" y="1203" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1215.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1254" x2="930" y2="1254" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1240" r="3" fill="#14b8a6"/>
+<text x="24" y="1244" font-size="12" fill="#24292f">🟢 [新人福利] NatieAPI 中转站 |…</text>
+<rect x="375.625" y="1231" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="375.625" y="1231" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1243.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1282" x2="930" y2="1282" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1268" r="3" fill="#14b8a6"/>
+<text x="24" y="1272" font-size="12" fill="#24292f">🟢 暖冬家宽福利！不限流/不限量/…</text>
+<rect x="396.5625" y="1259" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="396.5625" y="1259" width="109.921875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="469.84375" y="1271.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1310" x2="930" y2="1310" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1296" r="3" fill="#22c55e"/>
-<text x="24" y="1300" font-size="12" fill="#24292f">🟢 [Epic Game Store] Strange A…</text>
-<rect x="375.625" y="1287" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1287" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1299.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<circle cx="14" cy="1296" r="3" fill="#14b8a6"/>
+<text x="24" y="1300" font-size="12" fill="#24292f">🟢 [HyperAPI 中转站]这周继续送…</text>
+<rect x="396.5625" y="1287" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="396.5625" y="1287" width="109.921875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="469.84375" y="1299.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 2 天</text>
 <line x1="10" y1="1338" x2="930" y2="1338" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1324" r="3" fill="#22c55e"/>
-<text x="24" y="1328" font-size="12" fill="#24292f">🟢 [Steam] Edge of Memories - …</text>
-<rect x="375.625" y="1315" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1315" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1327.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<circle cx="14" cy="1324" r="3" fill="#14b8a6"/>
+<text x="24" y="1328" font-size="12" fill="#24292f">🟢 [KeyVia 满血中转站] 最新 GPT…</text>
+<rect x="501.25" y="1315" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="501.25" y="1315" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="1327.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
 <line x1="10" y1="1366" x2="930" y2="1366" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1352" r="3" fill="#22c55e"/>
-<text x="24" y="1356" font-size="12" fill="#24292f">🟢 [Steam] World of Warships —…</text>
-<rect x="375.625" y="1343" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1343" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1355.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<circle cx="14" cy="1352" r="3" fill="#14b8a6"/>
+<text x="24" y="1356" font-size="12" fill="#24292f">🟢 115 网盘又送空间了，免费领取…</text>
+<rect x="501.25" y="1343" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="501.25" y="1343" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="1355.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
 <line x1="10" y1="1394" x2="930" y2="1394" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1380" r="3" fill="#22c55e"/>
-<text x="24" y="1384" font-size="12" fill="#24292f">🟢 [itch.io] Trench Engr（限免…</text>
-<rect x="375.625" y="1371" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1371" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1383.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<circle cx="14" cy="1380" r="3" fill="#14b8a6"/>
+<text x="24" y="1384" font-size="12" fill="#24292f">🟢 115 周年庆福利，免费领取几十 …</text>
+<rect x="501.25" y="1371" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="501.25" y="1371" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="1383.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
 <line x1="10" y1="1422" x2="930" y2="1422" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1408" r="3" fill="#22c55e"/>
-<text x="24" y="1412" font-size="12" fill="#24292f">🟢 [itch.io] Newfound Courage…</text>
-<rect x="375.625" y="1399" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1399" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1411.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1450" x2="930" y2="1450" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1436" r="3" fill="#22c55e"/>
-<text x="24" y="1440" font-size="12" fill="#24292f">🟢 [itch.io] Teddy（限免）</text>
-<rect x="375.625" y="1427" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1427" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1439.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1478" x2="930" y2="1478" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1464" r="3" fill="#22c55e"/>
-<text x="24" y="1468" font-size="12" fill="#24292f">🟢 [itch.io] Lonely Christmas…</text>
-<rect x="375.625" y="1455" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1455" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1467.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1506" x2="930" y2="1506" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1492" r="3" fill="#22c55e"/>
-<text x="24" y="1496" font-size="12" fill="#24292f">🟢 [itch.io] Night Clerk（限免…</text>
-<rect x="375.625" y="1483" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1483" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1495.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1534" x2="930" y2="1534" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1520" r="3" fill="#22c55e"/>
-<text x="24" y="1524" font-size="12" fill="#24292f">🟢 [itch.io] Transportit（限免…</text>
-<rect x="375.625" y="1511" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1511" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1523.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1562" x2="930" y2="1562" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1548" r="3" fill="#22c55e"/>
-<text x="24" y="1552" font-size="12" fill="#24292f">🟢 [itch.io] April 24th（限免…</text>
-<rect x="375.625" y="1539" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1539" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1551.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1590" x2="930" y2="1590" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1576" r="3" fill="#22c55e"/>
-<text x="24" y="1580" font-size="12" fill="#24292f">🟢 [itch.io] Family Secrets 1 …</text>
-<rect x="375.625" y="1567" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1567" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1579.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1618" x2="930" y2="1618" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1604" r="3" fill="#22c55e"/>
-<text x="24" y="1608" font-size="12" fill="#24292f">🟢 [itch.io] Blankrelish2（限…</text>
-<rect x="375.625" y="1595" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1595" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1607.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1646" x2="930" y2="1646" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1632" r="3" fill="#22c55e"/>
-<text x="24" y="1636" font-size="12" fill="#24292f">🟢 [itch.io] Ddp（限免）</text>
-<rect x="375.625" y="1623" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1623" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1635.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1674" x2="930" y2="1674" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1660" r="3" fill="#22c55e"/>
-<text x="24" y="1664" font-size="12" fill="#24292f">🟢 [itch.io] Yuhas Nightmares…</text>
-<rect x="375.625" y="1651" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1651" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1663.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1702" x2="930" y2="1702" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1688" r="3" fill="#22c55e"/>
-<text x="24" y="1692" font-size="12" fill="#24292f">🟢 [itch.io] The Last Delivery…</text>
-<rect x="375.625" y="1679" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1679" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1691.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1730" x2="930" y2="1730" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1716" r="3" fill="#22c55e"/>
-<text x="24" y="1720" font-size="12" fill="#24292f">🟢 [itch.io] The Hollowed Pati…</text>
-<rect x="375.625" y="1707" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1707" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1719.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1758" x2="930" y2="1758" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1744" r="3" fill="#22c55e"/>
-<text x="24" y="1748" font-size="12" fill="#24292f">🟢 [itch.io] Phobolis（限免）</text>
-<rect x="375.625" y="1735" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1735" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1747.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1786" x2="930" y2="1786" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1772" r="3" fill="#22c55e"/>
-<text x="24" y="1776" font-size="12" fill="#24292f">🟢 [itch.io] Bunny Hill Horror…</text>
-<rect x="375.625" y="1763" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1763" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1775.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1814" x2="930" y2="1814" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1800" r="3" fill="#22c55e"/>
-<text x="24" y="1804" font-size="12" fill="#24292f">🟢 [itch.io] Spare Parts Episo…</text>
-<rect x="375.625" y="1791" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1791" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1803.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1842" x2="930" y2="1842" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1828" r="3" fill="#22c55e"/>
-<text x="24" y="1832" font-size="12" fill="#24292f">🟢 [itch.io] B1tmachine（限免…</text>
-<rect x="375.625" y="1819" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1819" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1831.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1870" x2="930" y2="1870" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1856" r="3" fill="#22c55e"/>
-<text x="24" y="1860" font-size="12" fill="#24292f">🟢 [itch.io] Linda Joan Prolog…</text>
-<rect x="375.625" y="1847" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="375.625" y="1847" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="448.90625" y="1859.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
-<line x1="10" y1="1898" x2="930" y2="1898" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1884" r="3" fill="#22c55e"/>
-<text x="24" y="1888" font-size="12" fill="#24292f">🟢 [Epic Game Store] julai（限…</text>
-<rect x="417.5" y="1875" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="417.5" y="1875" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="490.78125" y="1887.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
-<line x1="10" y1="1926" x2="930" y2="1926" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1912" r="3" fill="#22c55e"/>
-<text x="24" y="1916" font-size="12" fill="#24292f">🟢 [Epic Game Store] zi（限免…</text>
-<rect x="417.5" y="1903" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="417.5" y="1903" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="490.78125" y="1915.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
-<line x1="10" y1="1954" x2="930" y2="1954" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1940" r="3" fill="#22c55e"/>
-<text x="24" y="1944" font-size="12" fill="#24292f">🟢 [itch.io] Galaxy Princess Z…</text>
-<rect x="417.5" y="1931" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="417.5" y="1931" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="490.78125" y="1943.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
-<line x1="10" y1="1982" x2="930" y2="1982" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1968" r="3" fill="#22c55e"/>
-<text x="24" y="1972" font-size="12" fill="#24292f">🟢 [itch.io] Primordium（限免…</text>
-<rect x="417.5" y="1959" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="417.5" y="1959" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="490.78125" y="1971.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
-<line x1="10" y1="2010" x2="930" y2="2010" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="1996" r="3" fill="#22c55e"/>
-<text x="24" y="2000" font-size="12" fill="#24292f">🟢 [itch.io] Requiem（限免）</text>
-<rect x="417.5" y="1987" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="417.5" y="1987" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="490.78125" y="1999.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
-<line x1="10" y1="2038" x2="930" y2="2038" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="2024" r="3" fill="#22c55e"/>
-<text x="24" y="2028" font-size="12" fill="#24292f">🟢 [itch.io] In The Kingdom（…</text>
-<rect x="417.5" y="2015" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="417.5" y="2015" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="490.78125" y="2027.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
-<line x1="10" y1="2066" x2="930" y2="2066" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="2052" r="3" fill="#22c55e"/>
-<text x="24" y="2056" font-size="12" fill="#24292f">🟢 [itch.io] Drain The Lake Wi…</text>
-<rect x="417.5" y="2043" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="417.5" y="2043" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="490.78125" y="2055.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
-<line x1="10" y1="2094" x2="930" y2="2094" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="2080" r="3" fill="#22c55e"/>
-<text x="24" y="2084" font-size="12" fill="#24292f">🟢 [itch.io] A Monsters Expedi…</text>
-<rect x="417.5" y="2071" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="417.5" y="2071" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="490.78125" y="2083.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
-<line x1="10" y1="2122" x2="930" y2="2122" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="2108" r="3" fill="#22c55e"/>
-<text x="24" y="2112" font-size="12" fill="#24292f">🟢 [itch.io] Midnight Scenes T…</text>
-<rect x="417.5" y="2099" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="417.5" y="2099" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="490.78125" y="2111.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
-<line x1="10" y1="2150" x2="930" y2="2150" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="2136" r="3" fill="#22c55e"/>
-<text x="24" y="2140" font-size="12" fill="#24292f">🟢 [itch.io] B3ll（限免）</text>
-<rect x="417.5" y="2127" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="417.5" y="2127" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="490.78125" y="2139.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
-<line x1="10" y1="2178" x2="930" y2="2178" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="2164" r="3" fill="#22c55e"/>
-<text x="24" y="2168" font-size="12" fill="#24292f">🟢 Epic 免费游戏: TerraScape</text>
-<rect x="250" y="2155" width="439.6875" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="250" y="2155" width="312.178125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="469.84375" y="2167.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 9 天</text>
-<line x1="10" y1="2206" x2="930" y2="2206" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="2192" r="3" fill="#22c55e"/>
-<text x="24" y="2196" font-size="12" fill="#24292f">🟢 Epic 免费游戏: 《幽灵行者 2》</text>
-<rect x="459.375" y="2183" width="460.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="459.375" y="2183" width="47.444375" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="689.6875" y="2195.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 26 天</text>
-<line x1="10" y1="2234" x2="930" y2="2234" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
-<circle cx="14" cy="2220" r="3" fill="#22c55e"/>
-<text x="24" y="2224" font-size="12" fill="#24292f">🟢 Epic 免费游戏: Bread and Fr…</text>
-<rect x="459.375" y="2211" width="460.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
-<rect x="459.375" y="2211" width="47.444375" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
-<text x="689.6875" y="2223.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 26 天</text>
-<rect x="250" y="2246" width="14" height="10" rx="2" fill="#f97316"/><text x="270" y="2255" font-size="10" fill="#24292f">AI / 云服务</text>
-<rect x="345" y="2246" width="14" height="10" rx="2" fill="#eab308"/><text x="365" y="2255" font-size="10" fill="#24292f">购物</text>
-<rect x="405" y="2246" width="14" height="10" rx="2" fill="#ec4899"/><text x="425" y="2255" font-size="10" fill="#24292f">视频会员</text>
-<rect x="480" y="2246" width="14" height="10" rx="2" fill="#f43f5e"/><text x="500" y="2255" font-size="10" fill="#24292f">网盘</text>
-<rect x="540" y="2246" width="14" height="10" rx="2" fill="#14b8a6"/><text x="560" y="2255" font-size="10" fill="#24292f">开车</text>
-<rect x="600" y="2246" width="14" height="10" rx="2" fill="#22c55e"/><text x="620" y="2255" font-size="10" fill="#24292f">游戏</text>
-<rect x="660" y="2246" width="14" height="10" rx="2" fill="#8b5cf6"/><text x="680" y="2255" font-size="10" fill="#24292f">游戏打折</text>
-<rect x="745" y="2246" width="14" height="10" rx="2" fill="none" stroke="#888" stroke-dasharray="3,2"/><text x="765" y="2255" font-size="10" fill="#24292f">未开始</text>
-<line x1="835" y1="2244" x2="835" y2="2258" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/><text x="843" y="2255" font-size="10" fill="#24292f">今天</text>
-<text x="20" y="2278" font-size="10" fill="#6e7681">另有 51 条活动缺少明确日期，未在时间轴显示（见下方表格）</text>
+<circle cx="14" cy="1408" r="3" fill="#14b8a6"/>
+<text x="24" y="1412" font-size="12" fill="#24292f">🟢 开了个 AI / VPS 羊毛 Telegra…</text>
+<rect x="501.25" y="1399" width="146.5625" height="18" rx="4" fill="#14b8a6" opacity="0.85"/>
+<rect x="501.25" y="1399" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="1411.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<rect x="10" y="1422" width="920" height="20" rx="4" fill="#22c55e" opacity="0.12"/>
+<text x="20" y="1436" font-size="13" font-weight="600" fill="#22c55e">游戏喜加一（53 条）</text>
+<line x1="10" y1="1476" x2="930" y2="1476" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1462" r="3" fill="#22c55e"/>
+<text x="24" y="1466" font-size="12" fill="#24292f">🟢 [Epic Game Store] Strange A…</text>
+<rect x="375.625" y="1453" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1453" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1465.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1504" x2="930" y2="1504" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1490" r="3" fill="#22c55e"/>
+<text x="24" y="1494" font-size="12" fill="#24292f">🟢 [Steam] Edge of Memories - …</text>
+<rect x="375.625" y="1481" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1481" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1493.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1532" x2="930" y2="1532" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1518" r="3" fill="#22c55e"/>
+<text x="24" y="1522" font-size="12" fill="#24292f">🟢 [Steam] World of Warships —…</text>
+<rect x="375.625" y="1509" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1509" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1521.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1560" x2="930" y2="1560" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1546" r="3" fill="#22c55e"/>
+<text x="24" y="1550" font-size="12" fill="#24292f">🟢 [itch.io] Trench Engr（限免…</text>
+<rect x="375.625" y="1537" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1537" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1549.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1588" x2="930" y2="1588" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1574" r="3" fill="#22c55e"/>
+<text x="24" y="1578" font-size="12" fill="#24292f">🟢 [itch.io] Newfound Courage…</text>
+<rect x="375.625" y="1565" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1565" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1577.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1616" x2="930" y2="1616" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1602" r="3" fill="#22c55e"/>
+<text x="24" y="1606" font-size="12" fill="#24292f">🟢 [itch.io] Teddy（限免）</text>
+<rect x="375.625" y="1593" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1593" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1605.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1644" x2="930" y2="1644" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1630" r="3" fill="#22c55e"/>
+<text x="24" y="1634" font-size="12" fill="#24292f">🟢 [itch.io] Lonely Christmas…</text>
+<rect x="375.625" y="1621" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1621" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1633.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1672" x2="930" y2="1672" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1658" r="3" fill="#22c55e"/>
+<text x="24" y="1662" font-size="12" fill="#24292f">🟢 [itch.io] Night Clerk（限免…</text>
+<rect x="375.625" y="1649" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1649" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1661.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1700" x2="930" y2="1700" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1686" r="3" fill="#22c55e"/>
+<text x="24" y="1690" font-size="12" fill="#24292f">🟢 [itch.io] Transportit（限免…</text>
+<rect x="375.625" y="1677" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1677" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1689.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1728" x2="930" y2="1728" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1714" r="3" fill="#22c55e"/>
+<text x="24" y="1718" font-size="12" fill="#24292f">🟢 [itch.io] April 24th（限免…</text>
+<rect x="375.625" y="1705" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1705" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1717.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1756" x2="930" y2="1756" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1742" r="3" fill="#22c55e"/>
+<text x="24" y="1746" font-size="12" fill="#24292f">🟢 [itch.io] Family Secrets 1 …</text>
+<rect x="375.625" y="1733" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1733" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1745.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1784" x2="930" y2="1784" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1770" r="3" fill="#22c55e"/>
+<text x="24" y="1774" font-size="12" fill="#24292f">🟢 [itch.io] Blankrelish2（限…</text>
+<rect x="375.625" y="1761" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1761" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1773.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1812" x2="930" y2="1812" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1798" r="3" fill="#22c55e"/>
+<text x="24" y="1802" font-size="12" fill="#24292f">🟢 [itch.io] Ddp（限免）</text>
+<rect x="375.625" y="1789" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1789" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1801.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1840" x2="930" y2="1840" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1826" r="3" fill="#22c55e"/>
+<text x="24" y="1830" font-size="12" fill="#24292f">🟢 [itch.io] Yuhas Nightmares…</text>
+<rect x="375.625" y="1817" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1817" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1829.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1868" x2="930" y2="1868" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1854" r="3" fill="#22c55e"/>
+<text x="24" y="1858" font-size="12" fill="#24292f">🟢 [itch.io] The Last Delivery…</text>
+<rect x="375.625" y="1845" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1845" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1857.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1896" x2="930" y2="1896" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1882" r="3" fill="#22c55e"/>
+<text x="24" y="1886" font-size="12" fill="#24292f">🟢 [itch.io] The Hollowed Pati…</text>
+<rect x="375.625" y="1873" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1873" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1885.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1924" x2="930" y2="1924" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1910" r="3" fill="#22c55e"/>
+<text x="24" y="1914" font-size="12" fill="#24292f">🟢 [itch.io] Phobolis（限免）</text>
+<rect x="375.625" y="1901" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1901" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1913.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1952" x2="930" y2="1952" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1938" r="3" fill="#22c55e"/>
+<text x="24" y="1942" font-size="12" fill="#24292f">🟢 [itch.io] Bunny Hill Horror…</text>
+<rect x="375.625" y="1929" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1929" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1941.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="1980" x2="930" y2="1980" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1966" r="3" fill="#22c55e"/>
+<text x="24" y="1970" font-size="12" fill="#24292f">🟢 [itch.io] Spare Parts Episo…</text>
+<rect x="375.625" y="1957" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1957" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1969.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="2008" x2="930" y2="2008" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="1994" r="3" fill="#22c55e"/>
+<text x="24" y="1998" font-size="12" fill="#24292f">🟢 [itch.io] B1tmachine（限免…</text>
+<rect x="375.625" y="1985" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="1985" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="1997.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="2036" x2="930" y2="2036" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2022" r="3" fill="#22c55e"/>
+<text x="24" y="2026" font-size="12" fill="#24292f">🟢 [itch.io] Linda Joan Prolog…</text>
+<rect x="375.625" y="2013" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="375.625" y="2013" width="128.2421875" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="448.90625" y="2025.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 1 天</text>
+<line x1="10" y1="2064" x2="930" y2="2064" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2050" r="3" fill="#22c55e"/>
+<text x="24" y="2054" font-size="12" fill="#24292f">🟢 [Epic Game Store] julai（限…</text>
+<rect x="417.5" y="2041" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="417.5" y="2041" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="490.78125" y="2053.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<line x1="10" y1="2092" x2="930" y2="2092" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2078" r="3" fill="#22c55e"/>
+<text x="24" y="2082" font-size="12" fill="#24292f">🟢 [Epic Game Store] zi（限免…</text>
+<rect x="417.5" y="2069" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="417.5" y="2069" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="490.78125" y="2081.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<line x1="10" y1="2120" x2="930" y2="2120" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2106" r="3" fill="#22c55e"/>
+<text x="24" y="2110" font-size="12" fill="#24292f">🟢 [itch.io] Galaxy Princess Z…</text>
+<rect x="417.5" y="2097" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="417.5" y="2097" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="490.78125" y="2109.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<line x1="10" y1="2148" x2="930" y2="2148" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2134" r="3" fill="#22c55e"/>
+<text x="24" y="2138" font-size="12" fill="#24292f">🟢 [itch.io] Primordium（限免…</text>
+<rect x="417.5" y="2125" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="417.5" y="2125" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="490.78125" y="2137.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<line x1="10" y1="2176" x2="930" y2="2176" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2162" r="3" fill="#22c55e"/>
+<text x="24" y="2166" font-size="12" fill="#24292f">🟢 [itch.io] Requiem（限免）</text>
+<rect x="417.5" y="2153" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="417.5" y="2153" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="490.78125" y="2165.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<line x1="10" y1="2204" x2="930" y2="2204" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2190" r="3" fill="#22c55e"/>
+<text x="24" y="2194" font-size="12" fill="#24292f">🟢 [itch.io] In The Kingdom（…</text>
+<rect x="417.5" y="2181" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="417.5" y="2181" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="490.78125" y="2193.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<line x1="10" y1="2232" x2="930" y2="2232" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2218" r="3" fill="#22c55e"/>
+<text x="24" y="2222" font-size="12" fill="#24292f">🟢 [itch.io] Drain The Lake Wi…</text>
+<rect x="417.5" y="2209" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="417.5" y="2209" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="490.78125" y="2221.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<line x1="10" y1="2260" x2="930" y2="2260" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2246" r="3" fill="#22c55e"/>
+<text x="24" y="2250" font-size="12" fill="#24292f">🟢 [itch.io] A Monsters Expedi…</text>
+<rect x="417.5" y="2237" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="417.5" y="2237" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="490.78125" y="2249.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<line x1="10" y1="2288" x2="930" y2="2288" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2274" r="3" fill="#22c55e"/>
+<text x="24" y="2278" font-size="12" fill="#24292f">🟢 [itch.io] Midnight Scenes T…</text>
+<rect x="417.5" y="2265" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="417.5" y="2265" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="490.78125" y="2277.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<line x1="10" y1="2316" x2="930" y2="2316" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2302" r="3" fill="#22c55e"/>
+<text x="24" y="2306" font-size="12" fill="#24292f">🟢 [itch.io] B3ll（限免）</text>
+<rect x="417.5" y="2293" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="417.5" y="2293" width="91.6015625" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="490.78125" y="2305.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 3 天</text>
+<line x1="10" y1="2344" x2="930" y2="2344" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2330" r="3" fill="#22c55e"/>
+<text x="24" y="2334" font-size="12" fill="#24292f">🟢 [Epic Game Store] Skull and…</text>
+<rect x="501.25" y="2321" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2321" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2333.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2372" x2="930" y2="2372" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2358" r="3" fill="#22c55e"/>
+<text x="24" y="2362" font-size="12" fill="#24292f">🟢 [Epic Game Store] pinlody-m…</text>
+<rect x="501.25" y="2349" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2349" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2361.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2400" x2="930" y2="2400" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2386" r="3" fill="#22c55e"/>
+<text x="24" y="2390" font-size="12" fill="#24292f">🟢 [Epic Game Store] wondering…</text>
+<rect x="501.25" y="2377" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2377" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2389.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2428" x2="930" y2="2428" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2414" r="3" fill="#22c55e"/>
+<text x="24" y="2418" font-size="12" fill="#24292f">🟢 [Steam] world-of-warships-s…</text>
+<rect x="501.25" y="2405" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2405" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2417.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2456" x2="930" y2="2456" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2442" r="3" fill="#22c55e"/>
+<text x="24" y="2446" font-size="12" fill="#24292f">🟢 [Epic Game Store] dying-lig…</text>
+<rect x="501.25" y="2433" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2433" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2445.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2484" x2="930" y2="2484" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2470" r="3" fill="#22c55e"/>
+<text x="24" y="2474" font-size="12" fill="#24292f">🟢 [Steam] edge-of-memories-le…</text>
+<rect x="501.25" y="2461" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2461" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2473.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2512" x2="930" y2="2512" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2498" r="3" fill="#22c55e"/>
+<text x="24" y="2502" font-size="12" fill="#24292f">🟢 [Epic Game Store] dying-lig…</text>
+<rect x="501.25" y="2489" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2489" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2501.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2540" x2="930" y2="2540" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2526" r="3" fill="#22c55e"/>
+<text x="24" y="2530" font-size="12" fill="#24292f">🟢 [itch.io] The Retrospection…</text>
+<rect x="501.25" y="2517" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2517" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2529.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2568" x2="930" y2="2568" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2554" r="3" fill="#22c55e"/>
+<text x="24" y="2558" font-size="12" fill="#24292f">🟢 [itch.io] Holiday Harry（限…</text>
+<rect x="501.25" y="2545" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2545" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2557.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2596" x2="930" y2="2596" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2582" r="3" fill="#22c55e"/>
+<text x="24" y="2586" font-size="12" fill="#24292f">🟢 [itch.io] Merry Crisis Vn（…</text>
+<rect x="501.25" y="2573" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2573" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2585.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2624" x2="930" y2="2624" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2610" r="3" fill="#22c55e"/>
+<text x="24" y="2614" font-size="12" fill="#24292f">🟢 [itch.io] Sealed Fortress（…</text>
+<rect x="501.25" y="2601" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2601" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2613.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2652" x2="930" y2="2652" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2638" r="3" fill="#22c55e"/>
+<text x="24" y="2642" font-size="12" fill="#24292f">🟢 [itch.io] Will Glow The Wis…</text>
+<rect x="501.25" y="2629" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2629" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2641.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2680" x2="930" y2="2680" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2666" r="3" fill="#22c55e"/>
+<text x="24" y="2670" font-size="12" fill="#24292f">🟢 [itch.io] Selvema Ii Carlos…</text>
+<rect x="501.25" y="2657" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2657" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2669.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2708" x2="930" y2="2708" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2694" r="3" fill="#22c55e"/>
+<text x="24" y="2698" font-size="12" fill="#24292f">🟢 [itch.io] Pinkie Pies Cupca…</text>
+<rect x="501.25" y="2685" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2685" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2697.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2736" x2="930" y2="2736" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2722" r="3" fill="#22c55e"/>
+<text x="24" y="2726" font-size="12" fill="#24292f">🟢 [itch.io] Nightbell（限免）</text>
+<rect x="501.25" y="2713" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2713" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2725.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2764" x2="930" y2="2764" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2750" r="3" fill="#22c55e"/>
+<text x="24" y="2754" font-size="12" fill="#24292f">🟢 [itch.io] Amen The Quiet Ex…</text>
+<rect x="501.25" y="2741" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2741" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2753.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2792" x2="930" y2="2792" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2778" r="3" fill="#22c55e"/>
+<text x="24" y="2782" font-size="12" fill="#24292f">🟢 [itch.io] Gyossait Deluxe E…</text>
+<rect x="501.25" y="2769" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2769" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2781.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2820" x2="930" y2="2820" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2806" r="3" fill="#22c55e"/>
+<text x="24" y="2810" font-size="12" fill="#24292f">🟢 [itch.io] Silent Still 3 Fu…</text>
+<rect x="501.25" y="2797" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2797" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2809.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2848" x2="930" y2="2848" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2834" r="3" fill="#22c55e"/>
+<text x="24" y="2838" font-size="12" fill="#24292f">🟢 [itch.io] Demonheart（限免…</text>
+<rect x="501.25" y="2825" width="146.5625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="501.25" y="2825" width="18.3203125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="574.53125" y="2837.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 7 天</text>
+<line x1="10" y1="2876" x2="930" y2="2876" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2862" r="3" fill="#22c55e"/>
+<text x="24" y="2866" font-size="12" fill="#24292f">🟢 Epic 免费游戏: TerraScape</text>
+<rect x="250" y="2853" width="439.6875" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="250" y="2853" width="312.178125" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="469.84375" y="2865.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 9 天</text>
+<line x1="10" y1="2904" x2="930" y2="2904" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2890" r="3" fill="#22c55e"/>
+<text x="24" y="2894" font-size="12" fill="#24292f">🟢 Epic 免费游戏: 《幽灵行者 2》</text>
+<rect x="459.375" y="2881" width="460.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="459.375" y="2881" width="47.444375" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="689.6875" y="2893.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 26 天</text>
+<line x1="10" y1="2932" x2="930" y2="2932" stroke="#d0d7de" stroke-width="0.5" opacity="0.5"/>
+<circle cx="14" cy="2918" r="3" fill="#22c55e"/>
+<text x="24" y="2922" font-size="12" fill="#24292f">🟢 Epic 免费游戏: Bread and Fr…</text>
+<rect x="459.375" y="2909" width="460.625" height="18" rx="4" fill="#22c55e" opacity="0.85"/>
+<rect x="459.375" y="2909" width="47.444375" height="18" rx="4" fill="#ffffff" opacity="0.35"/>
+<text x="689.6875" y="2921.0" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="600">剩 26 天</text>
+<rect x="250" y="2944" width="14" height="10" rx="2" fill="#f97316"/><text x="270" y="2953" font-size="10" fill="#24292f">AI / 云服务</text>
+<rect x="345" y="2944" width="14" height="10" rx="2" fill="#eab308"/><text x="365" y="2953" font-size="10" fill="#24292f">购物</text>
+<rect x="405" y="2944" width="14" height="10" rx="2" fill="#ec4899"/><text x="425" y="2953" font-size="10" fill="#24292f">视频会员</text>
+<rect x="480" y="2944" width="14" height="10" rx="2" fill="#f43f5e"/><text x="500" y="2953" font-size="10" fill="#24292f">网盘</text>
+<rect x="540" y="2944" width="14" height="10" rx="2" fill="#14b8a6"/><text x="560" y="2953" font-size="10" fill="#24292f">开车</text>
+<rect x="600" y="2944" width="14" height="10" rx="2" fill="#22c55e"/><text x="620" y="2953" font-size="10" fill="#24292f">游戏</text>
+<rect x="660" y="2944" width="14" height="10" rx="2" fill="#8b5cf6"/><text x="680" y="2953" font-size="10" fill="#24292f">游戏打折</text>
+<rect x="745" y="2944" width="14" height="10" rx="2" fill="none" stroke="#888" stroke-dasharray="3,2"/><text x="765" y="2953" font-size="10" fill="#24292f">未开始</text>
+<line x1="835" y1="2942" x2="835" y2="2956" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/><text x="843" y="2953" font-size="10" fill="#24292f">今天</text>
+<text x="20" y="2976" font-size="10" fill="#6e7681">另有 51 条活动缺少明确日期，未在时间轴显示（见下方表格）</text>
 </svg>
