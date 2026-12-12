@@ -611,9 +611,11 @@ api_call('PUT', 'actions/secrets/SECRET_NAME', {
 - 某分类今天没抓 → status 一直是 "upcoming" → SVG 画虚线
 - **修复**：finalize() 里先 refresh_status 再 generate_svg；svg_calendar.py 用 status_of() 实时计算
 
-### 8.5 文档与功能可用性验证（2026-12-12 交接验证）
+### 8.5 文档与功能可用性验证（2026-12-12 交接验证，含二次复核）
 
-> 本节是上一任 AI 离任前对全仓文档的功能验证记录，供下一任信任基线。
+> 本节是离任 AI 对全仓文档的功能验证记录，供下一任信任基线。
+
+**第一轮（功能实跑）**：
 
 | 验证项 | 方法 | 结果 |
 |--------|------|------|
@@ -624,6 +626,21 @@ api_call('PUT', 'actions/secrets/SECRET_NAME', {
 | PENDING_URLS.md 机制 | 格式与 scripts/collect.py:190 消费逻辑比对 | 机制完整，历史处理记录真实 ✅ |
 | 归档索引 | docs/archive/index.json 加载 | 459 条，可正常解析 ✅ |
 | 前端数据 | docs/data/activities.json 加载 | 155 条 list，meta.json 键完整 ✅ |
+| 用户侧文档通读 | 快速开始/本地调试/自定义/常见问题/Fork指南/工作原理/日常更新指南/ai_guide 逐篇通读 | 发现 3 类偏差（下），已当场修正 ✅ |
+
+**第二轮（用户侧文档逐篇复核，发现并已修正的偏差）**：
+
+1. **时段错误 11:41 → 10:41（6 处）**：cron `41 2 * * *` = UTC 02:41 = 北京 **10:41**，
+   但快速开始/日常更新指南/工作原理/ai_guide/AGENT.md(×2) 写成 11:41（表格里 cron 列与
+   北京时间列自相矛盾）。2026-11-15 交接曾修过同类"+1 小时"问题但未修全。已全仓清零。
+2. **drive 描述过时（3 处）**：快速开始/日常更新指南/本地调试仍写「V2EX 开车线报」，
+   实际 drive 源已扩为 V2EX（cloud/promotions/deals 3 节点）+ Linux.do。已同步。
+3. **`parser: "generic"` 表述误导（自定义.md）**：分发代码无 `generic` 专用分支，它走
+   `else` 兜底的通用博客解析（`parse_blog_articles`）——**能工作但非显式 parser 名**。
+   已改为明确说明 + 附当前全部专用 parser 清单（itad/itchio/ggdeals/reddit_json/
+   reddit_rss/v2ex_json/v2ex_promotions/v2ex_deals/linuxdo_json/ruanyifeng）。
+4. 顺带：15:53 时段描述去掉 Reddit（源已失效，见问题 9）；工作原理.md 补一句
+   「模式判断按 github.event.schedule 匹配」（配合问题 10 修复）。
 
 **结论**：文档描述与实际功能一致，可放心按 SOP 操作。
 

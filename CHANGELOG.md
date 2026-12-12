@@ -1,5 +1,25 @@
 # 更新日志
 
+## 2026-12-12 交接版本：文档二次核对 + 新信息源 + workflow 错配修复
+
+> 本条目是开发 AI 的交接清单（DEV_GUIDE.md 8.5 节有完整验证记录，问题 1-10 为全量问题清单）。
+
+- **新增信息源**：drive 分区 `SOURCES` 从 2 源扩到 4 源——V2EX deals 节点
+  （Actions 实测稳定 4 条/次）、Linux.do 论坛（JSON+RSS 双 parser，代码完备，
+  线上被 Cloudflare 403 降级待激活，方案见 DEV_GUIDE 8.5）
+- **修复 workflow 时段错配**（问题 10，高危静默 bug）：模式判断从「运行时刻 UTC 小时
+  精确匹配」改为 `github.event.schedule`（触发的 cron 表达式，不受 Actions 延迟影响）；
+  此前 cron 高峰延迟导致 12-11 三个抓取时段被静默吃掉（run 显示 success 实则只跑了 finalize）
+- **修复全仓文档时段错误**：6 处「11:41」→「10:41」（快速开始/日常更新指南/工作原理/
+  ai_guide/AGENT.md ×2，cron `41 2 * * *` = 北京 10:41；2026-11-15 曾修过同类 +1 小时
+  问题但未修全）+ drive 描述同步为 V2EX 3 节点 + Linux.do
+- **澄清 `parser: generic` 语义**（自定义.md）：generic 并非显式 parser 名，走 else 兜底的
+  通用博客解析；附当前全部专用 parser 清单
+- **发现 Reddit 存量源静默失效**（问题 9）：Reddit 全局封锁匿名 RSS（404），games 分区
+  FreeGameFindings 源早已失效（games 数据靠 ITAD+itch.io 支撑），修复选项三选一待定
+- **文档功能验证**（8.5 节）：collect.py 11 个子命令全部实跑 exit=0、README 无断链、
+  数据结构与文档一致、PENDING_URLS/前端资源/归档索引全部可用
+
 ## 2026-11-15（晚）交接版本：全文档核对 + 功能闭环 + 日常维护 SOP
 
 > 本条目是开发 AI 的交接清单：所有文档已逐一核对并与实际行为对齐，历史遗留问题全部关闭。
