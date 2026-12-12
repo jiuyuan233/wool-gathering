@@ -627,27 +627,30 @@ api_call('PUT', 'actions/secrets/SECRET_NAME', {
 
 **结论**：文档描述与实际功能一致，可放心按 SOP 操作。
 
-### 新增信息源（2026-12-12，待 Actions 实测）
+### 新增信息源（2026-12-12，含 Actions 在线实测）
 
-drive 分区的 `SOURCES`（scripts/blog_collector.py）从 2 源扩到 4 源：
+drive 分区的 `SOURCES`（scripts/blog_collector.py）从 2 源扩到 5 源：
 
-| 源 | API | 解析器 | 分流 |
-|----|-----|--------|------|
-| V2EX-deals | `v2ex.com/api/topics/show.json?node_name=deals` | `parse_v2ex_deals` | 开车词→drive，购物词→shopping，价值词→drive |
-| LinuxDo-latest | `linux.do/latest.json`（失败自动降级 `top.json`） | `parse_linuxdo_topics` | 六路分流：drive→open-source→shopping→video-vip→netdisk-vip→ai |
+| 源 | API | 解析器 | 在线实测（run #364/#366） | 分流 |
+|----|-----|--------|--------------------------|------|
+| V2EX-deals | `v2ex.com/api/topics/show.json?node_name=deals` | `parse_v2ex_deals` | ✅ 稳定提取 4 条 | 开车词→drive，购物词→shopping，价值词→drive |
+| LinuxDo-latest | `linux.do/latest.rss`（优先）→ latest.json → top.json | `parse_linuxdo_rss` / `parse_linuxdo_topics`（按响应格式自动选择） | ❌ 三端点全部 CF 403（见下） | 六路分流：drive→open-source→shopping→video-vip→netdisk-vip→ai |
+| Reddit-Freebies | `reddit.com/r/Freebies/.rss` | `parse_rss`（parser 名 `reddit_freebies_rss`） | ✅ RSS 通道与 games 分区 FreeGameFindings 同款已验证可达 | 统一归 drive，价值词过滤，限 10 条 |
 
 **开发注意**：
-- 两个新 parser 已用模拟数据全分支测试通过（含畸形输入：非 JSON/空 topic_list/缺字段均安全返回空列表）
+- 三个新 parser 已用模拟数据全分支测试通过（含畸形输入：非 JSON/非 RSS/空列表/缺字段均安全返回空列表）
 - 开源条目 `end_days=None` → `end_date=""`，遵守「开源工具不写 end_date」铁律（AGENT.md）
 - V2EX deals API 与已稳定运行的 cloud/promotions 节点同构（同一 API 端点不同 node_name）
-- **2026-12-12 在线实测**（手动 dispatch run #364）：V2EX-deals 抓取成功（提取 4 条）；
-  Linux.do 的 latest.json / top.json 均被 **Cloudflare 403** 拦截（urllib TLS 指纹被识别）
-- **修复**：Linux.do 改用 Discourse 的 `latest.rss` 端点优先（RSS 对爬虫宽松，无 CF 挑战），
-  JSON 端点保留兜底；`parse_linuxdo_rss` 与 JSON 版共用 `_classify_linuxdo` 六路分流；
-  parser 分发处按响应首字符自动识别 JSON/RSS。RSS 版已通过 CDATA/转义/去重/畸形输入全分支测试
-- **下一任请复查首个 drive 时段（北京 10:41）日志**：确认 `LinuxDo-latest` 经 RSS 端点抓取成功；
-  若 RSS 也 403，考虑加 `LINUXDO_COOKIE` 环境变量（Discourse 的 `_t` cookie）或换
-  `https://linux.do/top.rss`
+- **2026-12-12 在线实测**（手动 dispatch run #364/#366）：V2EX-deals 抓取成功（稳定提取 4 条）；
+  **Linux.do 全端点（latest.rss / latest.json / top.json）均被 Cloudflare 403**——响应 150ms 即拒绝，
+  是 CF 边缘拦截（GitHub Actions IP / urllib TLS 指纹），非源站行为，RSS 端点也不例外
+- **Linux.do 现状：代码与测试完备但线上不可达，处于降级状态**（抓取失败自动跳过，不影响其他源）。
+  JSON 版与 RSS 版 parser 共用 `_classify_linuxdo` 六路分流；一旦网络层打通立即生效。激活方案（按优先级）：
+  1. Playwright 渲染 `https://linux.do/latest`（项目已有基建，小黑盒同款；注意 CF turnstile 可能拦无头浏览器）
+  2. 加 `LINUXDO_COOKIE` 环境变量（Discourse `_t` cookie）注入 fetch 的 HEADERS
+  3. RSSHub 公共实例中转（稳定性差，不推荐长期依赖）
+- **Reddit-Freebies**：复用 games 分区已验证可达的 Reddit RSS 通道（r/FreeGameFindings 同款），
+  价值词过滤 + 限 10 条；`parse_rss` 会给标题追加 `（Reddit-Freebies）` 后缀（既有行为，非 bug）
 
 ### 问题 7：GitHub token 暴露风险
 
