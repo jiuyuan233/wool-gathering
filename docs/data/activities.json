@@ -28,7 +28,7 @@
     "source_url": "https://www.iplaysoft.com/p/racknerd",
     "claim_url": "https://www.iplaysoft.com/p/racknerd",
     "start_date": "2026-12-02",
-    "end_date": "2026-12-18",
+    "end_date": "2026-12-19",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -37,11 +37,11 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "status": "active",
-    "progress_pct": 64.7,
-    "total_days": 17,
-    "days_left": 6
+    "progress_pct": 61.1,
+    "total_days": 18,
+    "days_left": 7
   },
   {
     "id": "2026-mac-bundlehunt-44-app-5fb002372d",
@@ -50,7 +50,7 @@
     "source_url": "https://www.iplaysoft.com/news/6651",
     "claim_url": "https://www.iplaysoft.com/news/6651",
     "start_date": "2026-12-02",
-    "end_date": "2026-12-18",
+    "end_date": "2026-12-19",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -59,11 +59,11 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "status": "active",
-    "progress_pct": 64.7,
-    "total_days": 17,
-    "days_left": 6
+    "progress_pct": 61.1,
+    "total_days": 18,
+    "days_left": 7
   },
   {
     "id": "racknerd-2026-15-98-vps-2026-1-7d5d343632",
@@ -72,7 +72,7 @@
     "source_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
     "claim_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
     "start_date": "2026-12-02",
-    "end_date": "2026-12-18",
+    "end_date": "2026-12-19",
     "value": "",
     "requirements": [],
     "description": "来源: 小众软件",
@@ -81,11 +81,11 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "status": "active",
-    "progress_pct": 64.7,
-    "total_days": 17,
-    "days_left": 6
+    "progress_pct": 61.1,
+    "total_days": 18,
+    "days_left": 7
   },
   {
     "id": "30-ai-agent-21142da738",
@@ -94,7 +94,7 @@
     "source_url": "https://www.iplaysoft.com/qwenwork.html",
     "claim_url": "https://www.iplaysoft.com/qwenwork.html",
     "start_date": "2026-12-08",
-    "end_date": "2026-12-18",
+    "end_date": "2026-12-19",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -103,11 +103,11 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "status": "active",
-    "progress_pct": 45.5,
-    "total_days": 11,
-    "days_left": 6
+    "progress_pct": 41.7,
+    "total_days": 12,
+    "days_left": 7
   },
   {
     "id": "ai-agent-5cecfcac",
@@ -1216,7 +1216,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1600,7 +1600,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1622,7 +1622,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1710,7 +1710,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1732,7 +1732,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
