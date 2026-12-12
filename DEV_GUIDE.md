@@ -639,9 +639,15 @@ drive 分区的 `SOURCES`（scripts/blog_collector.py）从 2 源扩到 4 源：
 **开发注意**：
 - 两个新 parser 已用模拟数据全分支测试通过（含畸形输入：非 JSON/空 topic_list/缺字段均安全返回空列表）
 - 开源条目 `end_days=None` → `end_date=""`，遵守「开源工具不写 end_date」铁律（AGENT.md）
-- V2EX deals API 与已稳定运行的 cloud/promotions 节点同构（同一 API 端点不同 node_name），Actions 海外 runner 可达性等同
-- Linux.do 是 Discourse 标准论坛，`latest.json` 返回 `topic_list.topics[]`，帖子 URL 格式 `linux.do/t/topic/{id}`
-- 本地（国内出口）无法直连这两个 API 验证线上数据，**下一任接手后请检查首个 drive 时段 Actions 日志**（北京时间 10:41）确认 V2EX-deals / LinuxDo-latest 抓取成功；若 Linux.do 两个 URL 都 403/超时，可改用 `https://linux.do/top.json?period=daily` 或加 cookie 环境变量
+- V2EX deals API 与已稳定运行的 cloud/promotions 节点同构（同一 API 端点不同 node_name）
+- **2026-12-12 在线实测**（手动 dispatch run #364）：V2EX-deals 抓取成功（提取 4 条）；
+  Linux.do 的 latest.json / top.json 均被 **Cloudflare 403** 拦截（urllib TLS 指纹被识别）
+- **修复**：Linux.do 改用 Discourse 的 `latest.rss` 端点优先（RSS 对爬虫宽松，无 CF 挑战），
+  JSON 端点保留兜底；`parse_linuxdo_rss` 与 JSON 版共用 `_classify_linuxdo` 六路分流；
+  parser 分发处按响应首字符自动识别 JSON/RSS。RSS 版已通过 CDATA/转义/去重/畸形输入全分支测试
+- **下一任请复查首个 drive 时段（北京 10:41）日志**：确认 `LinuxDo-latest` 经 RSS 端点抓取成功；
+  若 RSS 也 403，考虑加 `LINUXDO_COOKIE` 环境变量（Discourse 的 `_t` cookie）或换
+  `https://linux.do/top.rss`
 
 ### 问题 7：GitHub token 暴露风险
 

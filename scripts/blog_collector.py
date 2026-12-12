@@ -510,13 +510,34 @@ def parse_v2ex_deals(json_text: str) -> list[dict]:
     return acts
 
 
+def _classify_linuxdo(title: str, tid_url: str) -> dict | None:
+    """Linux.do 帖子标题 → 分类条目（六路分流，含开源 end_date 为空铁律）。
+
+    分流顺序与 parse_blog_articles 一致：
+    drive → open-source → shopping → video-vip → netdisk-vip → ai。
+    返回 None 表示跳过（与羊毛无关）。
+    """
+    if is_drive_post(title):
+        return _activity(title, tid_url, "LinuxDo", "drive")
+    if is_open_source(title):
+        return _activity(title, tid_url, "LinuxDo", "open-source",
+                         end_days=None)  # 铁律：开源工具不写 end_date
+    if is_shopping(title):
+        return _activity(title, tid_url, "LinuxDo", "shopping")
+    if is_video_vip(title):
+        return _activity(title, tid_url, "LinuxDo", "video-vip")
+    if is_netdisk_vip(title):
+        return _activity(title, tid_url, "LinuxDo", "netdisk-vip")
+    if is_wool_related(title):
+        return _activity(title, tid_url, "LinuxDo", "ai")
+    return None
+
+
 def parse_linuxdo_topics(json_text: str) -> list[dict]:
     """Linux.do（Discourse）latest.json: 羊毛帖多路分流。
 
     Linux.do 是国内活跃的开发者社区，AI 套餐白菜价 / 开车 /
-    开源工具发布帖很多。分流顺序与 parse_blog_articles 一致：
-    drive → open-source → shopping → video-vip → netdisk-vip → ai。
-    开源工具条目 end_days=None（长期免费不写 end_date，AGENT.md 铁律）。
+    开源工具发布帖很多。分流逻辑见 _classify_linuxdo。
     """
     acts = []
     try:
@@ -529,36 +550,36 @@ def parse_linuxdo_topics(json_text: str) -> list[dict]:
         tid = t.get("id")
         if not title or not tid:
             continue
-        if is_drive_post(title):
-            acts.append(_activity(
-                title, f"https://linux.do/t/topic/{tid}",
-                "LinuxDo", "drive",
-            ))
-        elif is_open_source(title):
-            acts.append(_activity(
-                title, f"https://linux.do/t/topic/{tid}",
-                "LinuxDo", "open-source", end_days=None,
-            ))
-        elif is_shopping(title):
-            acts.append(_activity(
-                title, f"https://linux.do/t/topic/{tid}",
-                "LinuxDo", "shopping",
-            ))
-        elif is_video_vip(title):
-            acts.append(_activity(
-                title, f"https://linux.do/t/topic/{tid}",
-                "LinuxDo", "video-vip",
-            ))
-        elif is_netdisk_vip(title):
-            acts.append(_activity(
-                title, f"https://linux.do/t/topic/{tid}",
-                "LinuxDo", "netdisk-vip",
-            ))
-        elif is_wool_related(title):
-            acts.append(_activity(
-                title, f"https://linux.do/t/topic/{tid}",
-                "LinuxDo", "ai",
-            ))
+        act = _classify_linuxdo(title, f"https://linux.do/t/topic/{tid}")
+        if act:
+            acts.append(act)
+    return acts
+
+
+def parse_linuxdo_rss(xml_text: str) -> list[dict]:
+    """Linux.do（Discourse）latest.rss: RSS 2.0 版羊毛帖分流。
+
+    JSON 端点（latest.json/top.json）被 Cloudflare 拦 403（2026-12-12
+    Actions 实测），Discourse 的 .rss 端点对爬虫宽松。title/link 与
+    JSON 版同源，分流逻辑复用 _classify_linuxdo。
+    """
+    acts = []
+    seen: set[str] = set()
+    items = re.findall(r"<item[^>]*>(.*?)</item>", xml_text, re.S)
+    for e in items:
+        title_m = re.search(r"<title[^>]*>(.*?)</title>", e, re.S)
+        link_m = re.search(r"<link[^>]*>(.*?)</link>", e, re.S)
+        if not title_m or not link_m:
+            continue
+        title = _html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "",
+                                      title_m.group(1))).strip()
+        url = link_m.group(1).strip()
+        if not title or not url or url in seen:
+            continue
+        seen.add(url)
+        act = _classify_linuxdo(title, url)
+        if act:
+            acts.append(act)
     return acts
 
 
@@ -599,6 +620,8 @@ SOURCES: dict[str, list[dict]] = {
          "parser": "v2ex_deals"},
         {"name": "LinuxDo-latest",
          "urls": [
+             # RSS 优先：JSON 端点被 Cloudflare 403（2026-12-12 Actions 实测）
+             "https://linux.do/latest.rss",
              "https://linux.do/latest.json",
              "https://linux.do/top.json",
          ],
@@ -667,7 +690,11 @@ def collect_blog_activities(category: str) -> list[dict]:
                 # 限制 15 条，避免过多
                 acts = acts[:15]
             elif parser == "linuxdo_json":
-                acts = parse_linuxdo_topics(text)
+                # 自动识别格式：JSON（latest.json）或 RSS（latest.rss 优先，绕 CF 403）
+                if text.lstrip().startswith("{"):
+                    acts = parse_linuxdo_topics(text)
+                else:
+                    acts = parse_linuxdo_rss(text)
                 # 限制 20 条，避免过多
                 acts = acts[:20]
             elif parser == "ruanyifeng":
