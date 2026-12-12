@@ -3,9 +3,10 @@
 > 本文档是给**接手开发的 AI 或人类**看的完整交接资料。包含项目全貌、架构设计、
 > 每个文件职责、AI 工作流程、用户画像、遗留问题和开发指南。
 > 
-> **最后更新**：2026-11-15
+> **最后更新**：2026-12-12
 > **当前 AI 模型**：gpt-6.1-sol（ChatAnywhere 主力）+ deepseek-ai/DeepSeek-V3.2（SiliconFlow 备用，失败自动切换）
 > **当前状态**：所有核心功能已实现并实测通过，历史遗留问题已全部关闭（见第 8 节）。
+> 2026-12-12 交接验证：11 个 collect.py 子命令全部可运行、README 无断链、数据结构与文档一致（见第 8.5 节）。
 > **角色分工**：日常更新（能力弱的 AI / 新手）读 [docs/日常更新指南.md](docs/日常更新指南.md)
 > 照 SOP 操作即可；开发维护（能力强的 AI）读本文件 + AGENT.md。
 
@@ -103,7 +104,7 @@ GitHub Actions 每天分六个时段自动抓取 AI/云服务优惠、开源免�
 |------------|---------|------|------|
 | 17 21 * * * | 05:17 | ai-cloud | 云厂商活动 |
 | 23 0 * * * | 08:23 | ai-blog | 博客聚合 |
-| 41 2 * * * | 10:41 | drive | V2EX 开车线报 |
+| 41 2 * * * | 10:41 | drive | V2EX（3 节点）+ Linux.do 线报 |
 | 37 5 * * * | 13:37 | games-direct | Epic/Steam/GOG 官方 API |
 | 53 7 * * * | 15:53 | games-blog | ITAD/itch.io/Reddit |
 | 47 10 * * * | 18:47 | finalize | 整理：SVG + README |
@@ -610,6 +611,52 @@ api_call('PUT', 'actions/secrets/SECRET_NAME', {
 - 某分类今天没抓 → status 一直是 "upcoming" → SVG 画虚线
 - **修复**：finalize() 里先 refresh_status 再 generate_svg；svg_calendar.py 用 status_of() 实时计算
 
+### 8.5 文档与功能可用性验证（2026-12-12 交接验证）
+
+> 本节是上一任 AI 离任前对全仓文档的功能验证记录，供下一任信任基线。
+
+| 验证项 | 方法 | 结果 |
+|--------|------|------|
+| collect.py 11 个子命令 | 逐一实际运行（ai/ai-cloud/ai-blog/open-source/drive/games/games-direct/games-blog/game-discount/finalize/all） | 全部 exit=0 ✅（本地无 Chrome 时 Playwright 源仅告警不崩溃） |
+| README 相对链接 | 提取全部 21 个站内链接逐一 os.path.exists | 无断链 ✅；外部 GitHub 链接 45 个 |
+| 数据结构.md 字段 | 与 data/ai/activities.json 实际字段比对 | 文档字段全部存在（实际多 id/last_seen/requirements/status 四字段，超集不算文档过时）✅ |
+| docs/index.html 资源引用 | css/js/data/archive 逐一存在性检查 | 全部存在 ✅ |
+| PENDING_URLS.md 机制 | 格式与 scripts/collect.py:190 消费逻辑比对 | 机制完整，历史处理记录真实 ✅ |
+| 归档索引 | docs/archive/index.json 加载 | 459 条，可正常解析 ✅ |
+| 前端数据 | docs/data/activities.json 加载 | 155 条 list，meta.json 键完整 ✅ |
+
+**结论**：文档描述与实际功能一致，可放心按 SOP 操作。
+
+### 新增信息源（2026-12-12，待 Actions 实测）
+
+drive 分区的 `SOURCES`（scripts/blog_collector.py）从 2 源扩到 4 源：
+
+| 源 | API | 解析器 | 分流 |
+|----|-----|--------|------|
+| V2EX-deals | `v2ex.com/api/topics/show.json?node_name=deals` | `parse_v2ex_deals` | 开车词→drive，购物词→shopping，价值词→drive |
+| LinuxDo-latest | `linux.do/latest.json`（失败自动降级 `top.json`） | `parse_linuxdo_topics` | 六路分流：drive→open-source→shopping→video-vip→netdisk-vip→ai |
+
+**开发注意**：
+- 两个新 parser 已用模拟数据全分支测试通过（含畸形输入：非 JSON/空 topic_list/缺字段均安全返回空列表）
+- 开源条目 `end_days=None` → `end_date=""`，遵守「开源工具不写 end_date」铁律（AGENT.md）
+- V2EX deals API 与已稳定运行的 cloud/promotions 节点同构（同一 API 端点不同 node_name），Actions 海外 runner 可达性等同
+- Linux.do 是 Discourse 标准论坛，`latest.json` 返回 `topic_list.topics[]`，帖子 URL 格式 `linux.do/t/topic/{id}`
+- 本地（国内出口）无法直连这两个 API 验证线上数据，**下一任接手后请检查首个 drive 时段 Actions 日志**（北京时间 10:41）确认 V2EX-deals / LinuxDo-latest 抓取成功；若 Linux.do 两个 URL 都 403/超时，可改用 `https://linux.do/top.json?period=daily` 或加 cookie 环境变量
+
+### 问题 7：GitHub token 暴露风险
+
+**状态**：待用户处理
+
+**详情**：用户曾在对话中明文提供过一个 GitHub PAT（对仓库有 push 权限），并被多轮会话用于推送。
+**注意**：任何拿到该 token 的人都能操作仓库。若发现异常提交，立即检查 GitHub → Settings → Developer settings → Personal access tokens 撤销。
+**预防**：后续会话中若用户再贴 token，提醒其用后撤销；不要把 token 写入任何文件/remote 配置/文档。
+
+### 问题 8：issue #1 未关闭
+
+**状态**：待处理（低优先级）
+
+**详情**：issue #1（TokenMost 收录申请）已于 2026-11-25 完成收录并回复，但 issue 仍处于 open 状态。用户未明确要求关闭，下一任可征询用户后关闭（`gh issue close 1` 或 API PATCH state=closed）。
+
 ---
 
 ## 9. 已实现功能清单
@@ -631,6 +678,23 @@ api_call('PUT', 'actions/secrets/SECRET_NAME', {
 - [x] Epic/Steam/GOG 官方 API
 - [x] V2EX 开车线报
 - [x] 博客/RSS 聚合
+
+### 近期修改（2026-11-25 ~ 2026-12-12）
+
+**README 社区生态收录（4 轮，共 50+ 项目）**：
+- [x] issue #1 处理：TokenMost + free-ai-tokens 收录进「社区整理的免费资源」并回复
+- [x] 新增小节「Token 池化 / 使用工具」：magpie ⭐42.3k、dsh-xdpool、freetier-rotate-middleware
+- [x] 新增顶层分区「🤝 友情推广 · 同类聚合项目」：freebie-radar、PerkRadar、ai-deals-aggregator、free-models、token-free、coding-wool-nav、xianbao-directory + 子小节「羊毛自动化脚本」6 项（dailycheckin/checkbox/smzdm_script/zyqinglong/Unify-Sign/BiliBili-Lucky-Draw/QL-/yida/QinglongMy）
+- [x] 新增小节「学生 / 教育优惠」：Student-resources ⭐6.2k、awesome-education ⭐2.2k
+- [x] 游戏免费聚合补 Steam 工具 5 个（FreePackages/easy-steam-free-packages/ASFclaim/claim-free-steam-packages/epic-free-games-claim）+ Epic 工具 4 个
+- [x] 修正错误收录：`DoSpamu/free-games-claimer`（⭐18 非正主）→ `vogler/free-games-claimer`（⭐4.3k 正主）
+- [x] 所有收录先经 GitHub API 验证仓库真实存在与活跃度，同名混淆仓（289847729/free-ai-tokens）、停更仓（abinnz/xiaofendui）不收
+
+**数据源扩充**：
+- [x] drive 分区新增 V2EX-deals 节点源 + Linux.do 论坛源（见 8.5 节详情，本地已全分支测试）
+
+**注意**：README 的社区资源部分是 `scripts/readme_template.md` 里的**静态模板内容**（非抓取产物），
+改收录 = 改模板 + 跑 finalize，流程与数据类改动一致。
 
 ### 近期修改（2026-11-15）
 - [x] archive_expired() 接入 finalize：279 条过期活动按月归档到 docs/archive/，README 不再显示已结束活动

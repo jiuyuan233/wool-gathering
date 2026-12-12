@@ -172,7 +172,7 @@ GitHub Actions 每天自动跑六次（`.github/workflows/daily-collect.yml`）�
 |---------|-----|------|------|-------|
 | 05:17 | 21:17 | `17 21 * * *` | `ai-cloud` | 仅抓云厂商（华为云/阿里云/腾讯云） |
 | 08:23 | 00:23 | `23 0 * * *` | `ai-blog` | 仅抓博客聚合（ai 板块，含 open-source 分流） |
-| 10:41 | 02:41 | `41 2 * * *` | `drive` | V2EX 开车线报 |
+| 10:41 | 02:41 | `41 2 * * *` | `drive` | V2EX（cloud/promotions/deals 3 节点）+ Linux.do 线报 |
 | 13:37 | 05:37 | `37 5 * * *` | `games-direct` | 仅抓 Epic/Steam/GOG 官方 API |
 | 15:53 | 07:53 | `53 7 * * *` | `games-blog,game-discount` | ITAD/itch.io/Reddit/ggdeals + 小黑盒打折（Playwright） |
 | 18:47 | 10:47 | `47 10 * * *` | `finalize` | 整理：PENDING_URLS + 归档 + SVG + 前端 JSON + README |
@@ -191,7 +191,7 @@ python scripts/collect.py ai-blog        # 仅博客（ai 板块）
 python scripts/collect.py games-direct   # 仅 Epic/Steam/GOG 官方 API
 python scripts/collect.py games-blog     # 仅 ITAD/itch.io/Reddit
 python scripts/collect.py game-discount  # 仅小黑盒（需 Playwright）
-python scripts/collect.py drive          # V2EX 开车线报
+python scripts/collect.py drive          # V2EX + Linux.do 线报
 python scripts/collect.py finalize       # 整理：PENDING_URLS + 归档 + SVG + README
 
 # 粗粒度模式（手动触发或调试用，= 对应子模式之和；支持逗号分隔多模式）
@@ -708,7 +708,7 @@ https://another.com/free-game # games
 | `xiaoheihe` | `game-discount` | `heybox` | 小黑盒 SPA，需 Playwright 渲染 |
 | `epic` / `store.steampowered` / `gog` / `itch.io` | `games` | `html` | 游戏平台 |
 | `huaweicloud` / `aliyun` / `cloud.tencent` / `bce.baidu` | `ai` | `html` | 云厂商 |
-| `v2ex` | `drive` | `html` | V2EX 开车线报 |
+| `v2ex` / `linux.do` | `drive` | `html` | V2EX 开车线报 / Linux.do 论坛（内置源，自动分流） |
 | `github` / `opensource` / `npmjs` / `pypi` | `open-source` | `html` | 开源工具 |
 | `iqiyi` / `v.qq` / `youku` / `mgtv` / `bilibili` | `video-vip` | `html` | 视频会员 |
 | `quark` / `pan.baidu` / `aliyundrive` / `115` | `netdisk-vip` | `html` | 网盘会员 |

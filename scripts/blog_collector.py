@@ -476,6 +476,93 @@ def parse_v2ex_promotions(json_text: str) -> list[dict]:
     return acts
 
 
+def parse_v2ex_deals(json_text: str) -> list[dict]:
+    """V2EX deals 节点 JSON: 优惠信息帖 → drive / shopping 分流。
+
+    deals 节点是 V2EX 的优惠信息分享节点（白嫖/打折/好价），
+    开车帖归 drive，购物优惠归 shopping，其余含价值词的归 drive。
+    """
+    acts = []
+    try:
+        data = json.loads(json_text)
+    except json.JSONDecodeError:
+        return acts
+    if not isinstance(data, list):
+        return acts
+    for t in data:
+        title = t.get("title", "")
+        tid = t.get("id")
+        if not title or not tid:
+            continue
+        if is_drive_post(title):
+            cat = "drive"
+        elif is_shopping(title):
+            cat = "shopping"
+        elif is_wool_related(title):
+            cat = "drive"
+        else:
+            continue
+        acts.append(_activity(
+            title,
+            f"https://www.v2ex.com/t/{tid}",
+            "V2EX-deals", cat,
+        ))
+    return acts
+
+
+def parse_linuxdo_topics(json_text: str) -> list[dict]:
+    """Linux.do（Discourse）latest.json: 羊毛帖多路分流。
+
+    Linux.do 是国内活跃的开发者社区，AI 套餐白菜价 / 开车 /
+    开源工具发布帖很多。分流顺序与 parse_blog_articles 一致：
+    drive → open-source → shopping → video-vip → netdisk-vip → ai。
+    开源工具条目 end_days=None（长期免费不写 end_date，AGENT.md 铁律）。
+    """
+    acts = []
+    try:
+        data = json.loads(json_text)
+    except json.JSONDecodeError:
+        return acts
+    topics = (data.get("topic_list") or {}).get("topics") or []
+    for t in topics:
+        title = t.get("title", "")
+        tid = t.get("id")
+        if not title or not tid:
+            continue
+        if is_drive_post(title):
+            acts.append(_activity(
+                title, f"https://linux.do/t/topic/{tid}",
+                "LinuxDo", "drive",
+            ))
+        elif is_open_source(title):
+            acts.append(_activity(
+                title, f"https://linux.do/t/topic/{tid}",
+                "LinuxDo", "open-source", end_days=None,
+            ))
+        elif is_shopping(title):
+            acts.append(_activity(
+                title, f"https://linux.do/t/topic/{tid}",
+                "LinuxDo", "shopping",
+            ))
+        elif is_video_vip(title):
+            acts.append(_activity(
+                title, f"https://linux.do/t/topic/{tid}",
+                "LinuxDo", "video-vip",
+            ))
+        elif is_netdisk_vip(title):
+            acts.append(_activity(
+                title, f"https://linux.do/t/topic/{tid}",
+                "LinuxDo", "netdisk-vip",
+            ))
+        elif is_wool_related(title):
+            acts.append(_activity(
+                title, f"https://linux.do/t/topic/{tid}",
+                "LinuxDo", "ai",
+            ))
+    return acts
+
+
+
 # ──────────────────────────── 源配置 ────────────────────────────
 
 SOURCES: dict[str, list[dict]] = {
@@ -507,6 +594,15 @@ SOURCES: dict[str, list[dict]] = {
         {"name": "V2EX-promotions",
          "url": "https://www.v2ex.com/api/topics/show.json?node_name=promotions",
          "parser": "v2ex_promotions"},
+        {"name": "V2EX-deals",
+         "url": "https://www.v2ex.com/api/topics/show.json?node_name=deals",
+         "parser": "v2ex_deals"},
+        {"name": "LinuxDo-latest",
+         "urls": [
+             "https://linux.do/latest.json",
+             "https://linux.do/top.json",
+         ],
+         "parser": "linuxdo_json"},
     ],
 }
 
@@ -566,6 +662,14 @@ def collect_blog_activities(category: str) -> list[dict]:
                 acts = parse_v2ex_promotions(text)
                 # 限制 15 条，避免过多
                 acts = acts[:15]
+            elif parser == "v2ex_deals":
+                acts = parse_v2ex_deals(text)
+                # 限制 15 条，避免过多
+                acts = acts[:15]
+            elif parser == "linuxdo_json":
+                acts = parse_linuxdo_topics(text)
+                # 限制 20 条，避免过多
+                acts = acts[:20]
             elif parser == "ruanyifeng":
                 acts = parse_ruanyifeng(text)
             else:
