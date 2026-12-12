@@ -72,7 +72,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -129,7 +129,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -148,7 +148,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -167,7 +167,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -243,7 +243,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -281,7 +281,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -319,7 +319,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -357,7 +357,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -414,7 +414,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -433,7 +433,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -452,7 +452,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -490,7 +490,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -509,7 +509,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-12",
     "status": "active"
   },
   {
@@ -589,6 +589,367 @@
     "status": "active"
   },
   {
+    "id": "epic-game-store-skull-and-bon-91e1be2832",
+    "title": "[Epic Game Store] Skull and Bones Deluxe Edition（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/skull-and-bones-deluxe-edition/info/",
+    "claim_url": "https://isthereanydeal.com/game/skull-and-bones-deluxe-edition/info/",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Skull and Bones Deluxe Edition",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-pinlody-midni-aab33f74aa",
+    "title": "[Epic Game Store] pinlody-midnight-gold（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/pinlody-midnight-gold/info/",
+    "claim_url": "https://isthereanydeal.com/game/pinlody-midnight-gold/info/",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: pinlody-midnight-gold",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-wondering-hea-5b8d4cad84",
+    "title": "[Epic Game Store] wondering-heart（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/wondering-heart/info/",
+    "claim_url": "https://isthereanydeal.com/game/wondering-heart/info/",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: wondering-heart",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "steam-world-of-warships-start-0a58db9826",
+    "title": "[Steam] world-of-warships-starter-pack-ishizuchi（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/world-of-warships-starter-pack-ishizuchi/info/",
+    "claim_url": "https://isthereanydeal.com/game/world-of-warships-starter-pack-ishizuchi/info/",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: world-of-warships-starter-pack-ishizuchi",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-dying-light-h-5a33fc6c7a",
+    "title": "[Epic Game Store] dying-light-hellraid（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/dying-light-hellraid/info/",
+    "claim_url": "https://isthereanydeal.com/game/dying-light-hellraid/info/",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: dying-light-hellraid",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "steam-edge-of-memories-legacy-b4c7e319e3",
+    "title": "[Steam] edge-of-memories-legacy-costume-pack（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/edge-of-memories-legacy-costume-pack/info/",
+    "claim_url": "https://isthereanydeal.com/game/edge-of-memories-legacy-costume-pack/info/",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: edge-of-memories-legacy-costume-pack",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-dying-light-t-b6987a2133",
+    "title": "[Epic Game Store] dying-light-the-beast-action-hero-essentials（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/dying-light-the-beast-action-hero-essentials/info/",
+    "claim_url": "https://isthereanydeal.com/game/dying-light-the-beast-action-hero-essentials/info/",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: dying-light-the-beast-action-hero-essentials",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-the-retrospection-of-b670f2358e",
+    "title": "[itch.io] The Retrospection Of Tomorrow（限免）",
+    "category": "games",
+    "source_url": "https://cherishfr999.itch.io/the-retrospection-of-tomorrow",
+    "claim_url": "https://cherishfr999.itch.io/the-retrospection-of-tomorrow",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: The Retrospection Of Tomorrow",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-holiday-harry-53ecd6de16",
+    "title": "[itch.io] Holiday Harry（限免）",
+    "category": "games",
+    "source_url": "https://snowconesolid.itch.io/holiday-harry",
+    "claim_url": "https://snowconesolid.itch.io/holiday-harry",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Holiday Harry",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-merry-crisis-vn-75f04da67d",
+    "title": "[itch.io] Merry Crisis Vn（限免）",
+    "category": "games",
+    "source_url": "https://monsoon-games.itch.io/merry-crisis-vn",
+    "claim_url": "https://monsoon-games.itch.io/merry-crisis-vn",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Merry Crisis Vn",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-sealed-fortress-98b3471732",
+    "title": "[itch.io] Sealed Fortress（限免）",
+    "category": "games",
+    "source_url": "https://minasheep.itch.io/sealed-fortress",
+    "claim_url": "https://minasheep.itch.io/sealed-fortress",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Sealed Fortress",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-will-glow-the-wisp-dc5b99d9b7",
+    "title": "[itch.io] Will Glow The Wisp（限免）",
+    "category": "games",
+    "source_url": "https://parttimeindie.itch.io/will-glow-the-wisp",
+    "claim_url": "https://parttimeindie.itch.io/will-glow-the-wisp",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Will Glow The Wisp",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-selvema-ii-carlos-7d0df35ab6",
+    "title": "[itch.io] Selvema Ii Carlos（限免）",
+    "category": "games",
+    "source_url": "https://wenudu.itch.io/selvema-ii-carlos",
+    "claim_url": "https://wenudu.itch.io/selvema-ii-carlos",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Selvema Ii Carlos",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-pinkie-pies-cupcake-p-764a4f6311",
+    "title": "[itch.io] Pinkie Pies Cupcake Party（限免）",
+    "category": "games",
+    "source_url": "https://eightblackey.itch.io/pinkie-pies-cupcake-party",
+    "claim_url": "https://eightblackey.itch.io/pinkie-pies-cupcake-party",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Pinkie Pies Cupcake Party",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-nightbell-3213196688",
+    "title": "[itch.io] Nightbell（限免）",
+    "category": "games",
+    "source_url": "https://truegamesstudio.itch.io/nightbell",
+    "claim_url": "https://truegamesstudio.itch.io/nightbell",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Nightbell",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-amen-the-quiet-exodus-dcbdaddb5b",
+    "title": "[itch.io] Amen The Quiet Exodus（限免）",
+    "category": "games",
+    "source_url": "https://snezochek.itch.io/amen-the-quiet-exodus",
+    "claim_url": "https://snezochek.itch.io/amen-the-quiet-exodus",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Amen The Quiet Exodus",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-gyossait-deluxe-editi-2fafd8d0e7",
+    "title": "[itch.io] Gyossait Deluxe Edition（限免）",
+    "category": "games",
+    "source_url": "https://enkida-iva.itch.io/gyossait-deluxe-edition",
+    "claim_url": "https://enkida-iva.itch.io/gyossait-deluxe-edition",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Gyossait Deluxe Edition",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-silent-still-3-full-g-44da7fa3e0",
+    "title": "[itch.io] Silent Still 3 Full Game（限免）",
+    "category": "games",
+    "source_url": "https://solitarystudios.itch.io/silent-still-3-full-game",
+    "claim_url": "https://solitarystudios.itch.io/silent-still-3-full-game",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Silent Still 3 Full Game",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-demonheart-341e5f5265",
+    "title": "[itch.io] Demonheart（限免）",
+    "category": "games",
+    "source_url": "https://rollingcrown.itch.io/demonheart",
+    "claim_url": "https://rollingcrown.itch.io/demonheart",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-19",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Demonheart",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
     "id": "epic-terrascape-f2be507133",
     "title": "Epic 免费游戏: TerraScape",
     "category": "games",
@@ -602,6 +963,38 @@
     "tags": [],
     "discovered_at": "2026-11-15T11:43:20.180279+08:00",
     "last_seen": "2026-12-09",
+    "status": "active"
+  },
+  {
+    "id": "epic-2-c44c4e8654",
+    "title": "Epic 免费游戏: 《幽灵行者 2》",
+    "category": "games",
+    "source_url": "https://store.epicgames.com/zh-CN/free-games",
+    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
+    "start_date": "2026-12-10",
+    "end_date": "2027-01-07",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Games Store 限时免费 | 2026-12-10 ~ 2027-01-07",
+    "tags": [],
+    "discovered_at": "2026-10-19T11:17:11.082882+08:00",
+    "last_seen": "2026-12-09",
+    "status": "active"
+  },
+  {
+    "id": "epic-bread-and-fred-288ff839ce",
+    "title": "Epic 免费游戏: Bread and Fred",
+    "category": "games",
+    "source_url": "https://store.epicgames.com/zh-CN/free-games",
+    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
+    "start_date": "2026-12-10",
+    "end_date": "2027-01-07",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Games Store 限时免费 | 2026-12-10 ~ 2027-01-07",
+    "tags": [],
+    "discovered_at": "2026-11-24T13:18:45.211585+08:00",
+    "last_seen": "2026-12-03",
     "status": "active"
   },
   {
@@ -756,38 +1149,6 @@
     ],
     "discovered_at": "2026-12-08T00:00:00.000000+08:00",
     "last_seen": "2026-12-08",
-    "status": "active"
-  },
-  {
-    "id": "epic-2-c44c4e8654",
-    "title": "Epic 免费游戏: 《幽灵行者 2》",
-    "category": "games",
-    "source_url": "https://store.epicgames.com/zh-CN/free-games",
-    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
-    "start_date": "2026-12-10",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "Epic Games Store 限时免费 | 2026-12-10 ~ 2027-01-07",
-    "tags": [],
-    "discovered_at": "2026-10-19T11:17:11.082882+08:00",
-    "last_seen": "2026-12-09",
-    "status": "active"
-  },
-  {
-    "id": "epic-bread-and-fred-288ff839ce",
-    "title": "Epic 免费游戏: Bread and Fred",
-    "category": "games",
-    "source_url": "https://store.epicgames.com/zh-CN/free-games",
-    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
-    "start_date": "2026-12-10",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "Epic Games Store 限时免费 | 2026-12-10 ~ 2027-01-07",
-    "tags": [],
-    "discovered_at": "2026-11-24T13:18:45.211585+08:00",
-    "last_seen": "2026-12-03",
     "status": "active"
   }
 ]
