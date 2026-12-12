@@ -626,9 +626,6 @@ SOURCES: dict[str, list[dict]] = {
              "https://linux.do/top.json",
          ],
          "parser": "linuxdo_json"},
-        {"name": "Reddit-Freebies",
-         "url": "https://www.reddit.com/r/Freebies/.rss",
-         "parser": "reddit_freebies_rss"},
     ],
 }
 
@@ -682,11 +679,6 @@ def collect_blog_activities(category: str) -> list[dict]:
                 acts = parse_rss(text, name, "games", filter_wool=False)
                 # 限制 15 条，避免过多
                 acts = acts[:15]
-            elif parser == "reddit_freebies_rss":
-                # r/Freebies 帖子杂音多（求赠/感谢帖），开价值词过滤；统一归 drive
-                acts = parse_rss(text, name, "drive", filter_wool=True)
-                # 限制 10 条，避免过多
-                acts = acts[:10]
             elif parser == "v2ex_json":
                 acts = parse_v2ex_cloud(text)
             elif parser == "v2ex_promotions":
