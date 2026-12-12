@@ -685,6 +685,35 @@ games 数据靠 ITAD（9 条/run）+ itch.io（36 条/run）支撑。
 **验证方法**：`python scripts/collect.py games-blog` 后看日志中
 `Reddit-FreeGameFindings: 提取 N 条`（N>0 即修复成功）。
 
+### 问题 10：cron 延迟导致定时时段错配成 finalize（已修复）
+
+**状态**：2026-12-12 发现并修复（同日推送），待首个 schedule 时段在线确认
+
+**现象与根因**：workflow「确定运行模式」步骤用**运行时刻的 UTC 小时**（`date -u +%H`）
+精确匹配 cron 时段（21/00/02/05/07/10 六个整数）。但 GitHub Actions schedule 高峰期
+延迟 30 分钟～8 小时，运行时刻小时数一偏就落入 `*)` 兜底分支变成 finalize——
+**抓取时段被静默吃掉，run 仍显示 success，无任何报错**。
+
+**证据（runs 创建时间 vs 应跑模式）**：
+- 12-11：#359（15:25 UTC，应 games-blog）/#360（18:40，应 games-direct）/#361（22:19，应 ai-cloud）全变 finalize
+- 12-12：#363（03:46，应 drive）变 finalize，日志明示「定时任务(非标准时间): 整理」
+- 后果：game-discount 分区停在 12-08（4 天未抓）；12-12 的 drive 数据靠手动 dispatch 才更新
+
+**修复**（daily-collect.yml「确定运行模式」步骤重写）：
+1. **主路径**：schedule 事件触发时 `${{ github.event.schedule }}` 恰等于触发的 cron
+   表达式（GitHub 官方行为，不受延迟影响）——用 `case "$SCHEDULE"` 做 6 表达式→模式映射
+2. **防御兜底**（无 schedule 字段时）：小时匹配从精确值放宽为区间
+   （21|22 / 23|00|01 / 02|03|04 / 05|06 / 07|08|09 / 10|* ），容忍延迟；相邻时段
+   间隔 ≥ 2 小时，区间不重叠
+3. 手动 dispatch（inputs.mode）分支不变
+
+**验证**（下一任请复查）：
+- 短期：dispatch 任意模式跑通 → 确认 workflow 文件本身有效
+- 关键：等下一个 schedule 时段（如 21:17 UTC = 05:17 北京 ai-cloud）看日志
+  应出现 `触发 cron: 17 21 * * *` + `定时任务: 云厂商 (05:17 北京)`（而非
+  「定时任务(非标准时间)」）；连续观察 1-2 天各时段日志中 mode 与 cron 一致
+- 数据侧：game-discount 分区 last_seen 应恢复为当天
+
 ---
 
 ## 9. 已实现功能清单

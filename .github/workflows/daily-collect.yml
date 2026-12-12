@@ -53,17 +53,33 @@ jobs:
           if [ -n "${{ github.event.inputs.mode }}" ]; then
             echo "mode=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
             echo "手动触发模式: ${{ github.event.inputs.mode }}"
+          elif [ -n "${{ github.event.schedule }}" ]; then
+            # schedule 触发：event.schedule = 触发的 cron 表达式，不受 Actions 延迟影响
+            # （2026-12-12 修复：此前按运行时刻 UTC 小时精确匹配，cron 高峰延迟 30min~8h
+            #   导致时段错配落入兜底 finalize，抓取被静默吃掉，如 run #363/#359/#360/#361）
+            SCHEDULE="${{ github.event.schedule }}"
+            echo "触发 cron: $SCHEDULE"
+            case "$SCHEDULE" in
+              "17 21 * * *") echo "mode=ai-cloud" >> $GITHUB_OUTPUT;              echo "定时任务: 云厂商 (05:17 北京)" ;;
+              "23 0 * * *")  echo "mode=ai-blog" >> $GITHUB_OUTPUT;               echo "定时任务: 博客聚合 (08:23 北京)" ;;
+              "41 2 * * *")  echo "mode=drive" >> $GITHUB_OUTPUT;                 echo "定时任务: 开车线报 (10:41 北京)" ;;
+              "37 5 * * *")  echo "mode=games-direct" >> $GITHUB_OUTPUT;          echo "定时任务: 游戏官方API (13:37 北京)" ;;
+              "53 7 * * *")  echo "mode=games-blog,game-discount" >> $GITHUB_OUTPUT; echo "定时任务: 游戏博客聚合+小黑盒打折 (15:53 北京)" ;;
+              "47 10 * * *") echo "mode=finalize" >> $GITHUB_OUTPUT;              echo "定时任务: 整理 (18:47 北京)" ;;
+              *)             echo "mode=finalize" >> $GITHUB_OUTPUT;              echo "未知 cron ($SCHEDULE): 整理" ;;
+            esac
           else
+            # 防御兜底：无 inputs 也无 schedule 字段时，按运行时刻小时宽区间匹配
+            # （区间放宽到下一时段前，容忍延迟；两个时段间隔 ≥ 2 小时不会重叠）
             HOUR=$(date -u +%H)
             echo "当前 UTC 小时: $HOUR"
             case "$HOUR" in
-              21) echo "mode=ai-cloud" >> $GITHUB_OUTPUT;       echo "定时任务: 云厂商 (06:17 北京)" ;;
-              00) echo "mode=ai-blog" >> $GITHUB_OUTPUT;        echo "定时任务: 博客聚合 (09:23 北京)" ;;
-              02) echo "mode=drive" >> $GITHUB_OUTPUT;          echo "定时任务: 开车线报 (11:41 北京)" ;;
-              05) echo "mode=games-direct" >> $GITHUB_OUTPUT;   echo "定时任务: 游戏官方API (14:37 北京)" ;;
-              07) echo "mode=games-blog,game-discount" >> $GITHUB_OUTPUT;  echo "定时任务: 游戏博客聚合+小黑盒打折 (15:53 北京)" ;;
-              10) echo "mode=finalize" >> $GITHUB_OUTPUT;       echo "定时任务: 整理 (20:47 北京)" ;;
-              *)  echo "mode=finalize" >> $GITHUB_OUTPUT;       echo "定时任务(非标准时间): 整理" ;;
+              21|22)         echo "mode=ai-cloud" >> $GITHUB_OUTPUT;              echo "定时任务(按小时): 云厂商" ;;
+              23|00|01)      echo "mode=ai-blog" >> $GITHUB_OUTPUT;               echo "定时任务(按小时): 博客聚合" ;;
+              02|03|04)      echo "mode=drive" >> $GITHUB_OUTPUT;                 echo "定时任务(按小时): 开车线报" ;;
+              05|06)         echo "mode=games-direct" >> $GITHUB_OUTPUT;          echo "定时任务(按小时): 游戏官方API" ;;
+              07|08|09)      echo "mode=games-blog,game-discount" >> $GITHUB_OUTPUT; echo "定时任务(按小时): 游戏博客+小黑盒" ;;
+              10|11|12|13|*) echo "mode=finalize" >> $GITHUB_OUTPUT;              echo "定时任务(按小时): 整理" ;;
             esac
           fi
 
