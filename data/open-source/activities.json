@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-13",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-13",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-13",
     "status": "active"
   },
   {
@@ -577,6 +577,25 @@
     ],
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-12",
+    "status": "active"
+  },
+  {
+    "id": "windows-macos-wsm-mac-065ffbbea1",
+    "title": "Windows 直接跑 macOS 软件！开源免费 WSM 子系统 (不用买 Mac / 不折腾黑苹果)",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/wsm.html",
+    "claim_url": "https://www.iplaysoft.com/wsm.html",
+    "start_date": "2026-12-13",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-13",
+    "last_seen": "2026-12-13",
     "status": "active"
   }
 ]
