@@ -15,7 +15,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -34,7 +34,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -91,7 +91,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -110,7 +110,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -205,7 +205,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -262,7 +262,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -300,7 +300,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -338,7 +338,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -357,7 +357,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -376,7 +376,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -395,7 +395,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -414,7 +414,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -452,7 +452,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -471,7 +471,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -490,7 +490,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -509,7 +509,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -547,7 +547,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -566,7 +566,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -583,6 +583,63 @@
     "tags": [],
     "discovered_at": "2026-11-15T11:43:20.180279+08:00",
     "last_seen": "2026-12-09",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-wondering-hea-a6e2adb2b9",
+    "title": "[Epic Game Store] Wondering Heart（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/wondering-heart/info/",
+    "claim_url": "https://isthereanydeal.com/game/wondering-heart/info/",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-21",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Wondering Heart",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-pinlody-midni-5372c832df",
+    "title": "[Epic Game Store] PInlody Midnight Gold（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/pinlody-midnight-gold/info/",
+    "claim_url": "https://isthereanydeal.com/game/pinlody-midnight-gold/info/",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-21",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: PInlody Midnight Gold",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-halls-of-state-672589b3ce",
+    "title": "[itch.io] Halls Of State（限免）",
+    "category": "games",
+    "source_url": "https://hallsofstate.itch.io/halls-of-state",
+    "claim_url": "https://hallsofstate.itch.io/halls-of-state",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-21",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Halls Of State",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -863,7 +920,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "ended"
   },
   {
@@ -920,7 +977,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "ended"
   },
   {
@@ -939,7 +996,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "ended"
   },
   {
@@ -958,7 +1015,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "ended"
   },
   {
@@ -1034,7 +1091,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "ended"
   },
   {
@@ -1072,7 +1129,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "ended"
   },
   {
@@ -1110,7 +1167,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "ended"
   },
   {
@@ -1148,7 +1205,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "status": "ended"
   },
   {
