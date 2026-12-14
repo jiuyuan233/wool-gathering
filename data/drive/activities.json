@@ -245,43 +245,5 @@
     "discovered_at": "2026-11-15T00:00:00.000000+08:00",
     "last_seen": "2026-11-15",
     "status": "active"
-  },
-  {
-    "id": "natieapi-e277227b5c",
-    "title": "[新站推广] NatieAPI | 新人福利 | 多模型聚合 | 破限模型",
-    "category": "drive",
-    "source_url": "https://www.v2ex.com/t/1262468",
-    "claim_url": "https://www.v2ex.com/t/1262468",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-13",
-    "value": "",
-    "requirements": [],
-    "description": "来源: V2EX-promotions",
-    "tags": [
-      "blog",
-      "V2EX-promotions"
-    ],
-    "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
-    "status": "ended"
-  },
-  {
-    "id": "natieapi-b89ddbc7bf",
-    "title": "[新人福利] NatieAPI 中转站 | 新用户福利，送额度体验 | 主打稳定 | 不降智",
-    "category": "drive",
-    "source_url": "https://www.v2ex.com/t/1262404",
-    "claim_url": "https://www.v2ex.com/t/1262404",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-13",
-    "value": "",
-    "requirements": [],
-    "description": "来源: V2EX-promotions",
-    "tags": [
-      "blog",
-      "V2EX-promotions"
-    ],
-    "discovered_at": "2026-12-06",
-    "last_seen": "2026-12-06",
-    "status": "ended"
   }
 ]
