@@ -44,7 +44,7 @@
     "source_url": "https://www.iplaysoft.com/p/racknerd",
     "claim_url": "https://www.iplaysoft.com/p/racknerd",
     "start_date": "2026-12-02",
-    "end_date": "2026-12-20",
+    "end_date": "2026-12-21",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -53,7 +53,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -63,7 +63,7 @@
     "source_url": "https://www.iplaysoft.com/news/6651",
     "claim_url": "https://www.iplaysoft.com/news/6651",
     "start_date": "2026-12-02",
-    "end_date": "2026-12-20",
+    "end_date": "2026-12-21",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -72,7 +72,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -82,7 +82,7 @@
     "source_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
     "claim_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
     "start_date": "2026-12-02",
-    "end_date": "2026-12-20",
+    "end_date": "2026-12-21",
     "value": "",
     "requirements": [],
     "description": "来源: 小众软件",
@@ -91,7 +91,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
@@ -101,7 +101,7 @@
     "source_url": "https://www.iplaysoft.com/qwenwork.html",
     "claim_url": "https://www.iplaysoft.com/qwenwork.html",
     "start_date": "2026-12-08",
-    "end_date": "2026-12-20",
+    "end_date": "2026-12-21",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -110,7 +110,45 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "12-6-fences-7-start11-unfold-80b2db7ee7",
+    "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/news/6671",
+    "claim_url": "https://www.iplaysoft.com/news/6671",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-21",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "6-fences-7-start11-v3-unfold-a88c11331f",
+    "title": "年末特惠，正版软件大促 6 折起！Fences 7、Start11 v3、Unfold 等多款软件",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/lizhi-2612122/",
+    "claim_url": "https://www.appinn.com/lizhi-2612122/",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-21",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2026-12-14",
     "status": "active"
   },
   {
