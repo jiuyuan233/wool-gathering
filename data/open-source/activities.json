@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -595,7 +595,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -614,7 +614,26 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "altrun-1-mb-everything-listary-ee8d0eb090",
+    "title": "ALTRun – 不到 1 MB，接替老牌同名开源启动器，支持拼音首字母、Everything 搜索、Listary 模式、剪贴板历史等",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/altrun-ahk/",
+    "claim_url": "https://www.appinn.com/altrun-ahk/",
+    "start_date": "2026-12-16",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-16",
+    "last_seen": "2026-12-16",
     "status": "active"
   }
 ]
