@@ -15,7 +15,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -110,7 +110,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -148,7 +148,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -186,7 +186,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -205,7 +205,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -224,7 +224,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -262,7 +262,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -281,7 +281,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -392,7 +392,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -427,7 +427,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -446,7 +446,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -484,7 +484,121 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-15",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-courier-of-th-0694bfaa26",
+    "title": "[Epic Game Store] courier-of-the-dead（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/courier-of-the-dead/info/",
+    "claim_url": "https://isthereanydeal.com/game/courier-of-the-dead/info/",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-23",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: courier-of-the-dead",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-multi-purpose-wheel-i-ac73a40bbd",
+    "title": "[itch.io] Multi Purpose Wheel Incremental（限免）",
+    "category": "games",
+    "source_url": "https://tarpingames.itch.io/multi-purpose-wheel-incremental",
+    "claim_url": "https://tarpingames.itch.io/multi-purpose-wheel-incremental",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-23",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Multi Purpose Wheel Incremental",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-potion-hut-bd57e3ebbd",
+    "title": "[itch.io] Potion Hut（限免）",
+    "category": "games",
+    "source_url": "https://uberyeet.itch.io/potion-hut",
+    "claim_url": "https://uberyeet.itch.io/potion-hut",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-23",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Potion Hut",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-prairie-fire-6dafe61529",
+    "title": "[itch.io] Prairie Fire（限免）",
+    "category": "games",
+    "source_url": "https://eggfieldgames.itch.io/prairie-fire",
+    "claim_url": "https://eggfieldgames.itch.io/prairie-fire",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-23",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Prairie Fire",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-donutkiller-d2127cfc42",
+    "title": "[itch.io] Donutkiller（限免）",
+    "category": "games",
+    "source_url": "https://imranaziz.itch.io/donutkiller",
+    "claim_url": "https://imranaziz.itch.io/donutkiller",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-23",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Donutkiller",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-kinetic-football-leag-5634ffee69",
+    "title": "[itch.io] Kinetic Football League（限免）",
+    "category": "games",
+    "source_url": "https://kineticfootballleague.itch.io/kinetic-football-league",
+    "claim_url": "https://kineticfootballleague.itch.io/kinetic-football-league",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-23",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Kinetic Football League",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-16",
+    "last_seen": "2026-12-16",
     "status": "active"
   },
   {
@@ -784,7 +898,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "ended"
   },
   {
@@ -803,7 +917,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "status": "ended"
   },
   {
