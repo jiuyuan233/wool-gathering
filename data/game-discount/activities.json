@@ -351,5 +351,25 @@
     "discovered_at": "2026-12-16T00:00:00.000000+08:00",
     "last_seen": "2026-12-16",
     "status": "active"
+  },
+  {
+    "id": "lv-17-12-17-steam-9952b55be4",
+    "title": "化原\n\nLv.17\n【12/17】Steam冬促抢跑！今日骨折游戏大全，全部一折及以下\n大家好，这里是化原，一折专区上新，今天又新增了几款高质量游戏。话不多说直接开始：九分以上：九分以下：小黑盒的是育",
+    "category": "game-discount",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/199703508",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/199703508",
+    "start_date": "2026-12-17",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区合集帖 | game-discount",
+    "tags": [
+      "小黑盒",
+      "game-discount",
+      "合集"
+    ],
+    "discovered_at": "2026-12-17T00:00:00.000000+08:00",
+    "last_seen": "2026-12-17",
+    "status": "active"
   }
 ]
