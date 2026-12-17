@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "status": "active"
   },
   {
@@ -595,7 +595,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "status": "active"
   },
   {
@@ -614,7 +614,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "status": "active"
   },
   {
@@ -634,6 +634,25 @@
     ],
     "discovered_at": "2026-12-16",
     "last_seen": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "icloud-iphone-nas-iphone-back-3aa682a1bd",
+    "title": "不用 iCloud，将 iPhone 无线备份到 NAS：开源免费的 iPhone Backup for QNAP",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/iphone-backup-for-qnap/",
+    "claim_url": "https://www.appinn.com/iphone-backup-for-qnap/",
+    "start_date": "2026-12-17",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-17",
+    "last_seen": "2026-12-17",
     "status": "active"
   }
 ]
