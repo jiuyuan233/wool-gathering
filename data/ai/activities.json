@@ -25,7 +25,7 @@
     "source_url": "https://www.iplaysoft.com/p/racknerd",
     "claim_url": "https://www.iplaysoft.com/p/racknerd",
     "start_date": "2026-12-02",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -34,7 +34,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -44,7 +44,7 @@
     "source_url": "https://www.iplaysoft.com/news/6651",
     "claim_url": "https://www.iplaysoft.com/news/6651",
     "start_date": "2026-12-02",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -53,7 +53,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -63,7 +63,7 @@
     "source_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
     "claim_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
     "start_date": "2026-12-02",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "value": "",
     "requirements": [],
     "description": "来源: 小众软件",
@@ -72,7 +72,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -82,7 +82,7 @@
     "source_url": "https://www.iplaysoft.com/qwenwork.html",
     "claim_url": "https://www.iplaysoft.com/qwenwork.html",
     "start_date": "2026-12-08",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -91,7 +91,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -101,7 +101,7 @@
     "source_url": "https://www.iplaysoft.com/news/6671",
     "claim_url": "https://www.iplaysoft.com/news/6671",
     "start_date": "2026-12-14",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -110,7 +110,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -120,7 +120,7 @@
     "source_url": "https://www.appinn.com/lizhi-2612122/",
     "claim_url": "https://www.appinn.com/lizhi-2612122/",
     "start_date": "2026-12-14",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "value": "",
     "requirements": [],
     "description": "来源: 小众软件",
@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -988,6 +988,25 @@
     ],
     "discovered_at": "2026-12-16T00:00:00.000000+08:00",
     "last_seen": "2026-12-16",
+    "status": "active"
+  },
+  {
+    "id": "captain-lv-29-gta6-bang-showb-6ed792c26e",
+    "title": "无心队长Captain\n\nLv.29\n毒液演员汤姆·哈迪在片场沉迷《GTA6》，导致拖慢拍摄进度！\n据Bang Showbiz的报道，饰演毒液的演员汤姆·哈迪最近正沉迷《GTA6》中无法自拔，还因此拖",
+    "category": "ai",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/199886291",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/199886291",
+    "start_date": "2026-12-18",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | ai",
+    "tags": [
+      "小黑盒",
+      "ai"
+    ],
+    "discovered_at": "2026-12-18T00:00:00.000000+08:00",
+    "last_seen": "2026-12-18",
     "status": "active"
   }
 ]
