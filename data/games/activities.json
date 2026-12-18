@@ -186,7 +186,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -484,7 +484,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-15",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -503,7 +503,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-16",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -522,7 +522,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-16",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -541,7 +541,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-16",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -560,7 +560,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-16",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
@@ -675,6 +675,291 @@
     ],
     "discovered_at": "2026-12-17",
     "last_seen": "2026-12-17",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-my-time-at-sa-670f84af03",
+    "title": "[Epic Game Store] my-time-at-sandrock（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/my-time-at-sandrock/info/",
+    "claim_url": "https://isthereanydeal.com/game/my-time-at-sandrock/info/",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: my-time-at-sandrock",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-spare-parts-episode-3-61128b4cc3",
+    "title": "[itch.io] Spare Parts Episode 3（限免）",
+    "category": "games",
+    "source_url": "https://sopy.itch.io/spare-parts-episode-3",
+    "claim_url": "https://sopy.itch.io/spare-parts-episode-3",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Spare Parts Episode 3",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-turretgirls-4cf3688f7f",
+    "title": "[itch.io] Turretgirls（限免）",
+    "category": "games",
+    "source_url": "https://dangen-entertainment.itch.io/turretgirls",
+    "claim_url": "https://dangen-entertainment.itch.io/turretgirls",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Turretgirls",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-decube-36fc3c3813",
+    "title": "[itch.io] Decube（限免）",
+    "category": "games",
+    "source_url": "https://bitemegames.itch.io/decube",
+    "claim_url": "https://bitemegames.itch.io/decube",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Decube",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-sternly-worded-advent-93e940ab43",
+    "title": "[itch.io] Sternly Worded Adventures（限免）",
+    "category": "games",
+    "source_url": "https://the-balthazar.itch.io/sternly-worded-adventures",
+    "claim_url": "https://the-balthazar.itch.io/sternly-worded-adventures",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Sternly Worded Adventures",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-forbidden-solitaire-f56432a47d",
+    "title": "[itch.io] Forbidden Solitaire（限免）",
+    "category": "games",
+    "source_url": "https://nightsignalentertainment.itch.io/forbidden-solitaire",
+    "claim_url": "https://nightsignalentertainment.itch.io/forbidden-solitaire",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Forbidden Solitaire",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-teachersbeach-dlc-66982ecfb3",
+    "title": "[itch.io] Teachersbeach Dlc（限免）",
+    "category": "games",
+    "source_url": "https://honeybunny-of.itch.io/teachersbeach-dlc",
+    "claim_url": "https://honeybunny-of.itch.io/teachersbeach-dlc",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Teachersbeach Dlc",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-one-night-hot-springs-7ae8496532",
+    "title": "[itch.io] One Night Hot Springs（限免）",
+    "category": "games",
+    "source_url": "https://npckc.itch.io/one-night-hot-springs",
+    "claim_url": "https://npckc.itch.io/one-night-hot-springs",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: One Night Hot Springs",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-dummylab-8cfef8e505",
+    "title": "[itch.io] Dummylab（限免）",
+    "category": "games",
+    "source_url": "https://01productions.itch.io/dummylab",
+    "claim_url": "https://01productions.itch.io/dummylab",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Dummylab",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-the-manufacturer-arms-2251b593c7",
+    "title": "[itch.io] The Manufacturer Arms And Industry（限免）",
+    "category": "games",
+    "source_url": "https://camgwb.itch.io/the-manufacturer-arms-and-industry",
+    "claim_url": "https://camgwb.itch.io/the-manufacturer-arms-and-industry",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: The Manufacturer Arms And Industry",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-soulblaze-1a8a9ead9a",
+    "title": "[itch.io] Soulblaze（限免）",
+    "category": "games",
+    "source_url": "https://cosmic-mocca.itch.io/soulblaze",
+    "claim_url": "https://cosmic-mocca.itch.io/soulblaze",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Soulblaze",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-her-tears-were-my-lig-156769aa8d",
+    "title": "[itch.io] Her Tears Were My Light（限免）",
+    "category": "games",
+    "source_url": "https://nomnomnami.itch.io/her-tears-were-my-light",
+    "claim_url": "https://nomnomnami.itch.io/her-tears-were-my-light",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Her Tears Were My Light",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-mushroom-musume-2b2046cab8",
+    "title": "[itch.io] Mushroom Musume（限免）",
+    "category": "games",
+    "source_url": "https://mortallymoonstruckgames.itch.io/mushroom-musume",
+    "claim_url": "https://mortallymoonstruckgames.itch.io/mushroom-musume",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Mushroom Musume",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-paperents-7ed350236b",
+    "title": "[itch.io] Paperents（限免）",
+    "category": "games",
+    "source_url": "https://hell0-dirtty-games.itch.io/paperents",
+    "claim_url": "https://hell0-dirtty-games.itch.io/paperents",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Paperents",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-void-stranger-efb212aa21",
+    "title": "[itch.io] Void Stranger（限免）",
+    "category": "games",
+    "source_url": "https://system-erasure.itch.io/void-stranger",
+    "claim_url": "https://system-erasure.itch.io/void-stranger",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-25",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Void Stranger",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-18",
+    "last_seen": "2026-12-18",
     "status": "active"
   },
   {
