@@ -34,7 +34,7 @@
       "V2EX-deals"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -53,7 +53,7 @@
       "V2EX-deals"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -72,7 +72,7 @@
       "V2EX-deals"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -380,6 +380,63 @@
     "status": "active"
   },
   {
+    "id": "-ce17fea573",
+    "title": "羊毛继续 自用分享 满血纯净 上车就送",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1265906",
+    "claim_url": "https://www.v2ex.com/t/1265906",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-26",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "status": "active"
+  },
+  {
+    "id": "ip-ip-6505e2aeba",
+    "title": "话不多说！免费送动态住宅 IP 流量，真实家宽 IP 轮换",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1265899",
+    "claim_url": "https://www.v2ex.com/t/1265899",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-26",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "status": "active"
+  },
+  {
+    "id": "2026-ai-49-2-7c2e0a4bf9",
+    "title": "2026 年底才搭了个 AI 中转站，我是不是属于 49 年入国军？注册送 $2 欢迎来白嫖",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1265897",
+    "claim_url": "https://www.v2ex.com/t/1265897",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-26",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "status": "active"
+  },
+  {
     "id": "lv-18-gta6-gta5-gta6-gta5-13-05cbe9d41a",
     "title": "直至塔顶\n\nLv.18\nGTA6发售前一天！GTA5玩家约好集体告别洛圣都：这次不打架只开车\n随着《GTA6》发售日期越来越近，一群《GTA5》玩家决定用一种特殊的方式，为陪伴自己13年的洛圣都画上句",
     "category": "drive",
@@ -453,6 +510,25 @@
     ],
     "discovered_at": "2026-11-15T00:00:00.000000+08:00",
     "last_seen": "2026-11-15",
+    "status": "active"
+  },
+  {
+    "id": "lv-23-dlc-dlc-dlc-pc-202-25410532c5",
+    "title": "品游-薯条\n\nLv.23\n抓紧领取！《潜水员戴夫》哥斯拉免费DLC即将绝版！\n《潜水员戴夫》官方发出提醒，哥斯拉、如龙联动DLC即将到期下架，其中哥斯拉联动内容为免费DLC，PC端领取截止时间为202",
+    "category": "drive",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/200126313",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/200126313",
+    "start_date": "2026-12-19",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | drive",
+    "tags": [
+      "小黑盒",
+      "drive"
+    ],
+    "discovered_at": "2026-12-19T00:00:00.000000+08:00",
+    "last_seen": "2026-12-19",
     "status": "active"
   }
 ]
