@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-19T00:30:27.516442+08:00",
+  "generated_at": "2026-12-19T23:36:55.288992+08:00",
   "today": "2026-12-19",
   "repository": "jiuyuan233/wool-gathering",
-  "total": 201,
+  "total": 214,
   "by_category": {
     "ai": {
-      "total": 49,
-      "active": 49,
+      "total": 50,
+      "active": 50,
       "upcoming": 0,
       "ended": 0
     },
     "open-source": {
-      "total": 34,
-      "active": 34,
+      "total": 35,
+      "active": 35,
       "upcoming": 0,
       "ended": 0
     },
     "drive": {
-      "total": 24,
-      "active": 24,
+      "total": 28,
+      "active": 28,
       "upcoming": 0,
       "ended": 0
     },
     "games": {
-      "total": 62,
-      "active": 62,
+      "total": 68,
+      "active": 68,
       "upcoming": 0,
       "ended": 0
     },
@@ -47,8 +47,8 @@
       "ended": 0
     },
     "game-discount": {
-      "total": 20,
-      "active": 20,
+      "total": 21,
+      "active": 21,
       "upcoming": 0,
       "ended": 0
     }
