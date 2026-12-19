@@ -391,5 +391,24 @@
     "discovered_at": "2026-12-18T00:00:00.000000+08:00",
     "last_seen": "2026-12-18",
     "status": "active"
+  },
+  {
+    "id": "zzzzwb-lv-7-46-33-47551af3e8",
+    "title": "zzzzwb.\n\nLv.7\n打折销量直接冲上第二了嘛，你这家伙\n艾尔登法环\n46\n33",
+    "category": "game-discount",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/200002546",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/200002546",
+    "start_date": "2026-12-19",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | game-discount",
+    "tags": [
+      "小黑盒",
+      "game-discount"
+    ],
+    "discovered_at": "2026-12-19T00:00:00.000000+08:00",
+    "last_seen": "2026-12-19",
+    "status": "active"
   }
 ]

@@ -186,7 +186,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -484,7 +484,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-15",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -503,7 +503,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-16",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -522,7 +522,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-16",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -541,7 +541,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-16",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -560,7 +560,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-16",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -712,7 +712,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -731,7 +731,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -750,7 +750,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -769,7 +769,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -788,7 +788,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -807,7 +807,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -826,7 +826,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -845,7 +845,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -902,7 +902,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -921,7 +921,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -940,7 +940,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -959,7 +959,121 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-plateup-0e0f927856",
+    "title": "[Epic Game Store] plateup（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/plateup/info/",
+    "claim_url": "https://isthereanydeal.com/game/plateup/info/",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-26",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: plateup",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "status": "active"
+  },
+  {
+    "id": "steam-vampire-party-eac28e93ce",
+    "title": "[Steam] vampire-party（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/vampire-party/info/",
+    "claim_url": "https://isthereanydeal.com/game/vampire-party/info/",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-26",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: vampire-party",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-chordosis-256fb4a96b",
+    "title": "[itch.io] Chordosis（限免）",
+    "category": "games",
+    "source_url": "https://adamdubigames.itch.io/chordosis",
+    "claim_url": "https://adamdubigames.itch.io/chordosis",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-26",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Chordosis",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-peripeteia-c3b5f2aa4d",
+    "title": "[itch.io] Peripeteia（限免）",
+    "category": "games",
+    "source_url": "https://9thexodus.itch.io/peripeteia",
+    "claim_url": "https://9thexodus.itch.io/peripeteia",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-26",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Peripeteia",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-devils-liminal-9679942029",
+    "title": "[itch.io] Devils Liminal（限免）",
+    "category": "games",
+    "source_url": "https://heptad.itch.io/devils-liminal",
+    "claim_url": "https://heptad.itch.io/devils-liminal",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-26",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Devils Liminal",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-a-short-hike-234003e89c",
+    "title": "[itch.io] A Short Hike（限免）",
+    "category": "games",
+    "source_url": "https://adamgryu.itch.io/a-short-hike",
+    "claim_url": "https://adamgryu.itch.io/a-short-hike",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-26",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: A Short Hike",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
