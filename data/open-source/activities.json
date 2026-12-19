@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -595,7 +595,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -614,7 +614,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "status": "active"
   },
   {
@@ -652,7 +652,26 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-17",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
+    "status": "active"
+  },
+  {
+    "id": "immich-v4-github-122k-4c3cb84fa3",
+    "title": "Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/immich/",
+    "claim_url": "https://www.appinn.com/immich/",
+    "start_date": "2026-12-19",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
     "status": "active"
   }
 ]
