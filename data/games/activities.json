@@ -107,7 +107,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-15",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "status": "active"
   },
   {
@@ -700,6 +700,386 @@
     "status": "active"
   },
   {
+    "id": "epic-game-store-1000xresist-d96acde284",
+    "title": "[Epic Game Store] 1000xRESIST（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/1000xresist/info/",
+    "claim_url": "https://isthereanydeal.com/game/1000xresist/info/",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: 1000xRESIST",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "steam-vampire-party-1a4e542fdb",
+    "title": "[Steam] Vampire Party（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/vampire-party/info/",
+    "claim_url": "https://isthereanydeal.com/game/vampire-party/info/",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: Vampire Party",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-courier-of-th-30d2609a0e",
+    "title": "[Epic Game Store] Courier of the Dead（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/courier-of-the-dead/info/",
+    "claim_url": "https://isthereanydeal.com/game/courier-of-the-dead/info/",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Courier of the Dead",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "steam-train-simulator-the-hol-dd7a9f4f6d",
+    "title": "[Steam] train-simulator-the-holiday-express（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/train-simulator-the-holiday-express/info/",
+    "claim_url": "https://isthereanydeal.com/game/train-simulator-the-holiday-express/info/",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: train-simulator-the-holiday-express",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "steam-train-sim-world-7-metro-a3b4a6a607",
+    "title": "[Steam] train-sim-world-7-metrolink-holiday-train-pack（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
+    "claim_url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: train-sim-world-7-metrolink-holiday-train-pack",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-killer-chat-005a2d7890",
+    "title": "[itch.io] Killer Chat（限免）",
+    "category": "games",
+    "source_url": "https://rosesrot.itch.io/killer-chat",
+    "claim_url": "https://rosesrot.itch.io/killer-chat",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Killer Chat",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-skitteringpines-866717b10f",
+    "title": "[itch.io] Skitteringpines（限免）",
+    "category": "games",
+    "source_url": "https://lunid.itch.io/skitteringpines",
+    "claim_url": "https://lunid.itch.io/skitteringpines",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Skitteringpines",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-blokia-designer-9db26d2f85",
+    "title": "[itch.io] Blokia Designer（限免）",
+    "category": "games",
+    "source_url": "https://outstar.itch.io/blokia-designer",
+    "claim_url": "https://outstar.itch.io/blokia-designer",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Blokia Designer",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-legendum-856acddfb5",
+    "title": "[itch.io] Legendum（限免）",
+    "category": "games",
+    "source_url": "https://vadeum.itch.io/legendum",
+    "claim_url": "https://vadeum.itch.io/legendum",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Legendum",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-sinner-maker-fe21314a4d",
+    "title": "[itch.io] Sinner Maker（限免）",
+    "category": "games",
+    "source_url": "https://sm-pantokrator.itch.io/sinner-maker",
+    "claim_url": "https://sm-pantokrator.itch.io/sinner-maker",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Sinner Maker",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-favored-684b81798b",
+    "title": "[itch.io] Favored（限免）",
+    "category": "games",
+    "source_url": "https://spoiledsweet.itch.io/favored",
+    "claim_url": "https://spoiledsweet.itch.io/favored",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Favored",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-funkin-b94879456d",
+    "title": "[itch.io] Funkin（限免）",
+    "category": "games",
+    "source_url": "https://ninja-muffin24.itch.io/funkin",
+    "claim_url": "https://ninja-muffin24.itch.io/funkin",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Funkin",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-helping-your-boyfrien-9c6539000e",
+    "title": "[itch.io] Helping Your Boyfriend（限免）",
+    "category": "games",
+    "source_url": "https://zieelane.itch.io/helping-your-boyfriend",
+    "claim_url": "https://zieelane.itch.io/helping-your-boyfriend",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Helping Your Boyfriend",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-tadc-tribute-game-2426e147b8",
+    "title": "[itch.io] Tadc Tribute Game（限免）",
+    "category": "games",
+    "source_url": "https://otherplanetgames.itch.io/tadc-tribute-game",
+    "claim_url": "https://otherplanetgames.itch.io/tadc-tribute-game",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Tadc Tribute Game",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-wreckbox-e0efca13b8",
+    "title": "[itch.io] Wreckbox（限免）",
+    "category": "games",
+    "source_url": "https://itslamba.itch.io/wreckbox",
+    "claim_url": "https://itslamba.itch.io/wreckbox",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Wreckbox",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-he-wasnt-in-the-code-6e2a1c8758",
+    "title": "[itch.io] He Wasnt In The Code（限免）",
+    "category": "games",
+    "source_url": "https://lyddd.itch.io/he-wasnt-in-the-code",
+    "claim_url": "https://lyddd.itch.io/he-wasnt-in-the-code",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: He Wasnt In The Code",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-prisoners-22a1faa415",
+    "title": "[itch.io] Prisoners（限免）",
+    "category": "games",
+    "source_url": "https://j3nnn.itch.io/prisoners",
+    "claim_url": "https://j3nnn.itch.io/prisoners",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Prisoners",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-pokepath-345fb4f64c",
+    "title": "[itch.io] Pokepath（限免）",
+    "category": "games",
+    "source_url": "https://khydra98.itch.io/pokepath",
+    "claim_url": "https://khydra98.itch.io/pokepath",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Pokepath",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-hyper-valley-7d8a4c5a92",
+    "title": "[itch.io] Hyper Valley（限免）",
+    "category": "games",
+    "source_url": "https://badcomputer0.itch.io/hyper-valley",
+    "claim_url": "https://badcomputer0.itch.io/hyper-valley",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Hyper Valley",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-elevator-hitch-9fb0b1c411",
+    "title": "[itch.io] Elevator Hitch（限免）",
+    "category": "games",
+    "source_url": "https://racheldrawsthis.itch.io/elevator-hitch",
+    "claim_url": "https://racheldrawsthis.itch.io/elevator-hitch",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-27",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Elevator Hitch",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "status": "active"
+  },
+  {
     "id": "epic-2-c44c4e8654",
     "title": "Epic 免费游戏: 《幽灵行者 2》",
     "category": "games",
@@ -939,7 +1319,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-20",
     "status": "ended"
   },
   {
@@ -958,7 +1338,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-20",
     "status": "ended"
   },
   {
@@ -977,7 +1357,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-20",
     "status": "ended"
   },
   {
