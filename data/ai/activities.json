@@ -1008,24 +1008,5 @@
     "discovered_at": "2026-12-18T00:00:00.000000+08:00",
     "last_seen": "2026-12-18",
     "status": "active"
-  },
-  {
-    "id": "12-58-vps-xyz-ae5764612f",
-    "title": "腾讯云双 12 秒杀开启！58 元/年超低价 VPS 服务器，还免费送 .xyz 域名",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/news/6670",
-    "claim_url": "https://www.iplaysoft.com/news/6670",
-    "start_date": "2026-12-12",
-    "end_date": "2026-12-19",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-12",
-    "last_seen": "2026-12-12",
-    "status": "ended"
   }
 ]
