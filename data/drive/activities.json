@@ -1,62 +1,5 @@
 [
   {
-    "id": "wan3-d21639e761",
-    "title": "腾讯云企业账号免费开，优惠充值|阿里 WAN3 无限制大模型",
-    "category": "drive",
-    "source_url": "https://www.v2ex.com/t/1264177",
-    "claim_url": "https://www.v2ex.com/t/1264177",
-    "start_date": "2026-12-13",
-    "end_date": "2026-12-20",
-    "value": "",
-    "requirements": [],
-    "description": "来源: V2EX-promotions",
-    "tags": [
-      "blog",
-      "V2EX-promotions"
-    ],
-    "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-13",
-    "status": "active"
-  },
-  {
-    "id": "10-claude-0-gpt-6-3-astra-e3883770aa",
-    "title": "[内测福利] 纯血中转站内测：评论区最高送 ¥10！美元计价，Claude 0 注入，GPT 6.3 Astra 上线",
-    "category": "drive",
-    "source_url": "https://www.v2ex.com/t/1264162",
-    "claim_url": "https://www.v2ex.com/t/1264162",
-    "start_date": "2026-12-13",
-    "end_date": "2026-12-20",
-    "value": "",
-    "requirements": [],
-    "description": "来源: V2EX-promotions",
-    "tags": [
-      "blog",
-      "V2EX-promotions"
-    ],
-    "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-13",
-    "status": "active"
-  },
-  {
-    "id": "dashanai-claude-gpt-gemini-10-59c388f4eb",
-    "title": "[DaShanAI] 新站开业福利，满血 Claude/GPT/Gemini，新用户注册送￥10,帖子留言再送￥5",
-    "category": "drive",
-    "source_url": "https://www.v2ex.com/t/1264152",
-    "claim_url": "https://www.v2ex.com/t/1264152",
-    "start_date": "2026-12-13",
-    "end_date": "2026-12-20",
-    "value": "",
-    "requirements": [],
-    "description": "来源: V2EX-promotions",
-    "tags": [
-      "blog",
-      "V2EX-promotions"
-    ],
-    "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-13",
-    "status": "active"
-  },
-  {
     "id": "pirouter-gpt-astra-5-7-1261edeab6",
     "title": "[开发者福利] pirouter 开放 GPT Astra 系列免费用+全站 5–7 折",
     "category": "drive",
@@ -361,6 +304,44 @@
     "status": "active"
   },
   {
+    "id": "gptzzz-api-5-10-20-004-8026b9d563",
+    "title": "[GPTZZZ API 福利] 新人免费领 ￥5，充 ￥10 得 ￥20，正价池 004 倍率大量接下游",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1266392",
+    "claim_url": "https://www.v2ex.com/t/1266392",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-28",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active"
+  },
+  {
+    "id": "gear-web-extension-userscript-af59e1ded3",
+    "title": "Gear 浏览器 - 支持 Web Extension 扩展和 UserScript 油猴脚本 ｜七周年，史诗级赠送 1,000 枚兑换码！",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1266336",
+    "claim_url": "https://www.v2ex.com/t/1266336",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-28",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "active"
+  },
+  {
     "id": "lv-18-gta6-gta5-gta6-gta5-13-05cbe9d41a",
     "title": "直至塔顶\n\nLv.18\nGTA6发售前一天！GTA5玩家约好集体告别洛圣都：这次不打架只开车\n随着《GTA6》发售日期越来越近，一群《GTA5》玩家决定用一种特殊的方式，为陪伴自己13年的洛圣都画上句",
     "category": "drive",
@@ -454,5 +435,62 @@
     "discovered_at": "2026-12-19T00:00:00.000000+08:00",
     "last_seen": "2026-12-19",
     "status": "active"
+  },
+  {
+    "id": "wan3-d21639e761",
+    "title": "腾讯云企业账号免费开，优惠充值|阿里 WAN3 无限制大模型",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1264177",
+    "claim_url": "https://www.v2ex.com/t/1264177",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-20",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "status": "ended"
+  },
+  {
+    "id": "10-claude-0-gpt-6-3-astra-e3883770aa",
+    "title": "[内测福利] 纯血中转站内测：评论区最高送 ¥10！美元计价，Claude 0 注入，GPT 6.3 Astra 上线",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1264162",
+    "claim_url": "https://www.v2ex.com/t/1264162",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-20",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "status": "ended"
+  },
+  {
+    "id": "dashanai-claude-gpt-gemini-10-59c388f4eb",
+    "title": "[DaShanAI] 新站开业福利，满血 Claude/GPT/Gemini，新用户注册送￥10,帖子留言再送￥5",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1264152",
+    "claim_url": "https://www.v2ex.com/t/1264152",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-20",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "status": "ended"
   }
 ]
