@@ -9948,5 +9948,154 @@
     "discovered_at": "2026-12-12",
     "last_seen": "2026-12-20",
     "status": "ended"
+  },
+  {
+    "id": "wan3-d21639e761",
+    "title": "腾讯云企业账号免费开，优惠充值|阿里 WAN3 无限制大模型",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1264177",
+    "claim_url": "https://www.v2ex.com/t/1264177",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-20",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "status": "ended"
+  },
+  {
+    "id": "10-claude-0-gpt-6-3-astra-e3883770aa",
+    "title": "[内测福利] 纯血中转站内测：评论区最高送 ¥10！美元计价，Claude 0 注入，GPT 6.3 Astra 上线",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1264162",
+    "claim_url": "https://www.v2ex.com/t/1264162",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-20",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "status": "ended"
+  },
+  {
+    "id": "dashanai-claude-gpt-gemini-10-59c388f4eb",
+    "title": "[DaShanAI] 新站开业福利，满血 Claude/GPT/Gemini，新用户注册送￥10,帖子留言再送￥5",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1264152",
+    "claim_url": "https://www.v2ex.com/t/1264152",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-20",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-move-the-mountain-wit-abbc72fe62",
+    "title": "[itch.io] Move The Mountain With A Spoon（限免）",
+    "category": "games",
+    "source_url": "https://barhe.itch.io/move-the-mountain-with-a-spoon",
+    "claim_url": "https://barhe.itch.io/move-the-mountain-with-a-spoon",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-20",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Move The Mountain With A Spoon",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "status": "ended"
+  },
+  {
+    "id": "epic-terrascape-f2be507133",
+    "title": "Epic 免费游戏: TerraScape",
+    "category": "games",
+    "source_url": "https://store.epicgames.com/zh-CN/free-games",
+    "claim_url": "https://store.epicgames.com/zh-CN/free-games",
+    "start_date": "2026-11-21",
+    "end_date": "2026-12-21",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Games Store 限时免费 | 2026-11-21 ~ 2026-12-21",
+    "tags": [],
+    "discovered_at": "2026-11-15T11:43:20.180279+08:00",
+    "last_seen": "2026-12-09",
+    "status": "ended"
+  },
+  {
+    "id": "epic-game-store-wondering-hea-a6e2adb2b9",
+    "title": "[Epic Game Store] Wondering Heart（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/wondering-heart/info/",
+    "claim_url": "https://isthereanydeal.com/game/wondering-heart/info/",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-21",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Wondering Heart",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2026-12-17",
+    "status": "ended"
+  },
+  {
+    "id": "epic-game-store-pinlody-midni-5372c832df",
+    "title": "[Epic Game Store] PInlody Midnight Gold（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/pinlody-midnight-gold/info/",
+    "claim_url": "https://isthereanydeal.com/game/pinlody-midnight-gold/info/",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-21",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: PInlody Midnight Gold",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2026-12-17",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-halls-of-state-672589b3ce",
+    "title": "[itch.io] Halls Of State（限免）",
+    "category": "games",
+    "source_url": "https://hallsofstate.itch.io/halls-of-state",
+    "claim_url": "https://hallsofstate.itch.io/halls-of-state",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-21",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Halls Of State",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "status": "ended"
   }
 ]
