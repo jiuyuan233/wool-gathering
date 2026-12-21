@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -595,7 +595,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -614,7 +614,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -652,7 +652,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-17",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -671,7 +671,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -690,7 +690,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "status": "active"
   },
   {
@@ -709,7 +709,26 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
+    "status": "active"
+  },
+  {
+    "id": "strata-0-2-18-220b-hy4-flash-6-d6aaca2993",
+    "title": "Strata 0.2.18 新增 220B 开源大模型 Hy4-Flash，门槛上涨至 64GB 内存",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/strata-0-2-18/",
+    "claim_url": "https://www.appinn.com/strata-0-2-18/",
+    "start_date": "2026-12-21",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-21",
+    "last_seen": "2026-12-21",
     "status": "active"
   }
 ]
