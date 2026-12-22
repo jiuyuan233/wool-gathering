@@ -1267,5 +1267,24 @@
     "discovered_at": "2026-12-13T00:00:00.000000+08:00",
     "last_seen": "2026-12-14",
     "status": "active"
+  },
+  {
+    "id": "a-lv-15-epic-1v1-1de6b935de",
+    "title": "萌新小A\n\nLv.15\n我地麻，这你也送，epic喜加一\n类型：1v1 肉鸽爬塔，麻将皮。不是传统麻将段位局，目标是胡牌分高于对手，平局算赢。计分：底分 × 番数 × 倍率。底分靠注能台和遗物，番数靠",
+    "category": "games",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/200502367",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/200502367",
+    "start_date": "2026-12-22",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | games",
+    "tags": [
+      "小黑盒",
+      "games"
+    ],
+    "discovered_at": "2026-12-22T00:00:00.000000+08:00",
+    "last_seen": "2026-12-22",
+    "status": "active"
   }
 ]
