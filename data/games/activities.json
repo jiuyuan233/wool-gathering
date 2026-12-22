@@ -1064,6 +1064,139 @@
     "status": "active"
   },
   {
+    "id": "epic-game-store-demonic-mahjo-d14d961a0d",
+    "title": "[Epic Game Store] Demonic Mahjong（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/demonic-mahjong/info/",
+    "claim_url": "https://isthereanydeal.com/game/demonic-mahjong/info/",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Demonic Mahjong",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "status": "active"
+  },
+  {
+    "id": "steam-train-sim-world-7-metro-136fcf14b4",
+    "title": "[Steam] Train Sim World® 7: Metrolink Holiday Train Pack（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
+    "claim_url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: Train Sim World® 7: Metrolink Holiday Train Pack",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "status": "active"
+  },
+  {
+    "id": "steam-train-simulator-the-hol-36fac450e8",
+    "title": "[Steam] Train Simulator: The Holiday Express（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/train-simulator-the-holiday-express/info/",
+    "claim_url": "https://isthereanydeal.com/game/train-simulator-the-holiday-express/info/",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: Train Simulator: The Holiday Express",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "status": "active"
+  },
+  {
+    "id": "steam-avatar-legends-the-figh-b30bf8ec69",
+    "title": "[Steam] avatar-legends-the-fighting-game-tagah-character-pack（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/avatar-legends-the-fighting-game-tagah-character-pack/info/",
+    "claim_url": "https://isthereanydeal.com/game/avatar-legends-the-fighting-game-tagah-character-pack/info/",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: avatar-legends-the-fighting-game-tagah-character-pack",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-exodus-checkmate-6172960195",
+    "title": "[itch.io] Exodus Checkmate（限免）",
+    "category": "games",
+    "source_url": "https://ninjadalua.itch.io/exodus-checkmate",
+    "claim_url": "https://ninjadalua.itch.io/exodus-checkmate",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Exodus Checkmate",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-pe26-b9750333f8",
+    "title": "[itch.io] Pe26（限免）",
+    "category": "games",
+    "source_url": "https://net-official.itch.io/pe26",
+    "claim_url": "https://net-official.itch.io/pe26",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Pe26",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-dank-tomb-85472c2da5",
+    "title": "[itch.io] Dank Tomb（限免）",
+    "category": "games",
+    "source_url": "https://krajzeg.itch.io/dank-tomb",
+    "claim_url": "https://krajzeg.itch.io/dank-tomb",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Dank Tomb",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "status": "active"
+  },
+  {
     "id": "epic-2-c44c4e8654",
     "title": "Epic 免费游戏: 《幽灵行者 2》",
     "category": "games",
