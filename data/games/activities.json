@@ -243,7 +243,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -338,7 +338,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -357,7 +357,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -433,7 +433,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -471,7 +471,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-18",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -528,7 +528,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -585,7 +585,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -642,7 +642,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -661,7 +661,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -680,7 +680,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -984,7 +984,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -1003,7 +1003,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -1022,7 +1022,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -1041,7 +1041,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -1117,7 +1117,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -1136,7 +1136,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -1155,7 +1155,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -1174,7 +1174,45 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-dungeon-clawl-336f85a49d",
+    "title": "[Epic Game Store] Dungeon Clawler（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/dungeon-clawler/info/",
+    "claim_url": "https://isthereanydeal.com/game/dungeon-clawler/info/",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-30",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Dungeon Clawler",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-slarpg-56a14b324a",
+    "title": "[itch.io] Slarpg（限免）",
+    "category": "games",
+    "source_url": "https://ponett.itch.io/slarpg",
+    "claim_url": "https://ponett.itch.io/slarpg",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-30",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Slarpg",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-23",
+    "last_seen": "2026-12-23",
     "status": "active"
   },
   {
@@ -1399,6 +1437,25 @@
     ],
     "discovered_at": "2026-12-22T00:00:00.000000+08:00",
     "last_seen": "2026-12-22",
+    "status": "active"
+  },
+  {
+    "id": "ghunt-lv-13-epic-0-epic-15-epi-93ef183168",
+    "title": "GHunt_瓦瓦\n\nLv.13\n大的来了！Epic 金色礼盒，今晚0点即将揭晓，喜加一究竟送什么?\n今天是Epic圣诞15连送的第六天。Epic圣诞15连送送出第6款游戏《抓抓地牢》。根据Epic十五",
+    "category": "games",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/200759569",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/200759569",
+    "start_date": "2026-12-23",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | games",
+    "tags": [
+      "小黑盒",
+      "games"
+    ],
+    "discovered_at": "2026-12-23T00:00:00.000000+08:00",
+    "last_seen": "2026-12-23",
     "status": "active"
   }
 ]
