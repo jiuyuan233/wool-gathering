@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "status": "active"
   },
   {
@@ -595,7 +595,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "status": "active"
   },
   {
@@ -671,7 +671,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "status": "active"
   },
   {
@@ -690,7 +690,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "status": "active"
   },
   {
@@ -709,7 +709,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "status": "active"
   },
   {
@@ -766,7 +766,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "status": "active"
   },
   {
@@ -785,7 +785,64 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "rustyfiles-10-508f3d0cde",
+    "title": "Rustyfiles - 速度吊打系统自带的开源文件管理器！飞快不卡顿、提升10倍+",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/rustyfiles.html",
+    "claim_url": "https://www.iplaysoft.com/rustyfiles.html",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "docker-container-1-8-0-5c0ddb2783",
+    "title": "苹果开源的 Docker 替代品 container 1.8.0：一年半过去，终于堪用了？",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/apple-container-1-8-0/",
+    "claim_url": "https://www.appinn.com/apple-container-1-8-0/",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "ladybird-chromium-e71db829ac",
+    "title": "Ladybird（瓢虫）- 不用 Chromium，独立内核的开源浏览器：只开发网页浏览器，别的什么都不做。",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/ladybird-browser/",
+    "claim_url": "https://www.appinn.com/ladybird-browser/",
+    "start_date": "2026-12-24",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-24",
+    "last_seen": "2026-12-24",
     "status": "active"
   }
 ]
