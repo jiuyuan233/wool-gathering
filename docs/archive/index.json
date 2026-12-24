@@ -10344,5 +10344,119 @@
     "discovered_at": "2026-12-16",
     "last_seen": "2026-12-17",
     "status": "ended"
+  },
+  {
+    "id": "-40b6f1c255",
+    "title": "福利继续 优惠力度大大的实力纯净家宽",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1265445",
+    "claim_url": "https://www.v2ex.com/t/1265445",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-24",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "status": "ended"
+  },
+  {
+    "id": "ip-a31ab9f1ca",
+    "title": "🎁羊毛福利，全球 IP 代理 自选国家免费领流量",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1265369",
+    "claim_url": "https://www.v2ex.com/t/1265369",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-24",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "status": "ended"
+  },
+  {
+    "id": "epic-game-store-skull-and-bon-22af41a8cb",
+    "title": "[Epic Game Store] skull-and-bones-deluxe-edition（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/skull-and-bones-deluxe-edition/info/",
+    "claim_url": "https://isthereanydeal.com/game/skull-and-bones-deluxe-edition/info/",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-24",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: skull-and-bones-deluxe-edition",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-ungrateful-birds-no-g-ab1ed2b817",
+    "title": "[itch.io] Ungrateful Birds No Good Deed（限免）",
+    "category": "games",
+    "source_url": "https://whatnotstudios.itch.io/ungrateful-birds-no-good-deed",
+    "claim_url": "https://whatnotstudios.itch.io/ungrateful-birds-no-good-deed",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-24",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Ungrateful Birds No Good Deed",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-robofactory-e8e1042b38",
+    "title": "[itch.io] Robofactory（限免）",
+    "category": "games",
+    "source_url": "https://daulet2006.itch.io/robofactory",
+    "claim_url": "https://daulet2006.itch.io/robofactory",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-24",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Robofactory",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-soulblaze-8bf5261c1c",
+    "title": "[itch.io] Soulblaze（限免）",
+    "category": "games",
+    "source_url": "https://swordandquill.itch.io/soulblaze",
+    "claim_url": "https://swordandquill.itch.io/soulblaze",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-24",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Soulblaze",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "status": "ended"
   }
 ]
