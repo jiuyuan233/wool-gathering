@@ -1400,5 +1400,24 @@
     "discovered_at": "2026-12-24T00:00:00.000000+08:00",
     "last_seen": "2026-12-24",
     "status": "active"
+  },
+  {
+    "id": "lv-18-7-epic-12-25-12-26-dd86b48a9c",
+    "title": "梧岛\n\nLv.18\n前 7 天都是配角，Epic 金边礼盒今晚开箱\n重点在日程图上：12 月 25 日和 12 月 26 日这两个格子，被标成了金边。按这版日程的惯例，金边就是压轴大作，昨天是搞错了时",
+    "category": "games",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/200924888",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/200924888",
+    "start_date": "2026-12-25",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | games",
+    "tags": [
+      "小黑盒",
+      "games"
+    ],
+    "discovered_at": "2026-12-25T00:00:00.000000+08:00",
+    "last_seen": "2026-12-25",
+    "status": "active"
   }
 ]
