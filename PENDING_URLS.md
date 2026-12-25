@@ -11,7 +11,7 @@
 <!-- 在这下面写网址，每行一个。加 # 分类 注释可选，例如：-->
 <!-- https://example.com/some-deal # ai -->
 
-
+https://origincoder.com/guides/deepseek-api-gateway # ai
 
 ## 已处理
 
