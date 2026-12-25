@@ -38,25 +38,6 @@
     "status": "active"
   },
   {
-    "id": "racknerd-vps-9dd1f327e1",
-    "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/p/racknerd",
-    "claim_url": "https://www.iplaysoft.com/p/racknerd",
-    "start_date": "2026-12-02",
-    "end_date": "2026-12-31",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-24",
-    "status": "active"
-  },
-  {
     "id": "2026-mac-bundlehunt-44-app-5fb002372d",
     "title": "2026 黑五 Mac 软件大促：BundleHunt 44 款 App 全场任选",
     "category": "ai",
@@ -76,44 +57,6 @@
     "status": "active"
   },
   {
-    "id": "30-ai-agent-21142da738",
-    "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/qwenwork.html",
-    "claim_url": "https://www.iplaysoft.com/qwenwork.html",
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-31",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-24",
-    "status": "active"
-  },
-  {
-    "id": "12-6-fences-7-start11-unfold-80b2db7ee7",
-    "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/news/6671",
-    "claim_url": "https://www.iplaysoft.com/news/6671",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-31",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-24",
-    "status": "active"
-  },
-  {
     "id": "dearmob-iphone-manager-iphone-bde480948c",
     "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】",
     "category": "ai",
@@ -129,82 +72,6 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-24",
-    "status": "active"
-  },
-  {
-    "id": "vmware-workstation-pro-26h2-20f50315fe",
-    "title": "VMware Workstation Pro 26H2 - 最新免费虚拟机软件专业版 (中文汉化版 / 免激活)",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/vmware-workstation.html",
-    "claim_url": "https://www.iplaysoft.com/vmware-workstation.html",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-31",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-24",
-    "status": "active"
-  },
-  {
-    "id": "vmware-fusion-pro-26h2-mac-m-w-fa6b5c0204",
-    "title": "VMWare Fusion Pro 26H2 - 最新苹果 Mac 免费虚拟机 (支持M芯片 / Win11 ARM)",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/vmware-fusion.html",
-    "claim_url": "https://www.iplaysoft.com/vmware-fusion.html",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-31",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-24",
-    "status": "active"
-  },
-  {
-    "id": "idyoma-62c758e779",
-    "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
-    "category": "ai",
-    "source_url": "https://www.appinn.com/idyoma/",
-    "claim_url": "https://www.appinn.com/idyoma/",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-31",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 小众软件",
-    "tags": [
-      "blog",
-      "小众软件"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-24",
-    "status": "active"
-  },
-  {
-    "id": "vmware-workstation-fusion-pro-49993f676e",
-    "title": "免费虚拟机 VMware Workstation / Fusion Pro 26H2 发布｜附下载",
-    "category": "ai",
-    "source_url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
-    "claim_url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-31",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 小众软件",
-    "tags": [
-      "blog",
-      "小众软件"
-    ],
-    "discovered_at": "2026-12-22",
     "last_seen": "2026-12-24",
     "status": "active"
   },
@@ -408,6 +275,158 @@
     ],
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
+    "status": "active"
+  },
+  {
+    "id": "racknerd-vps-9dd1f327e1",
+    "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/p/racknerd",
+    "claim_url": "https://www.iplaysoft.com/p/racknerd",
+    "start_date": "2026-12-02",
+    "end_date": "2027-01-01",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-25",
+    "status": "active"
+  },
+  {
+    "id": "30-ai-agent-21142da738",
+    "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/qwenwork.html",
+    "claim_url": "https://www.iplaysoft.com/qwenwork.html",
+    "start_date": "2026-12-08",
+    "end_date": "2027-01-01",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-25",
+    "status": "active"
+  },
+  {
+    "id": "12-6-fences-7-start11-unfold-80b2db7ee7",
+    "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/news/6671",
+    "claim_url": "https://www.iplaysoft.com/news/6671",
+    "start_date": "2026-12-14",
+    "end_date": "2027-01-01",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2026-12-25",
+    "status": "active"
+  },
+  {
+    "id": "vmware-workstation-pro-26h2-20f50315fe",
+    "title": "VMware Workstation Pro 26H2 - 最新免费虚拟机软件专业版 (中文汉化版 / 免激活)",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/vmware-workstation.html",
+    "claim_url": "https://www.iplaysoft.com/vmware-workstation.html",
+    "start_date": "2026-12-22",
+    "end_date": "2027-01-01",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-25",
+    "status": "active"
+  },
+  {
+    "id": "vmware-fusion-pro-26h2-mac-m-w-fa6b5c0204",
+    "title": "VMWare Fusion Pro 26H2 - 最新苹果 Mac 免费虚拟机 (支持M芯片 / Win11 ARM)",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/vmware-fusion.html",
+    "claim_url": "https://www.iplaysoft.com/vmware-fusion.html",
+    "start_date": "2026-12-22",
+    "end_date": "2027-01-01",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-25",
+    "status": "active"
+  },
+  {
+    "id": "idyoma-62c758e779",
+    "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/idyoma/",
+    "claim_url": "https://www.appinn.com/idyoma/",
+    "start_date": "2026-12-22",
+    "end_date": "2027-01-01",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-25",
+    "status": "active"
+  },
+  {
+    "id": "vmware-workstation-fusion-pro-49993f676e",
+    "title": "免费虚拟机 VMware Workstation / Fusion Pro 26H2 发布｜附下载",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
+    "claim_url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
+    "start_date": "2026-12-22",
+    "end_date": "2027-01-01",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-25",
+    "status": "active"
+  },
+  {
+    "id": "fences-7-windows-4921689a8f",
+    "title": "Fences 7 最新版激活码优惠！永久解决 Windows 桌面图标杂乱",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/p/fences7",
+    "claim_url": "https://www.iplaysoft.com/p/fences7",
+    "start_date": "2026-12-25",
+    "end_date": "2027-01-01",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-25",
+    "last_seen": "2026-12-25",
     "status": "active"
   },
   {
