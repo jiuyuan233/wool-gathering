@@ -167,7 +167,7 @@
       "V2EX-deals"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -206,6 +206,44 @@
     ],
     "discovered_at": "2026-12-24",
     "last_seen": "2026-12-24",
+    "status": "active"
+  },
+  {
+    "id": "aiask-gemini-4-neon-gemini-he-4ce358a3f1",
+    "title": "[AIask]gemini-4-neon 和 gemini-helium，倍率：0.05x，限时活动",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1267777",
+    "claim_url": "https://www.v2ex.com/t/1267777",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "active"
+  },
+  {
+    "id": "85-ip-6a4687ca47",
+    "title": "圣诞元旦 85 折优惠， 高质量独享 IP 节点订阅，全年最大优惠",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1267697",
+    "claim_url": "https://www.v2ex.com/t/1267697",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
