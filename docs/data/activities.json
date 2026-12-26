@@ -17,9 +17,9 @@
     "discovered_at": "2026-12-14",
     "last_seen": "2026-12-21",
     "status": "active",
-    "progress_pct": 86.7,
+    "progress_pct": 93.3,
     "total_days": 15,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "racknerd-2026-15-98-vps-2026-1-7d5d343632",
@@ -39,9 +39,9 @@
     "discovered_at": "2026-12-02",
     "last_seen": "2026-12-22",
     "status": "active",
-    "progress_pct": 89.3,
+    "progress_pct": 92.9,
     "total_days": 28,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "2026-mac-bundlehunt-44-app-5fb002372d",
@@ -61,9 +61,9 @@
     "discovered_at": "2026-12-02",
     "last_seen": "2026-12-24",
     "status": "active",
-    "progress_pct": 83.3,
+    "progress_pct": 86.7,
     "total_days": 30,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "dearmob-iphone-manager-iphone-bde480948c",
@@ -83,9 +83,9 @@
     "discovered_at": "2026-12-19",
     "last_seen": "2026-12-24",
     "status": "active",
-    "progress_pct": 61.5,
+    "progress_pct": 69.2,
     "total_days": 13,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "koofr-10gb-webdav-rclone-1tb-1-8966cd16c2",
@@ -105,9 +105,9 @@
     "discovered_at": "2026-12-23",
     "last_seen": "2026-12-24",
     "status": "active",
-    "progress_pct": 44.4,
+    "progress_pct": 55.6,
     "total_days": 9,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "ai-agent-5cecfcac",
@@ -129,9 +129,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 93.2,
+    "progress_pct": 94.6,
     "total_days": 74,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "ai-agent-190f2c96",
@@ -152,9 +152,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 93.2,
+    "progress_pct": 94.6,
     "total_days": 74,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "ai-agent-4c4a355f",
@@ -175,9 +175,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 93.2,
+    "progress_pct": 94.6,
     "total_days": 74,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "ai-agent-cee2957f",
@@ -199,9 +199,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 93.2,
+    "progress_pct": 94.6,
     "total_days": 74,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "ai-agent-b1a16b4d",
@@ -222,9 +222,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 93.2,
+    "progress_pct": 94.6,
     "total_days": 74,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "ai-agent-43916e68",
@@ -244,9 +244,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 93.2,
+    "progress_pct": 94.6,
     "total_days": 74,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "ai-agent-183e2d4d",
@@ -267,9 +267,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 93.2,
+    "progress_pct": 94.6,
     "total_days": 74,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "ai-agent-bfdfe2d9",
@@ -291,9 +291,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 93.2,
+    "progress_pct": 94.6,
     "total_days": 74,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "ai-agent-6013aa86",
@@ -315,9 +315,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 93.2,
+    "progress_pct": 94.6,
     "total_days": 74,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "racknerd-vps-9dd1f327e1",
@@ -326,7 +326,7 @@
     "source_url": "https://www.iplaysoft.com/p/racknerd",
     "claim_url": "https://www.iplaysoft.com/p/racknerd",
     "start_date": "2026-12-02",
-    "end_date": "2027-01-01",
+    "end_date": "2027-01-02",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -335,10 +335,10 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 80.6,
-    "total_days": 31,
+    "progress_pct": 81.2,
+    "total_days": 32,
     "days_left": 6
   },
   {
@@ -348,7 +348,7 @@
     "source_url": "https://www.iplaysoft.com/qwenwork.html",
     "claim_url": "https://www.iplaysoft.com/qwenwork.html",
     "start_date": "2026-12-08",
-    "end_date": "2027-01-01",
+    "end_date": "2027-01-02",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -357,10 +357,10 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 76.0,
-    "total_days": 25,
+    "progress_pct": 76.9,
+    "total_days": 26,
     "days_left": 6
   },
   {
@@ -370,7 +370,7 @@
     "source_url": "https://www.iplaysoft.com/news/6671",
     "claim_url": "https://www.iplaysoft.com/news/6671",
     "start_date": "2026-12-14",
-    "end_date": "2027-01-01",
+    "end_date": "2027-01-02",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -379,10 +379,10 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 68.4,
-    "total_days": 19,
+    "progress_pct": 70.0,
+    "total_days": 20,
     "days_left": 6
   },
   {
@@ -392,7 +392,7 @@
     "source_url": "https://www.iplaysoft.com/vmware-workstation.html",
     "claim_url": "https://www.iplaysoft.com/vmware-workstation.html",
     "start_date": "2026-12-22",
-    "end_date": "2027-01-01",
+    "end_date": "2027-01-02",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -401,10 +401,10 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 45.5,
-    "total_days": 11,
+    "progress_pct": 50.0,
+    "total_days": 12,
     "days_left": 6
   },
   {
@@ -414,7 +414,7 @@
     "source_url": "https://www.iplaysoft.com/vmware-fusion.html",
     "claim_url": "https://www.iplaysoft.com/vmware-fusion.html",
     "start_date": "2026-12-22",
-    "end_date": "2027-01-01",
+    "end_date": "2027-01-02",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -423,10 +423,10 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 45.5,
-    "total_days": 11,
+    "progress_pct": 50.0,
+    "total_days": 12,
     "days_left": 6
   },
   {
@@ -436,7 +436,7 @@
     "source_url": "https://www.appinn.com/idyoma/",
     "claim_url": "https://www.appinn.com/idyoma/",
     "start_date": "2026-12-22",
-    "end_date": "2027-01-01",
+    "end_date": "2027-01-02",
     "value": "",
     "requirements": [],
     "description": "来源: 小众软件",
@@ -445,10 +445,10 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 45.5,
-    "total_days": 11,
+    "progress_pct": 50.0,
+    "total_days": 12,
     "days_left": 6
   },
   {
@@ -458,7 +458,7 @@
     "source_url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
     "claim_url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
     "start_date": "2026-12-22",
-    "end_date": "2027-01-01",
+    "end_date": "2027-01-02",
     "value": "",
     "requirements": [],
     "description": "来源: 小众软件",
@@ -467,10 +467,10 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 45.5,
-    "total_days": 11,
+    "progress_pct": 50.0,
+    "total_days": 12,
     "days_left": 6
   },
   {
@@ -480,7 +480,7 @@
     "source_url": "https://www.iplaysoft.com/p/fences7",
     "claim_url": "https://www.iplaysoft.com/p/fences7",
     "start_date": "2026-12-25",
-    "end_date": "2027-01-01",
+    "end_date": "2027-01-02",
     "value": "",
     "requirements": [],
     "description": "来源: 异次元软件世界",
@@ -489,10 +489,10 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 25.0,
-    "total_days": 8,
+    "progress_pct": 33.3,
+    "total_days": 9,
     "days_left": 6
   },
   {
@@ -502,7 +502,7 @@
     "source_url": "https://activity.huaweicloud.com/free_test/index.html",
     "claim_url": "https://activity.huaweicloud.com/free_test/index.html",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-24",
+    "end_date": "2027-01-25",
     "value": "",
     "requirements": [],
     "description": "华为云产品0元试用活动，免费试用AI、云安全、云会议等云计算产品。为用户提供免费的云服务试用机会，帮助企业和个人轻松享受云服务。",
@@ -511,10 +511,10 @@
       "免费试用"
     ],
     "discovered_at": "2026-10-19T11:37:08.835788+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 70.4,
-    "total_days": 98,
+    "progress_pct": 70.7,
+    "total_days": 99,
     "days_left": 29
   },
   {
@@ -524,7 +524,7 @@
     "source_url": "https://free.aliyun.com",
     "claim_url": "https://free.aliyun.com",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-24",
+    "end_date": "2027-01-25",
     "value": "",
     "requirements": [],
     "description": "阿里云免费试用提供多种产品免费，包括免费云服务器、免费云存储、免费数据库以及AI试用等。飞天免费试用计划，全栈产品体验，让企业和个人轻松享受云服务。",
@@ -533,10 +533,10 @@
       "免费试用"
     ],
     "discovered_at": "2026-10-19T11:37:12.559443+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 70.4,
-    "total_days": 98,
+    "progress_pct": 70.7,
+    "total_days": 99,
     "days_left": 29
   },
   {
@@ -546,7 +546,7 @@
     "source_url": "https://activity.huaweicloud.com/member.html",
     "claim_url": "https://activity.huaweicloud.com/member.html",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-24",
+    "end_date": "2027-01-25",
     "value": "",
     "requirements": [],
     "description": "老用户专属优惠页面全新升级，为您带来前所未有的超值体验！尊享Flexus云服务会员中心全新上线，畅享服务器续费9折、购买热销产品享8折、升级享7折，还有超值折扣套餐和限时特惠活动。立即登录，领取您的专属福利，助力您的业务飞跃新高度。",
@@ -555,10 +555,10 @@
       "老用户权益"
     ],
     "discovered_at": "2026-10-19T13:16:14.748266+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 70.4,
-    "total_days": 98,
+    "progress_pct": 70.7,
+    "total_days": 99,
     "days_left": 29
   },
   {
@@ -568,7 +568,7 @@
     "source_url": "https://activity.huaweicloud.com/group-purchase/index.html",
     "claim_url": "https://activity.huaweicloud.com/group-purchase/index.html",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-24",
+    "end_date": "2027-01-25",
     "value": "",
     "requirements": [],
     "description": "组合购,上云场景,热销专区,弹性云服务器,ECS,云服务器,华为云上云场景专区热销场景组合折上折！业务上云推荐云服务器ECS+主机安全组合优惠价",
@@ -577,10 +577,10 @@
       "组合购"
     ],
     "discovered_at": "2026-10-19T13:16:15.804000+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 70.4,
-    "total_days": 98,
+    "progress_pct": 70.7,
+    "total_days": 99,
     "days_left": 29
   },
   {
@@ -590,7 +590,7 @@
     "source_url": "https://university.aliyun.com",
     "claim_url": "https://university.aliyun.com",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-24",
+    "end_date": "2027-01-25",
     "value": "",
     "requirements": [],
     "description": "“云工开物”是由阿里云发起的高校用云支持计划，支持AI时代高校人才培养和科研创新。与高校合作共建人工智能通识课，为大学生送免费算力资源。",
@@ -599,10 +599,10 @@
       "高校计划"
     ],
     "discovered_at": "2026-10-19T13:16:18.485054+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 70.4,
-    "total_days": 98,
+    "progress_pct": 70.7,
+    "total_days": 99,
     "days_left": 29
   },
   {
@@ -612,7 +612,7 @@
     "source_url": "https://www.aliyun.com/activity/new",
     "claim_url": "https://www.aliyun.com/activity/new",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-24",
+    "end_date": "2027-01-25",
     "value": "",
     "requirements": [],
     "description": "Qwen3.8-Flash 首发尝鲜，个企双版本低至 39 元/月",
@@ -621,10 +621,10 @@
       "新人特惠"
     ],
     "discovered_at": "2026-10-19T13:16:22.768559+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 70.4,
-    "total_days": 98,
+    "progress_pct": 70.7,
+    "total_days": 99,
     "days_left": 29
   },
   {
@@ -634,7 +634,7 @@
     "claim_url": "https://workbuddy.tencent.com/",
     "description": "腾讯 WorkBuddy - AI Agent 办公新范式。AI 办公助手，支持自定义 API 中转站",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-24",
+    "end_date": "2027-01-25",
     "value": "免费版",
     "category": "ai",
     "tags": [
@@ -643,10 +643,10 @@
     ],
     "status": "active",
     "discovered_at": "2026-10-19T16:30:00+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "requirements": [],
-    "progress_pct": 70.4,
-    "total_days": 98,
+    "progress_pct": 70.7,
+    "total_days": 99,
     "days_left": 29
   },
   {
@@ -656,7 +656,7 @@
     "source_url": "https://cloud.tencent.com/act/new",
     "claim_url": "https://cloud.tencent.com/act/new",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-24",
+    "end_date": "2027-01-25",
     "value": "",
     "requirements": [],
     "description": "腾讯云推出大促优惠活动：免费领取5455元代金券礼包；4核4G服务器新客 38元/年起，支持 OpenClaw/Hermes 等热门镜像；Token Plan 低至28元/月，多种主流模型极速调用；云数据库、COS等上云必备产品，低至1折",
@@ -665,10 +665,10 @@
       "大促代金券"
     ],
     "discovered_at": "2026-10-19T16:46:02.531627+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 70.4,
-    "total_days": 98,
+    "progress_pct": 70.7,
+    "total_days": 99,
     "days_left": 29
   },
   {
@@ -678,7 +678,7 @@
     "source_url": "https://cloud.tencent.com/act/campus",
     "claim_url": "https://cloud.tencent.com/act/campus",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-24",
+    "end_date": "2027-01-25",
     "value": "",
     "requirements": [],
     "description": "云+校园计划是腾讯云为在校学生推出的专项扶持计划。该计划内容主要包括：学生云服务器+mysql数据库优惠套餐，云计算在线学习，云开发实验室…",
@@ -687,10 +687,10 @@
       "校园计划"
     ],
     "discovered_at": "2026-10-19T16:46:04.603884+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 70.4,
-    "total_days": 98,
+    "progress_pct": 70.7,
+    "total_days": 99,
     "days_left": 29
   },
   {
@@ -700,7 +700,7 @@
     "source_url": "https://cloud.tencent.com/act/free",
     "claim_url": "https://cloud.tencent.com/act/free",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-24",
+    "end_date": "2027-01-25",
     "value": "",
     "requirements": [],
     "description": "腾讯云推出了个人云产品体验馆：云服务器，云数据库，云安全等70+云产品免费试用，续费1年3.3折起….",
@@ -709,10 +709,10 @@
       "免费体验"
     ],
     "discovered_at": "2026-10-19T16:46:06.353735+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 70.4,
-    "total_days": 98,
+    "progress_pct": 70.7,
+    "total_days": 99,
     "days_left": 29
   },
   {
@@ -722,7 +722,7 @@
     "source_url": "https://cloud.tencent.com/act/developer",
     "claim_url": "https://cloud.tencent.com/act/developer",
     "start_date": "2026-10-19",
-    "end_date": "2027-01-24",
+    "end_date": "2027-01-25",
     "value": "",
     "requirements": [],
     "description": "腾讯云最新活动_腾讯云促销优惠_代金券-腾讯云官网入口",
@@ -731,10 +731,10 @@
       "开发者"
     ],
     "discovered_at": "2026-10-19T16:46:07.791323+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 70.4,
-    "total_days": 98,
+    "progress_pct": 70.7,
+    "total_days": 99,
     "days_left": 29
   },
   {
@@ -756,9 +756,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 15.7,
+    "progress_pct": 15.9,
     "total_days": 439,
-    "days_left": 370
+    "days_left": 369
   },
   {
     "id": "ai-agent-1a83eebb",
@@ -780,9 +780,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 15.7,
+    "progress_pct": 15.9,
     "total_days": 439,
-    "days_left": 370
+    "days_left": 369
   },
   {
     "id": "ai-agent-e66621c6",
@@ -803,9 +803,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 15.7,
+    "progress_pct": 15.9,
     "total_days": 439,
-    "days_left": 370
+    "days_left": 369
   },
   {
     "id": "ai-agent-a983e290",
@@ -826,9 +826,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 15.7,
+    "progress_pct": 15.9,
     "total_days": 439,
-    "days_left": 370
+    "days_left": 369
   },
   {
     "id": "ai-agent-fac0be86",
@@ -849,9 +849,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 15.7,
+    "progress_pct": 15.9,
     "total_days": 439,
-    "days_left": 370
+    "days_left": 369
   },
   {
     "id": "ai-agent-af3a32c5",
@@ -873,9 +873,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 15.7,
+    "progress_pct": 15.9,
     "total_days": 439,
-    "days_left": 370
+    "days_left": 369
   },
   {
     "id": "zzzzzzzzzbv-lv-12-deepseek-qq-82106f31ac",
@@ -1436,7 +1436,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1820,7 +1820,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1908,7 +1908,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1930,7 +1930,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1974,7 +1974,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2084,7 +2084,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2172,7 +2172,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2194,7 +2194,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2216,7 +2216,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2238,7 +2238,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2282,7 +2282,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2311,72 +2311,6 @@
     "days_left": null
   },
   {
-    "id": "-ce17fea573",
-    "title": "羊毛继续 自用分享 满血纯净 上车就送",
-    "category": "drive",
-    "source_url": "https://www.v2ex.com/t/1265906",
-    "claim_url": "https://www.v2ex.com/t/1265906",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-26",
-    "value": "",
-    "requirements": [],
-    "description": "来源: V2EX-promotions",
-    "tags": [
-      "blog",
-      "V2EX-promotions"
-    ],
-    "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "ip-ip-6505e2aeba",
-    "title": "话不多说！免费送动态住宅 IP 流量，真实家宽 IP 轮换",
-    "category": "drive",
-    "source_url": "https://www.v2ex.com/t/1265899",
-    "claim_url": "https://www.v2ex.com/t/1265899",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-26",
-    "value": "",
-    "requirements": [],
-    "description": "来源: V2EX-promotions",
-    "tags": [
-      "blog",
-      "V2EX-promotions"
-    ],
-    "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "2026-ai-49-2-7c2e0a4bf9",
-    "title": "2026 年底才搭了个 AI 中转站，我是不是属于 49 年入国军？注册送 $2 欢迎来白嫖",
-    "category": "drive",
-    "source_url": "https://www.v2ex.com/t/1265897",
-    "claim_url": "https://www.v2ex.com/t/1265897",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-26",
-    "value": "",
-    "requirements": [],
-    "description": "来源: V2EX-promotions",
-    "tags": [
-      "blog",
-      "V2EX-promotions"
-    ],
-    "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
     "id": "gptzzz-api-5-10-20-004-8026b9d563",
     "title": "[GPTZZZ API 福利] 新人免费领 ￥5，充 ￥10 得 ￥20，正价池 004 倍率大量接下游",
     "category": "drive",
@@ -2394,9 +2328,9 @@
     "discovered_at": "2026-12-21",
     "last_seen": "2026-12-21",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "gear-web-extension-userscript-af59e1ded3",
@@ -2416,9 +2350,9 @@
     "discovered_at": "2026-12-21",
     "last_seen": "2026-12-21",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "keyvia-claude-opus5-6-sonnet5-5f4c8e760e",
@@ -2438,9 +2372,9 @@
     "discovered_at": "2026-12-22",
     "last_seen": "2026-12-22",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "9http-isp-7-48cc32f0e1",
@@ -2460,9 +2394,9 @@
     "discovered_at": "2026-12-22",
     "last_seen": "2026-12-22",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "zooproxy-ad191478d6",
@@ -2482,9 +2416,9 @@
     "discovered_at": "2026-12-22",
     "last_seen": "2026-12-22",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "lilibrowser-7edc11f9aa",
@@ -2502,11 +2436,11 @@
       "V2EX-deals"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "v-515f7c1c67",
@@ -2526,9 +2460,9 @@
     "discovered_at": "2026-12-23",
     "last_seen": "2026-12-23",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "-46500953f7",
@@ -2548,9 +2482,53 @@
     "discovered_at": "2026-12-24",
     "last_seen": "2026-12-24",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
+  },
+  {
+    "id": "aiask-gemini-4-neon-gemini-he-4ce358a3f1",
+    "title": "[AIask]gemini-4-neon 和 gemini-helium，倍率：0.05x，限时活动",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1267777",
+    "claim_url": "https://www.v2ex.com/t/1267777",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "active",
+    "progress_pct": 25.0,
+    "total_days": 8,
+    "days_left": 6
+  },
+  {
+    "id": "85-ip-6a4687ca47",
+    "title": "圣诞元旦 85 折优惠， 高质量独享 IP 节点订阅，全年最大优惠",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1267697",
+    "claim_url": "https://www.v2ex.com/t/1267697",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "active",
+    "progress_pct": 25.0,
+    "total_days": 8,
+    "days_left": 6
   },
   {
     "id": "lv-18-gta6-gta5-gta6-gta5-13-05cbe9d41a",
@@ -2663,138 +2641,6 @@
     "days_left": null
   },
   {
-    "id": "epic-game-store-plateup-0e0f927856",
-    "title": "[Epic Game Store] plateup（限免）",
-    "category": "games",
-    "source_url": "https://isthereanydeal.com/game/plateup/info/",
-    "claim_url": "https://isthereanydeal.com/game/plateup/info/",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-26",
-    "value": "",
-    "requirements": [],
-    "description": "Epic Game Store 100% off 限免: plateup",
-    "tags": [
-      "blog",
-      "IsThereAnyDeal"
-    ],
-    "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "steam-vampire-party-eac28e93ce",
-    "title": "[Steam] vampire-party（限免）",
-    "category": "games",
-    "source_url": "https://isthereanydeal.com/game/vampire-party/info/",
-    "claim_url": "https://isthereanydeal.com/game/vampire-party/info/",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-26",
-    "value": "",
-    "requirements": [],
-    "description": "Steam 100% off 限免: vampire-party",
-    "tags": [
-      "blog",
-      "IsThereAnyDeal"
-    ],
-    "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-chordosis-256fb4a96b",
-    "title": "[itch.io] Chordosis（限免）",
-    "category": "games",
-    "source_url": "https://adamdubigames.itch.io/chordosis",
-    "claim_url": "https://adamdubigames.itch.io/chordosis",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-26",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Chordosis",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-25",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-peripeteia-c3b5f2aa4d",
-    "title": "[itch.io] Peripeteia（限免）",
-    "category": "games",
-    "source_url": "https://9thexodus.itch.io/peripeteia",
-    "claim_url": "https://9thexodus.itch.io/peripeteia",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-26",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Peripeteia",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-22",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-devils-liminal-9679942029",
-    "title": "[itch.io] Devils Liminal（限免）",
-    "category": "games",
-    "source_url": "https://heptad.itch.io/devils-liminal",
-    "claim_url": "https://heptad.itch.io/devils-liminal",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-26",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Devils Liminal",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-22",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-a-short-hike-234003e89c",
-    "title": "[itch.io] A Short Hike（限免）",
-    "category": "games",
-    "source_url": "https://adamgryu.itch.io/a-short-hike",
-    "claim_url": "https://adamgryu.itch.io/a-short-hike",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-26",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: A Short Hike",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-25",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
     "id": "epic-game-store-1000xresist-d96acde284",
     "title": "[Epic Game Store] 1000xRESIST（限免）",
     "category": "games",
@@ -2812,9 +2658,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "steam-vampire-party-1a4e542fdb",
@@ -2834,9 +2680,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "epic-game-store-courier-of-th-30d2609a0e",
@@ -2854,11 +2700,11 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "steam-train-simulator-the-hol-dd7a9f4f6d",
@@ -2876,11 +2722,11 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "steam-train-sim-world-7-metro-a3b4a6a607",
@@ -2898,11 +2744,11 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-killer-chat-005a2d7890",
@@ -2922,9 +2768,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-skitteringpines-866717b10f",
@@ -2944,9 +2790,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-blokia-designer-9db26d2f85",
@@ -2966,9 +2812,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-legendum-856acddfb5",
@@ -2988,9 +2834,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-sinner-maker-fe21314a4d",
@@ -3010,9 +2856,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-favored-684b81798b",
@@ -3032,9 +2878,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-funkin-b94879456d",
@@ -3054,9 +2900,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-helping-your-boyfrien-9c6539000e",
@@ -3076,9 +2922,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-tadc-tribute-game-2426e147b8",
@@ -3098,9 +2944,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-wreckbox-e0efca13b8",
@@ -3120,9 +2966,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-he-wasnt-in-the-code-6e2a1c8758",
@@ -3142,9 +2988,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-prisoners-22a1faa415",
@@ -3164,9 +3010,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-pokepath-345fb4f64c",
@@ -3186,9 +3032,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-hyper-valley-7d8a4c5a92",
@@ -3208,9 +3054,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-elevator-hitch-9fb0b1c411",
@@ -3230,9 +3076,9 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-baba-73ce81de1a",
@@ -3250,11 +3096,11 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-oneshot-b309fb8a31",
@@ -3272,11 +3118,11 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-hylics-757c5e544f",
@@ -3294,11 +3140,11 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-anthology-of-the-kill-7ced394a82",
@@ -3318,9 +3164,9 @@
     "discovered_at": "2026-12-22",
     "last_seen": "2026-12-24",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "epic-game-store-demonic-mahjo-d14d961a0d",
@@ -3340,9 +3186,9 @@
     "discovered_at": "2026-12-22",
     "last_seen": "2026-12-22",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "steam-train-sim-world-7-metro-136fcf14b4",
@@ -3362,9 +3208,9 @@
     "discovered_at": "2026-12-22",
     "last_seen": "2026-12-22",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "steam-train-simulator-the-hol-36fac450e8",
@@ -3384,9 +3230,9 @@
     "discovered_at": "2026-12-22",
     "last_seen": "2026-12-22",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "steam-avatar-legends-the-figh-b30bf8ec69",
@@ -3404,11 +3250,11 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-exodus-checkmate-6172960195",
@@ -3428,9 +3274,9 @@
     "discovered_at": "2026-12-22",
     "last_seen": "2026-12-25",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-pe26-b9750333f8",
@@ -3448,11 +3294,11 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "itch-io-dank-tomb-85472c2da5",
@@ -3472,9 +3318,9 @@
     "discovered_at": "2026-12-22",
     "last_seen": "2026-12-23",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "epic-game-store-dungeon-clawl-336f85a49d",
@@ -3494,9 +3340,9 @@
     "discovered_at": "2026-12-23",
     "last_seen": "2026-12-23",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "itch-io-slarpg-56a14b324a",
@@ -3514,11 +3360,11 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "epic-game-store-fortune-selle-f601b1334b",
@@ -3538,9 +3384,9 @@
     "discovered_at": "2026-12-24",
     "last_seen": "2026-12-24",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "microsoft-store-traycade-e94e0ba399",
@@ -3560,9 +3406,9 @@
     "discovered_at": "2026-12-24",
     "last_seen": "2026-12-25",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "humble-store-stellar-end-demo-94ec1ac0e6",
@@ -3582,9 +3428,9 @@
     "discovered_at": "2026-12-24",
     "last_seen": "2026-12-24",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-that-christmas-night-af7ee04884",
@@ -3602,11 +3448,11 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-love-the-guard-be-the-e5c996b0e3",
@@ -3624,11 +3470,11 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "epic-game-store-sea-of-stars-324b8c88d7",
@@ -3648,9 +3494,9 @@
     "discovered_at": "2026-12-25",
     "last_seen": "2026-12-25",
     "status": "active",
-    "progress_pct": 25.0,
+    "progress_pct": 37.5,
     "total_days": 8,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "itch-io-to-all-ends-e2fb36e6f8",
@@ -3668,7 +3514,117 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
+    "status": "active",
+    "progress_pct": 37.5,
+    "total_days": 8,
+    "days_left": 5
+  },
+  {
+    "id": "epic-game-store-deathloop-e44150621b",
+    "title": "[Epic Game Store] DEATHLOOP（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/deathloop/info/",
+    "claim_url": "https://isthereanydeal.com/game/deathloop/info/",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: DEATHLOOP",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "active",
+    "progress_pct": 25.0,
+    "total_days": 8,
+    "days_left": 6
+  },
+  {
+    "id": "epic-game-store-the-seven-enc-dfd13b4047",
+    "title": "[Epic Game Store] the-seven-enchantments（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/the-seven-enchantments/info/",
+    "claim_url": "https://isthereanydeal.com/game/the-seven-enchantments/info/",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: the-seven-enchantments",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "active",
+    "progress_pct": 25.0,
+    "total_days": 8,
+    "days_left": 6
+  },
+  {
+    "id": "epic-game-store-together-afte-cd41366fe5",
+    "title": "[Epic Game Store] together-after-dark（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/together-after-dark/info/",
+    "claim_url": "https://isthereanydeal.com/game/together-after-dark/info/",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: together-after-dark",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "active",
+    "progress_pct": 25.0,
+    "total_days": 8,
+    "days_left": 6
+  },
+  {
+    "id": "itch-io-insomnia-christmas-402d91d284",
+    "title": "[itch.io] Insomnia Christmas（限免）",
+    "category": "games",
+    "source_url": "https://mcryxstudios.itch.io/insomnia-christmas",
+    "claim_url": "https://mcryxstudios.itch.io/insomnia-christmas",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Insomnia Christmas",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "active",
+    "progress_pct": 25.0,
+    "total_days": 8,
+    "days_left": 6
+  },
+  {
+    "id": "itch-io-benboquest-69f339be17",
+    "title": "[itch.io] Benboquest（限免）",
+    "category": "games",
+    "source_url": "https://thumbtack.itch.io/benboquest",
+    "claim_url": "https://thumbtack.itch.io/benboquest",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Benboquest",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -3689,9 +3645,9 @@
     "discovered_at": "2026-10-19T11:17:11.082882+08:00",
     "last_seen": "2026-12-09",
     "status": "active",
-    "progress_pct": 58.6,
+    "progress_pct": 62.1,
     "total_days": 29,
-    "days_left": 12
+    "days_left": 11
   },
   {
     "id": "epic-bread-and-fred-288ff839ce",
@@ -3708,9 +3664,9 @@
     "discovered_at": "2026-11-24T13:18:45.211585+08:00",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 58.6,
+    "progress_pct": 62.1,
     "total_days": 29,
-    "days_left": 12
+    "days_left": 11
   },
   {
     "id": "bug-lv-10-steam-steam-steam-10-fde4953f58",
@@ -4016,7 +3972,29 @@
       "games"
     ],
     "discovered_at": "2026-12-25T00:00:00.000000+08:00",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
+    "status": "active",
+    "progress_pct": 100,
+    "total_days": null,
+    "days_left": null
+  },
+  {
+    "id": "lv-17-epic-12-26-00-00-12-27-6a0996e101",
+    "title": "影子大王\n\nLv.17\n【Epic圣诞连送第十弹】《死亡循环》限时一天免费领取！\n领取时间：12.26凌晨00:00-12.27凌晨00:00前Epic官网游戏介绍DEATHLOOP是一款次世代第一人",
+    "category": "games",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/201084559",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/201084559",
+    "start_date": "2026-12-26",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | games",
+    "tags": [
+      "小黑盒",
+      "games"
+    ],
+    "discovered_at": "2026-12-26T00:00:00.000000+08:00",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -4785,6 +4763,28 @@
     ],
     "discovered_at": "2026-12-24T00:00:00.000000+08:00",
     "last_seen": "2026-12-24",
+    "status": "active",
+    "progress_pct": 100,
+    "total_days": null,
+    "days_left": null
+  },
+  {
+    "id": "lv-15-steam-twitch-180c6cb8c4",
+    "title": "进击佬\n\nLv.15\n重磅引援！韩国“球王”李妍雨空降Steam！\n不得不说，韩国影游制作组这次是真懂玩家，把李妍雨请来了。经常刷外网的朋友，肯定知道她。早期在Twitch做过直播，后来逐渐转向模特领",
+    "category": "game-discount",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/201204685",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/201204685",
+    "start_date": "2026-12-26",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | game-discount",
+    "tags": [
+      "小黑盒",
+      "game-discount"
+    ],
+    "discovered_at": "2026-12-26T00:00:00.000000+08:00",
+    "last_seen": "2026-12-26",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
