@@ -53,7 +53,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -110,7 +110,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-19",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -167,7 +167,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -186,7 +186,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -205,7 +205,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -509,7 +509,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -528,7 +528,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -547,7 +547,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -642,7 +642,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -680,7 +680,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -737,7 +737,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -813,7 +813,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -832,7 +832,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -870,7 +870,102 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-deathloop-e44150621b",
+    "title": "[Epic Game Store] DEATHLOOP（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/deathloop/info/",
+    "claim_url": "https://isthereanydeal.com/game/deathloop/info/",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: DEATHLOOP",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-the-seven-enc-dfd13b4047",
+    "title": "[Epic Game Store] the-seven-enchantments（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/the-seven-enchantments/info/",
+    "claim_url": "https://isthereanydeal.com/game/the-seven-enchantments/info/",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: the-seven-enchantments",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-together-afte-cd41366fe5",
+    "title": "[Epic Game Store] together-after-dark（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/together-after-dark/info/",
+    "claim_url": "https://isthereanydeal.com/game/together-after-dark/info/",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: together-after-dark",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-insomnia-christmas-402d91d284",
+    "title": "[itch.io] Insomnia Christmas（限免）",
+    "category": "games",
+    "source_url": "https://mcryxstudios.itch.io/insomnia-christmas",
+    "claim_url": "https://mcryxstudios.itch.io/insomnia-christmas",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Insomnia Christmas",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-benboquest-69f339be17",
+    "title": "[itch.io] Benboquest（限免）",
+    "category": "games",
+    "source_url": "https://thumbtack.itch.io/benboquest",
+    "claim_url": "https://thumbtack.itch.io/benboquest",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Benboquest",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-26",
+    "last_seen": "2026-12-26",
     "status": "active"
   },
   {
@@ -1170,6 +1265,25 @@
       "games"
     ],
     "discovered_at": "2026-12-25T00:00:00.000000+08:00",
+    "last_seen": "2026-12-26",
+    "status": "active"
+  },
+  {
+    "id": "lv-17-epic-12-26-00-00-12-27-6a0996e101",
+    "title": "影子大王\n\nLv.17\n【Epic圣诞连送第十弹】《死亡循环》限时一天免费领取！\n领取时间：12.26凌晨00:00-12.27凌晨00:00前Epic官网游戏介绍DEATHLOOP是一款次世代第一人",
+    "category": "games",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/201084559",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/201084559",
+    "start_date": "2026-12-26",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | games",
+    "tags": [
+      "小黑盒",
+      "games"
+    ],
+    "discovered_at": "2026-12-26T00:00:00.000000+08:00",
     "last_seen": "2026-12-26",
     "status": "active"
   }
