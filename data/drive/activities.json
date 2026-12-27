@@ -110,7 +110,7 @@
       "V2EX-deals"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -187,6 +187,44 @@
     ],
     "discovered_at": "2026-12-26",
     "last_seen": "2026-12-26",
+    "status": "active"
+  },
+  {
+    "id": "-c94577184e",
+    "title": "《我享云》国内专线性价机场，免费试用，最后一天优惠",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1267920",
+    "claim_url": "https://www.v2ex.com/t/1267920",
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-03",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "status": "active"
+  },
+  {
+    "id": "-2e606c0d86",
+    "title": "元旦七折优惠喔",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1267915",
+    "claim_url": "https://www.v2ex.com/t/1267915",
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-03",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
