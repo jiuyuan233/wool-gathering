@@ -53,7 +53,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -72,7 +72,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -91,7 +91,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-20",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -395,7 +395,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -414,7 +414,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -433,7 +433,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -452,7 +452,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -528,7 +528,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -566,7 +566,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -756,7 +756,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -813,7 +813,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-26",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -832,7 +832,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-26",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -851,7 +851,64 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-26",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-unbeatable-0685bee078",
+    "title": "[Epic Game Store] UNBEATABLE（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/unbeatable/info/",
+    "claim_url": "https://isthereanydeal.com/game/unbeatable/info/",
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-03",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: UNBEATABLE",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-the-seven-enc-5aa8c4eb87",
+    "title": "[Epic Game Store] The Seven Enchantments（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/the-seven-enchantments/info/",
+    "claim_url": "https://isthereanydeal.com/game/the-seven-enchantments/info/",
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-03",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: The Seven Enchantments",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-ages-of-conflict-a7655afb2c",
+    "title": "[itch.io] Ages Of Conflict（限免）",
+    "category": "games",
+    "source_url": "https://jokupelle.itch.io/ages-of-conflict",
+    "claim_url": "https://jokupelle.itch.io/ages-of-conflict",
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-03",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Ages Of Conflict",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
