@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -519,7 +519,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -595,7 +595,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -766,7 +766,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -785,7 +785,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -804,7 +804,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -823,7 +823,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -861,7 +861,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "status": "active"
   },
   {
@@ -881,6 +881,25 @@
     ],
     "discovered_at": "2026-12-25",
     "last_seen": "2026-12-25",
+    "status": "active"
+  },
+  {
+    "id": "viewrs-windows-rust-16mb-win-m-38e7dd6691",
+    "title": "ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux]",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/viewrs/",
+    "claim_url": "https://www.appinn.com/viewrs/",
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-27",
+    "last_seen": "2026-12-27",
     "status": "active"
   }
 ]
