@@ -11,7 +11,7 @@
 <!-- 在这下面写网址，每行一个。加 # 分类 注释可选，例如：-->
 <!-- https://example.com/some-deal # ai -->
 
-https://origincoder.com/guides/deepseek-api-gateway # ai
+
 
 ## 已处理
 
@@ -19,4 +19,5 @@ https://origincoder.com/guides/deepseek-api-gateway # ai
 - [2026-10-28] Qoder现在每天领100积分，非常好用... → 处理失败: AI 调用最终失败: 401 Client Error: Unauthorized for url: https://api.chatanywhere.org/v1/chat/completions
 - [2026-11-15] Qoder现在每天领100积分，非常好用... → ai，AI 未找到活动
 - [2026-11-15] https://www.ithome.com/tags/喜加一 → games，抓取到 20 条活动已入库
+- [2026-12-28] https://origincoder.com/guides/deepseek-api-gateway → ai，已添加到 sources.json；本次未抓到活动（页面可能需 JS 渲染/登录，或无符合收录规则的内容）
 <!-- AI 自动把处理完的网址移到这里，附上结果。不要手动编辑这个区域。 -->

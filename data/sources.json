@@ -494,5 +494,13 @@
     "type": "html",
     "enabled": true,
     "note": "用户提交 + AI 自动接入（2026-11-15）"
+  },
+  {
+    "name": "origincoder.com",
+    "url": "https://origincoder.com/guides/deepseek-api-gateway",
+    "category": "ai",
+    "type": "html",
+    "enabled": true,
+    "note": "用户提交 + AI 自动接入（2026-12-28）"
   }
 ]
