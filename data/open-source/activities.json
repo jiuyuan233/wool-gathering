@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "status": "active"
   },
   {
@@ -595,7 +595,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "status": "active"
   },
   {
@@ -766,7 +766,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "status": "active"
   },
   {
@@ -785,7 +785,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "status": "active"
   },
   {
@@ -804,7 +804,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "status": "active"
   },
   {
@@ -823,7 +823,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "status": "active"
   },
   {
@@ -861,7 +861,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "status": "active"
   },
   {
@@ -899,7 +899,45 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
+    "status": "active"
+  },
+  {
+    "id": "handbrake-68bab7e97d",
+    "title": "HandBrake 官方绿色中文版 - 开源免费视频格式转换/压缩转码压制工具 (跨平台)",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/handbrake.html",
+    "claim_url": "https://www.iplaysoft.com/handbrake.html",
+    "start_date": "2026-12-28",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "status": "active"
+  },
+  {
+    "id": "1mb-5gb-evihcra-dbcefc8c2a",
+    "title": "离谱，把 1MB 文件压成 5GB 的开源软件 Evihcra",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/evihcra/",
+    "claim_url": "https://www.appinn.com/evihcra/",
+    "start_date": "2026-12-28",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-28",
+    "last_seen": "2026-12-28",
     "status": "active"
   }
 ]
