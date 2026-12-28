@@ -11389,5 +11389,62 @@
     "discovered_at": "2026-12-20",
     "last_seen": "2026-12-20",
     "status": "ended"
+  },
+  {
+    "id": "6-fences-7-start11-v3-unfold-a88c11331f",
+    "title": "年末特惠，正版软件大促 6 折起！Fences 7、Start11 v3、Unfold 等多款软件",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/lizhi-2612122/",
+    "claim_url": "https://www.appinn.com/lizhi-2612122/",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-28",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2026-12-21",
+    "status": "ended"
+  },
+  {
+    "id": "gptzzz-api-5-10-20-004-8026b9d563",
+    "title": "[GPTZZZ API 福利] 新人免费领 ￥5，充 ￥10 得 ￥20，正价池 004 倍率大量接下游",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1266392",
+    "claim_url": "https://www.v2ex.com/t/1266392",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-28",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "ended"
+  },
+  {
+    "id": "gear-web-extension-userscript-af59e1ded3",
+    "title": "Gear 浏览器 - 支持 Web Extension 扩展和 UserScript 油猴脚本 ｜七周年，史诗级赠送 1,000 枚兑换码！",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1266336",
+    "claim_url": "https://www.v2ex.com/t/1266336",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-28",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "status": "ended"
   }
 ]
