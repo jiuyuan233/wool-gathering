@@ -15,7 +15,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -34,7 +34,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -53,7 +53,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -72,7 +72,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -186,7 +186,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -376,7 +376,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -452,7 +452,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -471,7 +471,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -509,7 +509,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -528,7 +528,83 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-29",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-together-afte-2893f2c7cc",
+    "title": "[Epic Game Store] Together After Dark（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/together-after-dark/info/",
+    "claim_url": "https://isthereanydeal.com/game/together-after-dark/info/",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-05",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Together After Dark",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-two-skateboar-dade924f1b",
+    "title": "[Epic Game Store] two-skateboards-driving-simulator（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/two-skateboards-driving-simulator/info/",
+    "claim_url": "https://isthereanydeal.com/game/two-skateboards-driving-simulator/info/",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-05",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: two-skateboards-driving-simulator",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-alien-isolati-98475cbcd7",
+    "title": "[Epic Game Store] alien-isolation（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/alien-isolation/info/",
+    "claim_url": "https://isthereanydeal.com/game/alien-isolation/info/",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-05",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: alien-isolation",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-mycopsychosys-45099ddf1b",
+    "title": "[itch.io] Mycopsychosys（限免）",
+    "category": "games",
+    "source_url": "https://delta-cat-studio.itch.io/mycopsychosys",
+    "claim_url": "https://delta-cat-studio.itch.io/mycopsychosys",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-05",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Mycopsychosys",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-29",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
