@@ -468,6 +468,25 @@
     "status": "active"
   },
   {
+    "id": "-c254ed05f4",
+    "title": "甲骨文免费额度两个口径对不上，我干脆做了个计算器",
+    "category": "ai",
+    "source_url": "https://www.v2ex.com/t/1268007",
+    "claim_url": "https://www.v2ex.com/t/1268007",
+    "start_date": "2026-12-28",
+    "end_date": "2027-01-04",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-cloud",
+    "tags": [
+      "blog",
+      "V2EX-cloud"
+    ],
+    "discovered_at": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "status": "active"
+  },
+  {
     "id": "cloud_21e1f5e207cc",
     "title": "华为云·免费试用",
     "category": "ai",
