@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -595,7 +595,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -766,7 +766,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -804,7 +804,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -823,7 +823,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -861,7 +861,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -899,7 +899,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-27",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -918,7 +918,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-28",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "status": "active"
   },
   {
@@ -937,7 +937,26 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-28",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
+    "status": "active"
+  },
+  {
+    "id": "17-windows-32830bfdaa",
+    "title": "17年后，还有人找他要这款 Windows 小工具，他干脆开源了｜壁纸月历",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/desktopwallpaper-3-26/",
+    "claim_url": "https://www.appinn.com/desktopwallpaper-3-26/",
+    "start_date": "2026-12-29",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-29",
+    "last_seen": "2026-12-29",
     "status": "active"
   }
 ]
