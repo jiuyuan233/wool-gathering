@@ -1,214 +1,5 @@
 [
   {
-    "id": "itch-io-baba-73ce81de1a",
-    "title": "[itch.io] Baba（限免）",
-    "category": "games",
-    "source_url": "https://hempuli.itch.io/baba",
-    "claim_url": "https://hempuli.itch.io/baba",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Baba",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "status": "active"
-  },
-  {
-    "id": "itch-io-oneshot-b309fb8a31",
-    "title": "[itch.io] Oneshot（限免）",
-    "category": "games",
-    "source_url": "https://futurecatgames.itch.io/oneshot",
-    "claim_url": "https://futurecatgames.itch.io/oneshot",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Oneshot",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "status": "active"
-  },
-  {
-    "id": "itch-io-hylics-757c5e544f",
-    "title": "[itch.io] Hylics（限免）",
-    "category": "games",
-    "source_url": "https://mason-lindroth.itch.io/hylics",
-    "claim_url": "https://mason-lindroth.itch.io/hylics",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Hylics",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "status": "active"
-  },
-  {
-    "id": "itch-io-anthology-of-the-kill-7ced394a82",
-    "title": "[itch.io] Anthology Of The Killer（限免）",
-    "category": "games",
-    "source_url": "https://thecatamites.itch.io/anthology-of-the-killer",
-    "claim_url": "https://thecatamites.itch.io/anthology-of-the-killer",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Anthology Of The Killer",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "status": "active"
-  },
-  {
-    "id": "epic-game-store-demonic-mahjo-d14d961a0d",
-    "title": "[Epic Game Store] Demonic Mahjong（限免）",
-    "category": "games",
-    "source_url": "https://isthereanydeal.com/game/demonic-mahjong/info/",
-    "claim_url": "https://isthereanydeal.com/game/demonic-mahjong/info/",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-29",
-    "value": "",
-    "requirements": [],
-    "description": "Epic Game Store 100% off 限免: Demonic Mahjong",
-    "tags": [
-      "blog",
-      "IsThereAnyDeal"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-22",
-    "status": "active"
-  },
-  {
-    "id": "steam-train-sim-world-7-metro-136fcf14b4",
-    "title": "[Steam] Train Sim World® 7: Metrolink Holiday Train Pack（限免）",
-    "category": "games",
-    "source_url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
-    "claim_url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-29",
-    "value": "",
-    "requirements": [],
-    "description": "Steam 100% off 限免: Train Sim World® 7: Metrolink Holiday Train Pack",
-    "tags": [
-      "blog",
-      "IsThereAnyDeal"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-22",
-    "status": "active"
-  },
-  {
-    "id": "steam-train-simulator-the-hol-36fac450e8",
-    "title": "[Steam] Train Simulator: The Holiday Express（限免）",
-    "category": "games",
-    "source_url": "https://isthereanydeal.com/game/train-simulator-the-holiday-express/info/",
-    "claim_url": "https://isthereanydeal.com/game/train-simulator-the-holiday-express/info/",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-29",
-    "value": "",
-    "requirements": [],
-    "description": "Steam 100% off 限免: Train Simulator: The Holiday Express",
-    "tags": [
-      "blog",
-      "IsThereAnyDeal"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-22",
-    "status": "active"
-  },
-  {
-    "id": "steam-avatar-legends-the-figh-b30bf8ec69",
-    "title": "[Steam] avatar-legends-the-fighting-game-tagah-character-pack（限免）",
-    "category": "games",
-    "source_url": "https://isthereanydeal.com/game/avatar-legends-the-fighting-game-tagah-character-pack/info/",
-    "claim_url": "https://isthereanydeal.com/game/avatar-legends-the-fighting-game-tagah-character-pack/info/",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-29",
-    "value": "",
-    "requirements": [],
-    "description": "Steam 100% off 限免: avatar-legends-the-fighting-game-tagah-character-pack",
-    "tags": [
-      "blog",
-      "IsThereAnyDeal"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-27",
-    "status": "active"
-  },
-  {
-    "id": "itch-io-exodus-checkmate-6172960195",
-    "title": "[itch.io] Exodus Checkmate（限免）",
-    "category": "games",
-    "source_url": "https://ninjadalua.itch.io/exodus-checkmate",
-    "claim_url": "https://ninjadalua.itch.io/exodus-checkmate",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Exodus Checkmate",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-25",
-    "status": "active"
-  },
-  {
-    "id": "itch-io-pe26-b9750333f8",
-    "title": "[itch.io] Pe26（限免）",
-    "category": "games",
-    "source_url": "https://net-official.itch.io/pe26",
-    "claim_url": "https://net-official.itch.io/pe26",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Pe26",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "status": "active"
-  },
-  {
-    "id": "itch-io-dank-tomb-85472c2da5",
-    "title": "[itch.io] Dank Tomb（限免）",
-    "category": "games",
-    "source_url": "https://krajzeg.itch.io/dank-tomb",
-    "claim_url": "https://krajzeg.itch.io/dank-tomb",
-    "start_date": "2026-12-22",
-    "end_date": "2026-12-29",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Dank Tomb",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-23",
-    "status": "active"
-  },
-  {
     "id": "epic-game-store-dungeon-clawl-336f85a49d",
     "title": "[Epic Game Store] Dungeon Clawler（限免）",
     "category": "games",
@@ -376,7 +167,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "status": "active"
   },
   {
@@ -452,7 +243,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "status": "active"
   },
   {
@@ -509,7 +300,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "status": "active"
   },
   {
@@ -528,7 +319,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "status": "active"
   },
   {
@@ -547,7 +338,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "status": "active"
   },
   {
@@ -566,7 +357,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "status": "active"
   },
   {
@@ -605,6 +396,25 @@
     ],
     "discovered_at": "2026-12-29",
     "last_seen": "2026-12-29",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-alien-isolati-b071278e31",
+    "title": "[Epic Game Store] Alien: Isolation（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/alien-isolation/info/",
+    "claim_url": "https://isthereanydeal.com/game/alien-isolation/info/",
+    "start_date": "2026-12-30",
+    "end_date": "2027-01-06",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Alien: Isolation",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-30",
+    "last_seen": "2026-12-30",
     "status": "active"
   },
   {
@@ -944,5 +754,214 @@
     "discovered_at": "2026-12-29T00:00:00.000000+08:00",
     "last_seen": "2026-12-29",
     "status": "active"
+  },
+  {
+    "id": "itch-io-baba-73ce81de1a",
+    "title": "[itch.io] Baba（限免）",
+    "category": "games",
+    "source_url": "https://hempuli.itch.io/baba",
+    "claim_url": "https://hempuli.itch.io/baba",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Baba",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-30",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-oneshot-b309fb8a31",
+    "title": "[itch.io] Oneshot（限免）",
+    "category": "games",
+    "source_url": "https://futurecatgames.itch.io/oneshot",
+    "claim_url": "https://futurecatgames.itch.io/oneshot",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Oneshot",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-30",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-hylics-757c5e544f",
+    "title": "[itch.io] Hylics（限免）",
+    "category": "games",
+    "source_url": "https://mason-lindroth.itch.io/hylics",
+    "claim_url": "https://mason-lindroth.itch.io/hylics",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Hylics",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-30",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-anthology-of-the-kill-7ced394a82",
+    "title": "[itch.io] Anthology Of The Killer（限免）",
+    "category": "games",
+    "source_url": "https://thecatamites.itch.io/anthology-of-the-killer",
+    "claim_url": "https://thecatamites.itch.io/anthology-of-the-killer",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Anthology Of The Killer",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-30",
+    "status": "ended"
+  },
+  {
+    "id": "epic-game-store-demonic-mahjo-d14d961a0d",
+    "title": "[Epic Game Store] Demonic Mahjong（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/demonic-mahjong/info/",
+    "claim_url": "https://isthereanydeal.com/game/demonic-mahjong/info/",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Demonic Mahjong",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "status": "ended"
+  },
+  {
+    "id": "steam-train-sim-world-7-metro-136fcf14b4",
+    "title": "[Steam] Train Sim World® 7: Metrolink Holiday Train Pack（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
+    "claim_url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: Train Sim World® 7: Metrolink Holiday Train Pack",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "status": "ended"
+  },
+  {
+    "id": "steam-train-simulator-the-hol-36fac450e8",
+    "title": "[Steam] Train Simulator: The Holiday Express（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/train-simulator-the-holiday-express/info/",
+    "claim_url": "https://isthereanydeal.com/game/train-simulator-the-holiday-express/info/",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: Train Simulator: The Holiday Express",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "status": "ended"
+  },
+  {
+    "id": "steam-avatar-legends-the-figh-b30bf8ec69",
+    "title": "[Steam] avatar-legends-the-fighting-game-tagah-character-pack（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/avatar-legends-the-fighting-game-tagah-character-pack/info/",
+    "claim_url": "https://isthereanydeal.com/game/avatar-legends-the-fighting-game-tagah-character-pack/info/",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "Steam 100% off 限免: avatar-legends-the-fighting-game-tagah-character-pack",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-27",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-exodus-checkmate-6172960195",
+    "title": "[itch.io] Exodus Checkmate（限免）",
+    "category": "games",
+    "source_url": "https://ninjadalua.itch.io/exodus-checkmate",
+    "claim_url": "https://ninjadalua.itch.io/exodus-checkmate",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Exodus Checkmate",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-25",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-pe26-b9750333f8",
+    "title": "[itch.io] Pe26（限免）",
+    "category": "games",
+    "source_url": "https://net-official.itch.io/pe26",
+    "claim_url": "https://net-official.itch.io/pe26",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Pe26",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-30",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-dank-tomb-85472c2da5",
+    "title": "[itch.io] Dank Tomb（限免）",
+    "category": "games",
+    "source_url": "https://krajzeg.itch.io/dank-tomb",
+    "claim_url": "https://krajzeg.itch.io/dank-tomb",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-29",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Dank Tomb",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2026-12-23",
+    "status": "ended"
   }
 ]
