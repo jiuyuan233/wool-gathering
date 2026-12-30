@@ -19,7 +19,9 @@ def normalize_activity(raw: dict, category: str) -> dict | None:
     """把 AI 抽出来的原始 dict 规范成统一 schema。"""
     if not raw or not isinstance(raw, dict):
         return None
-    title = (raw.get("title") or "").strip()
+    # 折叠内部空白：论坛帖抓到的标题常带换行/多余空格，入库后会撑破
+    # README/归档的 Markdown 表格（渲染层 md_cell 兜底存量数据，这里防新增）
+    title = " ".join((raw.get("title") or "").split())
     if not title:
         return None
     source_url = (raw.get("source_url") or raw.get("url") or "").strip()
@@ -39,7 +41,7 @@ def normalize_activity(raw: dict, category: str) -> dict | None:
         "claim_url": claim_url,
         "start_date": date_to_str(start),
         "end_date": date_to_str(end),
-        "value": (raw.get("value") or "").strip(),
+        "value": " ".join((raw.get("value") or "").split()),
         "requirements": raw.get("requirements") or [],
         "description": (raw.get("description") or "").strip(),
         "tags": raw.get("tags") or [],

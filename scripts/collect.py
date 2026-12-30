@@ -42,6 +42,7 @@ from utils import (
     load_json,
     log,
     make_id,
+    md_cell,
     now_bj,
     safe_text,
     save_json,
@@ -170,8 +171,8 @@ def archive_expired() -> int:
             lines.append("| 活动 | 福利 | 时间 | 来源 |")
             lines.append("|------|------|------|------|")
             for a in cat_acts:
-                t = a.get("title", "").replace("|", "\\|")
-                value = (a.get("value") or "—").replace("|", "\\|")
+                t = md_cell(a.get("title", ""))
+                value = md_cell(a.get("value") or "—")
                 start = a.get("start_date") or "?"
                 end = a.get("end_date") or "?"
                 url = a.get("source_url", "") or a.get("claim_url", "")
