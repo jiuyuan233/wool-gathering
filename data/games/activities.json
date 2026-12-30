@@ -418,6 +418,44 @@
     "status": "active"
   },
   {
+    "id": "epic-game-store-the-survivali-d39db574cb",
+    "title": "[Epic Game Store] The Survivalists（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/the-survivalists/info/",
+    "claim_url": "https://isthereanydeal.com/game/the-survivalists/info/",
+    "start_date": "2026-12-30",
+    "end_date": "2027-01-06",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: The Survivalists",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-two-skateboar-7a37916629",
+    "title": "[Epic Game Store] Two Skateboards Driving Simulator（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/two-skateboards-driving-simulator/info/",
+    "claim_url": "https://isthereanydeal.com/game/two-skateboards-driving-simulator/info/",
+    "start_date": "2026-12-30",
+    "end_date": "2027-01-06",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Two Skateboards Driving Simulator",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "status": "active"
+  },
+  {
     "id": "epic-2-c44c4e8654",
     "title": "Epic 免费游戏: 《幽灵行者 2》",
     "category": "games",
@@ -753,6 +791,25 @@
     ],
     "discovered_at": "2026-12-29T00:00:00.000000+08:00",
     "last_seen": "2026-12-29",
+    "status": "active"
+  },
+  {
+    "id": "lv-11-epic-epic-2026-no-15-31-b38a56e0b1",
+    "title": "黄泉月露娜\n\nLv.11\nEPIC最后一款神秘游戏爆料，预测最可能是这几款！\n关注我，每期『喜加一』不错过Epic 2026 假日特卖No.15，31号神秘游戏线索🚫限制国家/地区：沙特阿拉伯、台湾🎁",
+    "category": "games",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/201587172",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/201587172",
+    "start_date": "2026-12-30",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | games",
+    "tags": [
+      "小黑盒",
+      "games"
+    ],
+    "discovered_at": "2026-12-30T00:00:00.000000+08:00",
+    "last_seen": "2026-12-30",
     "status": "active"
   }
 ]
