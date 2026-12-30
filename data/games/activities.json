@@ -1,43 +1,5 @@
 [
   {
-    "id": "epic-game-store-dungeon-clawl-336f85a49d",
-    "title": "[Epic Game Store] Dungeon Clawler（限免）",
-    "category": "games",
-    "source_url": "https://isthereanydeal.com/game/dungeon-clawler/info/",
-    "claim_url": "https://isthereanydeal.com/game/dungeon-clawler/info/",
-    "start_date": "2026-12-23",
-    "end_date": "2026-12-30",
-    "value": "",
-    "requirements": [],
-    "description": "Epic Game Store 100% off 限免: Dungeon Clawler",
-    "tags": [
-      "blog",
-      "IsThereAnyDeal"
-    ],
-    "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-23",
-    "status": "active"
-  },
-  {
-    "id": "itch-io-slarpg-56a14b324a",
-    "title": "[itch.io] Slarpg（限免）",
-    "category": "games",
-    "source_url": "https://ponett.itch.io/slarpg",
-    "claim_url": "https://ponett.itch.io/slarpg",
-    "start_date": "2026-12-23",
-    "end_date": "2026-12-30",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: Slarpg",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-23",
-    "last_seen": "2026-12-26",
-    "status": "active"
-  },
-  {
     "id": "epic-game-store-fortune-selle-f601b1334b",
     "title": "[Epic Game Store] Fortune Seller（限免）",
     "category": "games",
