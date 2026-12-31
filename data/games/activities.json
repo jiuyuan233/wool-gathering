@@ -205,7 +205,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "status": "active"
   },
   {
@@ -281,7 +281,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-27",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "status": "active"
   },
   {
@@ -300,7 +300,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-29",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "status": "active"
   },
   {
@@ -414,7 +414,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "status": "active"
   },
   {
@@ -447,6 +447,63 @@
     "tags": [],
     "discovered_at": "2026-11-24T13:18:45.211585+08:00",
     "last_seen": "2026-12-03",
+    "status": "active"
+  },
+  {
+    "id": "epic-game-store-another-crab-a3086ec068",
+    "title": "[Epic Game Store] Another Crab's Treasure（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/another-crabs-treasure/info/",
+    "claim_url": "https://isthereanydeal.com/game/another-crabs-treasure/info/",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-07",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Another Crab's Treasure",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-glory-hunters-a3bfb1defb",
+    "title": "[itch.io] Glory Hunters（限免）",
+    "category": "games",
+    "source_url": "https://2think.itch.io/glory-hunters",
+    "claim_url": "https://2think.itch.io/glory-hunters",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-07",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Glory Hunters",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "itch-io-ragbox-fbd2a2abba",
+    "title": "[itch.io] Ragbox（限免）",
+    "category": "games",
+    "source_url": "https://v-e-r-t-i-i-s.itch.io/ragbox",
+    "claim_url": "https://v-e-r-t-i-i-s.itch.io/ragbox",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-07",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Ragbox",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-31",
+    "last_seen": "2026-12-31",
     "status": "active"
   },
   {
@@ -789,6 +846,25 @@
       "小黑盒",
       "games",
       "合集"
+    ],
+    "discovered_at": "2026-12-31T00:00:00.000000+08:00",
+    "last_seen": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "lv-19-epic-epic-3-26-epic-7-936277a0d6",
+    "title": "贰参\n\nLv.19\n【Epic连送最后一弹】EPIC送出《收获日3》！\n大家好啊！又双叒叕是我贰参啊！首先，在这里祝所有盒友们元旦快乐本次就是本次26年Epic圣诞连送的最后一弹了，本次连送将会持续7",
+    "category": "games",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/201086699",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/201086699",
+    "start_date": "2026-12-31",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | games",
+    "tags": [
+      "小黑盒",
+      "games"
     ],
     "discovered_at": "2026-12-31T00:00:00.000000+08:00",
     "last_seen": "2026-12-31",
