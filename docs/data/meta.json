@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T02:05:20.621250+08:00",
-  "today": "2026-12-31",
+  "generated_at": "2027-01-01T02:14:48.116331+08:00",
+  "today": "2027-01-01",
   "repository": "jiuyuan233/wool-gathering",
-  "total": 203,
+  "total": 193,
   "by_category": {
     "ai": {
-      "total": 56,
-      "active": 56,
+      "total": 44,
+      "active": 44,
       "upcoming": 0,
       "ended": 0
     },
@@ -17,8 +17,8 @@
       "ended": 0
     },
     "drive": {
-      "total": 18,
-      "active": 18,
+      "total": 20,
+      "active": 20,
       "upcoming": 0,
       "ended": 0
     },
