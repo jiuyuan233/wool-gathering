@@ -57,25 +57,6 @@
     "status": "active"
   },
   {
-    "id": "-c254ed05f4",
-    "title": "甲骨文免费额度两个口径对不上，我干脆做了个计算器",
-    "category": "ai",
-    "source_url": "https://www.v2ex.com/t/1268007",
-    "claim_url": "https://www.v2ex.com/t/1268007",
-    "start_date": "2026-12-28",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: V2EX-cloud",
-    "tags": [
-      "blog",
-      "V2EX-cloud"
-    ],
-    "discovered_at": "2026-12-28",
-    "last_seen": "2026-12-31",
-    "status": "active"
-  },
-  {
     "id": "gog-0260b3309d",
     "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
     "category": "ai",
@@ -92,6 +73,25 @@
     ],
     "discovered_at": "2026-12-27",
     "last_seen": "2026-12-31",
+    "status": "active"
+  },
+  {
+    "id": "-c254ed05f4",
+    "title": "甲骨文免费额度两个口径对不上，我干脆做了个计算器",
+    "category": "ai",
+    "source_url": "https://www.v2ex.com/t/1268007",
+    "claim_url": "https://www.v2ex.com/t/1268007",
+    "start_date": "2026-12-28",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-cloud",
+    "tags": [
+      "blog",
+      "V2EX-cloud"
+    ],
+    "discovered_at": "2026-12-28",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {
