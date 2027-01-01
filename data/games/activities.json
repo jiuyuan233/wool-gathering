@@ -190,6 +190,22 @@
     "status": "active"
   },
   {
+    "id": "steam-free-company-demo-c785a079c0",
+    "title": "Steam 免费周末: Free Company Demo",
+    "category": "games",
+    "source_url": "https://store.steampowered.com/app/5978980",
+    "claim_url": "https://store.steampowered.com/app/5978980",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-04",
+    "value": "",
+    "requirements": [],
+    "description": "Steam Store | 分类: 即将推出",
+    "tags": [],
+    "discovered_at": "2027-01-01T21:55:15.740623+08:00",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
     "id": "epic-game-store-together-afte-2893f2c7cc",
     "title": "[Epic Game Store] Together After Dark（限免）",
     "category": "games",
