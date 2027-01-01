@@ -1,0 +1,230 @@
+[
+  {
+    "id": "openrouter-d9585996a8",
+    "title": "OpenRouter · prime-intellect/intellect-4:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "openrouter-80454b1064",
+    "title": "OpenRouter · recursive/flint-v1.1:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/recursive/flint-v1.1:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "openrouter-873d6d1c21",
+    "title": "OpenRouter · scaledown/toolcall:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/scaledown/toolcall:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "openrouter-31797ba060",
+    "title": "OpenRouter · liquid/lfm-3-1.7b:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "openrouter-4a36a55a07",
+    "title": "OpenRouter · particle-ai/particle-1:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/particle-ai/particle-1:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "openrouter-632a98ec55",
+    "title": "OpenRouter · nvidia/nemotron-3.5-super-vl:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "openrouter-a65a1a039f",
+    "title": "OpenRouter · z-ai/glm-5.3:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/z-ai/glm-5.3:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "openrouter-960b6fd22e",
+    "title": "OpenRouter · nvidia/nemotron-3.5-lightning:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "openrouter-199f68af48",
+    "title": "OpenRouter · nvidia/nemotron-3-ultra-550b-a55b:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "openrouter-45681fb3b7",
+    "title": "OpenRouter · nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "openrouter-ba7873a59d",
+    "title": "OpenRouter · google/gemma-4-26b-a4b-it:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "openrouter-43153e07a3",
+    "title": "OpenRouter · google/gemma-4-31b-it:free",
+    "category": "ai",
+    "source_url": "https://openrouter.ai/api/v1/models",
+    "claim_url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+    "start_date": null,
+    "end_date": null,
+    "value": "文本输入、输出均为零价",
+    "requirements": [],
+    "description": "使用带 :free 后缀的模型 ID。受账号速率和供应商可用性限制，额外工具可能计费。",
+    "tags": [
+      "OpenRouter",
+      "免费模型"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1850 @@
+[
+  {
+    "id": "tokenmost-cedcebc587",
+    "title": "MOSS API · 免费模型",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://platform.moss.cn/en/docs/models",
+    "start_date": null,
+    "end_date": null,
+    "value": "MOSS 视觉 API：两款模型 Beta 限时零积分",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "MOSS-VL-1.0 通过 /v1/responses 处理图片或视频。MOSS-VL-Realtime-1.0 通过 /v1/realtime 的 WebSocket 提供实时视觉。均需 API Key。公开模型表未列固定额度或结束日期，地区可用性待核。",
+    "tags": [
+      "TokenMost",
+      "免费模型",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-9affd0787b",
+    "title": "百度千帆 · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://cloud.baidu.com/doc/qianfan/index.html",
+    "start_date": null,
+    "end_date": null,
+    "value": "百度千帆：新用户实名认证赠 20 元代金券",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "新注册千帆并完成实名认证，官方文档列券有效期一个月。查看账号券面及使用范围。",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-e116033cea",
+    "title": "Zed · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://dashboard.zed.dev/",
+    "start_date": null,
+    "end_date": null,
+    "value": "Zed Pro 试用：$5 GPT-6 Luna 用量或 14 天，先到者结束",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "在账户页开始试用，无需信用卡。Zed 与 Delta 共用 $5，耗尽或满 14 天结束。",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-4f57b881cf",
+    "title": "VModel · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://vmodel.ai/",
+    "start_date": null,
+    "end_date": null,
+    "value": "VModel：新用户 $10 API 额度",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "注册附 $10 试用金，无需订阅或信用卡；按模型和任务收费，以后台为准。",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-7e6bac9339",
+    "title": "Reducto · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://reducto.ai/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "Reducto Standard：$150 免费文档处理用量",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "用于 Parse、Extract 等文档处理。免费用量耗尽后适用标准费率，额度适用范围见定价和账户。",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-6f1e6cb857",
+    "title": "Nous Portal · 免费模型",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://portal.nousresearch.com/",
+    "start_date": null,
+    "end_date": null,
+    "value": "Nous Portal：Solar Mini 4.5 与 Step 3.7 Flash 标示 FREE",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "按官方实时清单选标 FREE 的具体模型；官网没有证明截图里的 Qwen4 Max 仍免费，调用额度以账户为准。",
+    "tags": [
+      "TokenMost",
+      "免费模型",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-b816520126",
+    "title": "七牛云 · 免费模型",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.qiniu.com/ai/models",
+    "start_date": null,
+    "end_date": null,
+    "value": "七牛云：Nemotron 3 Ultra 550B Free 模型体验",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "只选模型广场带 Free 的型号，使用适用的七牛云 API Key。官方说明免费模型主要用于体验，日额、有效期及与其他池的关系未公布。",
+    "tags": [
+      "TokenMost",
+      "免费模型",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-0bfdc447cb",
+    "title": "100milionseek · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://100milionseek.top/signup",
+    "start_date": null,
+    "end_date": null,
+    "value": "100milionseek 免费 API：注册一次性送 1 亿 DeepSeek tokens（deepseek-v4.1-flash-free，198K 上下文/64K 输出），不再每日刷新；每日额度需 pass。圣诞活动：X 发帖每 1000 浏览送 1 亿 token（上限 100 亿），12-31 截止（12-23 核）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "用可收信的邮箱注册并完成人机验证，每人只允许一个账号。按输入和输出合计扣减，失败的请求不计。额度注册时一次性发放，用完即止，不重置不补充；每账号最多 5 个并发请求。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-6b9893a692",
+    "title": "MegaSeek · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://megaseek.dev/",
+    "start_date": null,
+    "end_date": null,
+    "value": "MegaSeek 免费档：每日 1 亿（100M）Token 调 deepseek-v4.1-flash（OpenAI 兼容接口，200K 上下文），每天 00:00 UTC 重置",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "官网首页原文「100M tokens a day. Free.」「deepseek-v4.1-flash, reset every day at 00:00 UTC」；pricing 页 Free 档：$0/day、Rate limit 10 RPM、Concurrent requests 3、Context 200K、Daily tokens 100M，无需绑卡；docs 页「100M tokens per UTC day on deepseek-v4.1-flash. The allowance resets at 00:00 UTC」。限速超额返回 429 rate_limit_error（带 Retry-After）；当日 Token 用尽返回 429 insufficient_quota，至 00:00 UTC 重置（x-quota-reset 给出重置时刻，四个响应头随附每日余量）。Base URL 改为 https://api.megaseek.dev/v1 并填官网获取的 API Key，仅 deepseek-v4.1-flash 一个模型。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-c7cc877e51",
+    "title": "CCode · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://app.ccode.si/signup?plan=free",
+    "start_date": null,
+    "end_date": null,
+    "value": "CCode Free：每月 $5 共享额度（约 ~325 次请求）· 8 款开源模型：GLM 5.4 / GLM 5.3 / Kimi K3.1 Pro / Qwen 4 Max / Qwen 3.8 Max / DeepSeek V4.1 Flash 1214 / DeepSeek V4.1 Flash 1017 / GLM 5.3 Flash（12-23 核）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "GitHub 登录免绑卡，限 CCode 应用。每 5 小时 $2、每周 $5、每月 $5 是同一额度的分窗限制（2026-12-23 起月额度由 $10 减半至 $5，8 款模型共用）。正在使用的模型和缓存命中率决定实际用量。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-a5fc969eac",
+    "title": "BlockRun · 免费模型",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://blockrun.ai/free",
+    "start_date": null,
+    "end_date": null,
+    "value": "BlockRun 实时目录 9 款免费模型 · 无需 Key 或钱包",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "无需注册、Key 或绑卡。免费模型按 IP 限速，拥堵或上游降级会影响可用性。实时免费名单目前没有 DeepSeek。",
+    "tags": [
+      "TokenMost",
+      "免费模型",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-28d17d7a9d",
+    "title": "文心千帆 · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+    "start_date": null,
+    "end_date": null,
+    "value": "首次开通送指定模型各 100 万 tokens（ERNIE-4.5-Turbo/X1、DeepSeek-R1/V3.1、Qwen3、Kimi-K2 等），3 个月有效",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "仅抵扣预置服务在线推理，不抵批量推理",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-c3c00a3807",
+    "title": "Dify 自部署 · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://dify.ai",
+    "start_date": null,
+    "end_date": null,
+    "value": "Dify Cloud Sandbox 免费体验：每月 500 次应用运行 + 共 200 AI 额度（基础模型）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "实际消耗按模型；自部署时需自行配置模型服务。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-89eb463395",
+    "title": "NVIDIA NIM · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://build.nvidia.com",
+    "start_date": null,
+    "end_date": null,
+    "value": "NVIDIA API Catalog 免费原型推理：按账号速率限流；Nemotron Lightning 普通与流式已实测",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "开发者账号完成手机短信验证后生成API Key；本轮账号显示最高40请求/分钟，实际按模型和账号限制。无固定Token/月赠额，不能按RPM推算保证月量。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-0a5c9517f5",
+    "title": "AIHubMix · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://aihubmix.com/models/free",
+    "start_date": null,
+    "end_date": null,
+    "value": "AIHubMix 免费模型目录（输入输出均 $0/百万 Token）：新账号无需信用卡、共 10 次试用调用且不过期；一次性充值 $1 后全部免费模型转为每日额度（100 次/天、10 次/分钟、100 万 Token/天，每日重置）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "免费模型名单会变，调用前看模型目录和各模型限流。充值前只有 10 次试用调用；一次性充值 $1 起，每日额度为 100 次请求/天、10 次/分钟、100 万 Token/天，每天重置、无有效期",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-7f1eedac9f",
+    "title": "Google AI Studio · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://aistudio.google.com",
+    "start_date": null,
+    "end_date": null,
+    "value": "Gemini API 有指定模型免费档",
+    "requirements": [
+      "TokenMost 核验于 2026-12-20，资格和额度以官网为准"
+    ],
+    "description": "以模型定价和 AI Studio 项目限额为准，每日请求上限按太平洋时间午夜重置",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-49195b7c7f",
+    "title": "Google AI Studio · 学生权益",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://gemini.google/students",
+    "start_date": null,
+    "end_date": null,
+    "value": "Google 学生免费计划一年（美区：Gemini 4x 限额 + 5TB 存储 + Spark/Omni；部分地区为 AI Plus 一年免费）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "SheerID 学生身份验证",
+    "tags": [
+      "TokenMost",
+      "学生权益",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-b914f89616",
+    "title": "Azure for Students · 学生权益",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://azure.microsoft.com/en-us/free/students",
+    "start_date": null,
+    "end_date": null,
+    "value": "Azure 学生计划含 $100 额度，有效期 12 个月，无需绑卡",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "面向符合资格的全日制高校学生，仍符合资格可续期；个别服务另审",
+    "tags": [
+      "TokenMost",
+      "学生权益",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-5ac55ee1a0",
+    "title": "Groq · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://console.groq.com",
+    "start_date": null,
+    "end_date": null,
+    "value": "Groq 免费档：gpt-oss-120b 每分钟 10 次、每天 100 次请求，8K TPM、每天 20 万 Token",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "免费档速率以控制台 Limits 为准：gpt-oss-120b 现为每分钟 10 次、每天 100 次请求、8K Token/分、20 万 Token/日（12-23 官方 rate-limits 页复核）。总账只取 gpt-oss-120b 一项，账号实际值以 Limits 为准。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-8aab654904",
+    "title": "智谱 BigModel · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+    "start_date": null,
+    "end_date": null,
+    "value": "BigModel 定价表列出多款输入输出均 0 元的模型：文本 GLM-4.7-Flash、GLM-4-Flash-250414、GLM-Z1-Flash，视觉 GLM-4.6V-Flash、GLM-4V-Flash、GLM-4.1V-Thinking-Flash，另有免费的 CogView-3-Flash 图像生成档",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "免费文本和视觉模型的输入、输出为 0 元。GLM-5.3-Flash API 按量计费，限免的是缓存存储。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-07e99e9614",
+    "title": "硅基流动 · 免费模型",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://siliconflow.cn/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "硅基流动零价模型：BGE 向量/重排、Hunyuan-MT-7B、PaddleOCR-VL-1.5、Kolors、SenseVoiceSmall 等",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "按官方价表选择当前标为免费的精确型号，资源和额度按模型及账户限流。Xing4.0-29B 已公告 12 月 4 日下线；Xing4.1-Preview 属独立限时活动；XingChenAGI 的 3 款语音识别模型自 2026-12-14 00:00（北京时间）起改为按音频时长计费。",
+    "tags": [
+      "TokenMost",
+      "免费模型",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-f06464fc7c",
+    "title": "FastGPT · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://fastgpt.cn/price",
+    "start_date": null,
+    "end_date": null,
+    "value": "FastGPT 免费版：100 AI 积分、10 个 Agent、3 个知识库",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "免费档30 QPM。首月只计100积分；免费积分刷新周期未明确，不按每日或额外月赠累加。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-79068b7b0e",
+    "title": "GitHub Copilot · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://docs.github.com/en/copilot/get-started/plans-for-github-copilot",
+    "start_date": null,
+    "end_date": null,
+    "value": "Copilot Free：每月 2,000 次代码补全，Copilot Chat 使用每月 AI Credits 额度并采用自动模型选择。",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "适用个人免费账户；聊天按 AI Credits 用量计量，不以固定聊天次数承诺。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-47c5b5a350",
+    "title": "OhMyGPT · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.ohmygpt.com/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "部分模型在官方价格表标 Free（12-07 见 GLM-4.7-Flash、GLM-4.6V-Flash）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "以官方价格表当前标 Free 的型号为准；清单会调整，调用前先看价格表。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-f6d24d8421",
+    "title": "Mistral · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
+    "start_date": null,
+    "end_date": null,
+    "value": "Mistral 免费档可在 Studio 和 Vibe 试用，月上限见工作区",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "调用 API 需启用计费并使用按量套餐。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-85fb4f5ca4",
+    "title": "Cohere · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://docs.cohere.com/docs/rate-limits",
+    "start_date": null,
+    "end_date": null,
+    "value": "Cohere 试用密钥每月最多 1,000 次 API 调用",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "仅用于评估 Key。分钟限速按模型和端点区分。生产 Key 独立计费，部分新 Chat 模型在生产 Key 下仍有月限。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-084d62c40c",
+    "title": "阿里云百炼 · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+    "start_date": null,
+    "end_date": null,
+    "value": "阿里云百炼北京新户：每个模型各有一份独立的新人免费额度（通常 100 万 Token），90 天有效",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "华北 2（北京）实名首次开通自动发放。不同模型独立，主子账号共用，各模型按规则有效 90 天。建议开启用完即停。",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-4fde3da234",
+    "title": "阿里云百炼 · 免费模型",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "百炼限时免费模型：deepseek-r1-distill-qwen-1.5b、facechain-facedetect（北京），decision-model-preview 北京/新加坡限时免费、2026-12-14 下线；另有多款模型目前仅供免费体验，免费额度用完后不可调用（qwen-audio-turbo、wanx-x-painting、deepseek-r1-distill-llama-70b 等）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "限时免费与「目前仅供免费体验」均以官方价格页实时标注为准，未标截止日期；免费体验模型的免费额度用完后不可再调用。decision-model-preview（北京/新加坡）标注 2026 年 12 月 14 日下线。",
+    "tags": [
+      "TokenMost",
+      "免费模型",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-ee35bd519f",
+    "title": "Cerebras · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.cerebras.ai/inference",
+    "start_date": null,
+    "end_date": null,
+    "value": "Cerebras 新账号可获 $5 推理试用金",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "试用资源和限制在控制台核对，额度为一次性",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-d7b8ccaf33",
+    "title": "Qoder CN（阿里） · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://developer.aliyun.com/article/1757180",
+    "start_date": null,
+    "end_date": null,
+    "value": "Qoder CN 体验版含 2 周 Pro 试用和 300 Credits",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "IDE、CLI、QoderWork 等使用同一 Credits 体系，试用额度以账户为准",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-c89dcb44d8",
+    "title": "CodeBuddy（腾讯） · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.codebuddy.cn",
+    "start_date": null,
+    "end_date": null,
+    "value": "CodeBuddy 体验版每月500 Credits，与 WorkBuddy 国内版同账号共享",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "每月发放，按模型与任务扣积分；不是Kimi专属免费API，不能与WorkBuddy月基础额重复计算。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-d76947d8b5",
+    "title": "CodeGeeX（智谱系） · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://codegeex.cn",
+    "start_date": null,
+    "end_date": null,
+    "value": "CodeGeeX IDE 插件免费，提供代码补全、解释和问答",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "从官方插件市场安装，具体模型权限和用量以插件显示为准。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-51604503de",
+    "title": "Windsurf（并入Devin/Cognition） · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://devin.ai/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "Devin Desktop Free：$0 档含轻量额度与有限模型可用，用量在账号内查看",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "官方定价页列 Free $0：轻量 agent 编码额度、有限模型可用、不限 inline edits 与 Tab 补全，具体用量在账号内查看。此前限免的 SWE-2 Flash Medium 已于 12 月 4 日到期，现行页面未写延长或固定额度。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-07a69cea9b",
+    "title": "讯飞开放平台 · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.xfyun.cn/activities/discount",
+    "start_date": null,
+    "end_date": null,
+    "value": "星火 API 免费资源包（官方活动页直核）：个人 200 万 tokens / 企业 500 万 tokens（均 1 年有效、免费领取）；页面另挂双 11 付费套餐（V3.0：0.5亿¥1500/1亿¥2800/10亿¥26000/50亿¥120000，热门能力 7 折）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "⚠️ 页面为星火 API 3.0 时代活动页（可能未随 X2.6 更新），领取入口跳控制台、以实领为准；与星辰 MaaS 10 亿活动是两套体系",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-4a46e10f53",
+    "title": "ZCode · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://zcode.z.ai/cn",
+    "start_date": null,
+    "end_date": null,
+    "value": "ZCode 5天体验（新用户）：新用户登录 ZCode 后可领取，试用为期 5 天；官方连接模型文档现列每日 GLM-5.4 300万 + GLM-5.3-Flash 500万（合计 800 万/日），仅限 5 天、期满失效；具体起算和额度以客户端（登录后 Start Plan 页面实时展示）为准",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "已查官方四文档（连接模型/欢迎页/Q&A/更新日志，2026-11-24）：连接模型文档现列新用户试用为期 5 天、每日 GLM-5.4 300万 + GLM-5.3-Flash 500万，期满失效并非长期额度；官方原文未明确自首次登录或首次使用何者起算，具体起算和额度以客户端为准。旧 welcome 页 500万/日（GLM-5.3+GLM-5-turbo）口径已不在已查官方页面显示，仅按来源历史保留；不能相加或按30天累计。",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-3b9c5d47cc",
+    "title": "腾讯 WorkBuddy · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://cloud.tencent.com/product/workbuddy",
+    "start_date": null,
+    "end_date": null,
+    "value": "WorkBuddy 国内个人体验版：每月 500 积分，与 CodeBuddy 同账号共享",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "个人体验版免费；WorkBuddy 与 CodeBuddy 同账号共用月基础积分，不是各领 500。开通付费会员后，体验版 500 积分不再另发。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-5567cf7b77",
+    "title": "Trae · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://trae.cn",
+    "start_date": null,
+    "end_date": null,
+    "value": "TRAE 国内免费档：每月登录 500、新注册一次 1,000、每日签到 50 通用积分",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "每月登录赠 500 积分，仅当前自然月有效。新注册赠 1,500 积分一次，每天手动签到 100 积分，两类各有效 31 个自然日。邀请新用户，邀请人与被邀请人各得 500 积分，有效 31 个自然日。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-0161e5f31d",
+    "title": "天翼云星辰 TokenHub · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.ctyun.cn/document/11061839/11100599",
+    "start_date": null,
+    "end_date": null,
+    "value": "天翼云星辰 TokenHub：试用类模型每款 50 万 Tokens，免费量包激活后 14 天有效",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "在「在线推理」选择可领取模型，0 元下单并激活；每主账号每模型限一次。已开通按量付费时，开启「量包耗尽或到期即停」防止超额收费。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-2afd2db4b7",
+    "title": "小米 MiMo Code · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://mimo.mi.com",
+    "start_date": null,
+    "end_date": null,
+    "value": "小米 MiMo Code：终端 AI 编程助手，MIT 协议开源（GitHub XiaomiMiMo/MiMo-Code），个人/企业可免费使用、修改、分发，直连小米自研 MiMo-V2.6 系列模型",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "开源工具本身零成本；模型用量走 Token Plan 订阅（见付费区 xiaomi-mimo-tokenplan）或开放平台 ¥5 新客赠金（xiaomi-mimo-free5）",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-b5247dd719",
+    "title": "WorkBuddy 国际版 · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.workbuddy.ai/docs/workbuddy/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "WorkBuddy 国际版免费档每月 100 Credits，限时活跃奖每日 30 Credits",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "当日发起对话方可获活动积分，活动随时可能调整",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-2bc948e06b",
+    "title": "阿里云 云工开物 · 学生权益",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://university.aliyun.com/action",
+    "start_date": null,
+    "end_date": null,
+    "value": "阿里云云工开物：通过认证的中国高校学生可领 300 元百炼无门槛抵扣金",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "中国高校学生完成实名和学生认证后，到云工开物高校学生通用权益领取。抵扣部分模型推理、训练与部署，自领取起一年有效；活动结束以下一次官方通知为准。",
+    "tags": [
+      "TokenMost",
+      "学生权益",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-a959d185e8",
+    "title": "InstaBox · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://instabox.sh/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "免费 Agent 云电脑（常设计划非试用）：1 台 4C8G Firecracker microVM+20GiB 持久盘+5 个快照+200GiB 存储+100GiB/月出网；自带桌面+Chromium+Docker，16 个端口可发布公网 HTTPS",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "免费档单次最长连跑 120 分钟，随使用增长最高到 480 分钟（长任务走 nohup/tmux 或 suspend/resume）；空闲 30 分钟自动暂停（暂停免费只算存储）；exec 单条 10 分钟上限；单次上传 10MiB",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-833ecfbdbd",
+    "title": "Oracle Cloud · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.oracle.com/cloud/free/",
+    "start_date": null,
+    "end_date": null,
+    "value": "Oracle A1 免费租户每月 1,500 OCPU 小时、9,000 GB 小时（约 2 OCPU、12 GB）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "付费租户：价表列每月 3,000 OCPU 小时、18,000 GB 小时，裸金属、VM 与容器共享。两组上限不可叠加。试用资格待核。免费资源限主区。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-c08a4b2321",
+    "title": "AWS · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://aws.amazon.com/free/",
+    "start_date": null,
+    "end_date": null,
+    "value": "AWS 新客开户得 $100 抵扣额，完成指定活动另得最多 $100，可抵扣符合条件的 EC2 用量",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "适用 2025-07-15 起符合资格的 AWS 新客户。免费计划 6 个月或抵扣额用尽，以先到为准。新制不适用于中国区域及 AWS GovCloud（美国）。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-9c70e1c88c",
+    "title": "Google Cloud · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://cloud.google.com/free/",
+    "start_date": null,
+    "end_date": null,
+    "value": "Google Cloud Compute Engine 免费层：e2-micro 月度工时、30 GB·月标准持久盘、1 GB/月合格出网",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "非抢占式 e2-micro 限 us-west1、us-central1、us-east1，三个区的免费工时合计以当月总时数为上限。出网从北美发出，目的地排除中国和澳大利亚。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-378bd8acfd",
+    "title": "GitHub Codespaces · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://github.com/features/codespaces",
+    "start_date": null,
+    "end_date": null,
+    "value": "GitHub Codespaces 云开发环境：个人免费 120 core-hours/月+15G 存储/月（2 核机=60 小时/月，4 核机=30 小时/月），浏览器即开即用",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "个人账号每月 120 core-hours+15G 存储；Pro 账号额度更高（180 core-hours）；停止的 codespace 30 天后自动删除",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-7db3d09828",
+    "title": "Hugging Face Spaces · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://huggingface.co/spaces",
+    "start_date": null,
+    "end_date": null,
+    "value": "Hugging Face Spaces：静态 Spaces 对所有人免费；Gradio/Docker Spaces 需付费档才能创建（个人 PRO、组织 Team/Enterprise），信誉良好的免费个人账号仍可托管最多 2 个 ZeroGPU Gradio Space",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "免费=静态 Spaces；CPU Basic（2 vCPU/16GB，50GB 非持久盘）无小时费，但创建计算型 Space 需付费档；受保护可见性属 PRO/Team 档。CPU Upgrade 8 vCPU/32GB $0.03/h 起。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-d4614e4d65",
+    "title": "e2b · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://e2b.dev/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "e2b Agent 沙盒 Hobby 档免费：含 $100 一次性用量抵用金（超出按用量付费）、10 个沙盒并发、磁盘 10GiB，单次会话最长 1 小时，无需绑卡；给 AI Agent 的安全云沙箱（代码执行/浏览器/文件系统），已启动 3B+ 沙盒",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "Hobby 档免费含 $100 一次性抵用金+10 沙盒并发+磁盘 10GiB，单次会话最长 1 小时；无需信用卡；Pro $150/月（100 沙盒并发、会话最长 24 小时）",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-c46beaff8e",
+    "title": "Today AI · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://todayai.cn",
+    "start_date": null,
+    "end_date": null,
+    "value": "Today AI 中国版：新用户注册领 3 亿 Token，享 3 个月 Pro",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "官网展示新用户注册礼。3 亿为 Today AI 端内标称额度，模型倍率、额度用完及到期规则以账号页面为准。3 个月是 Pro 权益期限。",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-21fdf514f0",
+    "title": "Cloudflare Workers · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://workers.cloudflare.com",
+    "start_date": null,
+    "end_date": null,
+    "value": "Cloudflare Workers 免费层：10 万次请求/天（每次 CPU 10ms）+静态托管 Pages 不限请求+ Workers KV/DO 有限额度——全球边缘节点部署 AI API 代理/轻应用白嫖",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "免费档 10 万请求/天+CPU 每请求 10ms（重计算不适合，轻代理/API 网关够用）；Pages 静态托管不限请求；Workers KV 10 万读/天",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-d6cb54acd1",
+    "title": "AMD Token Factory · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://developer.amd.com.cn/radeon",
+    "start_date": null,
+    "end_date": null,
+    "value": "AMD AI 开发者平台 Token Factory（Dify 官方认证插件/Cherry Studio 可直连）：开源模型 API 每日免费额度重置——社区口径每日约 \\$10 上限（Dify 插件页标注 \\$1/天，因账号而异），覆盖 MiMo-V2.6-Flash/DeepSeek-V4 Flash/GLM Flash 等；其他模型经 Fireworks AI credit 通道调用",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "OpenAI 兼容接口 https://developer.amd.com.cn/radeon/api/v1（也兼容 Anthropic）；需注册 AMD AI 开发者账号拿 Key；免费额度用 pts 统计，实际限额因账号而异——Model Usage 页可查每日上限与重置时间",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-c874678eb3",
+    "title": "Microsoft Azure · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://azure.microsoft.com/free/",
+    "start_date": null,
+    "end_date": null,
+    "value": "新用户 $200 赠金（30 天）+ 20+ 项服务 12 个月免费（VM/PostgreSQL/容器注册表等）+ 65+ 项永久免费服务（DevOps/IoT Edge 等）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "需信用卡/借记卡验证（$1 预授权验证后撤销，不实际扣费）；每新客户限一次；HK/BR 仅收信用卡；升级即用即付后赠金余额仍可用满 30 天",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-a0aa6e4517",
+    "title": "DNSHE · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.dnshe.com/",
+    "start_date": null,
+    "end_date": null,
+    "value": "免费二级域名（新加坡非营利团队，累计服务 10 万+用户）：后缀 .de5.net / .us.ci / .cc.cd / .bot.cd，免绑卡无广告，支持改 NS 托管 Cloudflare（PSL 口径），全记录类型+DNSSEC+REST API",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "注册默认 1 年有效，到期前 180 天内免费续期；功能中心可好友助力升级永久有效；⚠️ 所有权在平台手里：禁钓鱼/欺诈/代理/翻墙规避/转售，违规删记录封号；别放重要业务",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-52cf219dfc",
+    "title": "DigitalPlat FreeDomain · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://dash.domain.digitalplat.org/",
+    "start_date": null,
+    "end_date": null,
+    "value": "免费二级域名 dpdns.org（非营利开源项目，50 万+域名在营，GitHub 20 万+ stars）：自定义 NS 接任意 DNS 服务商（Cloudflare 等），A/AAAA/CNAME/MX/TXT 全外部管理",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "默认每账号 1 个；注册需长期邮箱+真实姓名+有效电话+完整地址；域名不可手动删除只能等过期；有效期/续费规则以 Dashboard 为唯一可信来源（官方未写死）",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-649c14a925",
+    "title": "Command Code · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://commandcode.ai/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "Glyph Cluster 隐形预览期完全免费：请求不消耗任何 credits（'Requests cost no credits while the stealth preview lasts'）——所有 Command Code 用户可用",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "预览期限时免费（官方未公布截止）；隐形预览产品，功能与正式版可能有差异",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-042a5e7b61",
+    "title": "free-pi · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://freepi.ai/",
+    "start_date": null,
+    "end_date": null,
+    "value": "free-pi：免费模型日额度动态调整；合资格GitHub账号首次登录送5000 Credits",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "GitHub账号须满30天，首次5000积分只领一次；次日请求另2000、第7–9日请求另1000，属于额外任务，不计本行基础额。对话可能用于训练，当前无法退出。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-6df0c5bfcb",
+    "title": "ElevenLabs · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://elevenlabs.io",
+    "start_date": null,
+    "end_date": null,
+    "value": "ElevenLabs 免费档每月含 10,000 credits，可体验语音生成等功能。",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "文本转语音的免费档适用于个人非商业用途，需署名；每个产品的额度消耗按官方定价表计。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-5ea1c197d0",
+    "title": "Zed · 学生权益",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://zed.dev",
+    "start_date": null,
+    "end_date": null,
+    "value": "通过学生资格核验后，Zed 学生计划连续 12 个月每月含 $10 AI Token Credits。",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "通过在校大学生资格验证后可免费使用一年。每月 $10 托管 AI 积分限 GPT Luna，外部模型使用各自余额。",
+    "tags": [
+      "TokenMost",
+      "学生权益",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-db21aacdd4",
+    "title": "Telnyx · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://telnyx.com",
+    "start_date": null,
+    "end_date": null,
+    "value": "Telnyx Pretrial：资格符合后一次性 $25 AI 试用额度",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "按官方 Pretrial 流程取得账号资格。试用金覆盖支持的 AI 产品；升级完整账号后由 $5 全产品信用额替代，不叠加。",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-e706d8b5d1",
+    "title": "蚂蚁百灵 · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade",
+    "start_date": null,
+    "end_date": null,
+    "value": "蚂蚁百灵新用户送 20 元 Token 消费券（平台模型调用抵扣，以券面为准）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "新用户注册账户后立即获得 20 元 Token 消费券，仅可抵扣模型调用消费，不可提现或转让（同文档对升级礼包的同类券写明自实际到账之日起 60 天内有效）。",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-9e61cbd93a",
+    "title": "Kilo Code · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://kilo.ai/docs/getting-started/using-kilo-for-free",
+    "start_date": null,
+    "end_date": null,
+    "value": "Kilo Gateway 可直接使用免费模型；kilo-auto/free 会在当期免费模型之间自动选型。",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "匿名访问免费模型每个 IP 每小时最多 200 次；模型可用性随提供商调整。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-20c06aebfe",
+    "title": "Cloudflare Workers AI · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://developers.cloudflare.com/workers-ai/",
+    "start_date": null,
+    "end_date": null,
+    "value": "Workers AI 每天 10,000 Neurons 免费，按不同模型的计算消耗扣减。",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "免费账户每天 UTC 00:00 刷新 10,000 Neurons，按模型计量。DeepSeek V4.1 Flash 等指定模型需 Workers Paid 套餐或预付 AI Gateway 额度。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-42a4ad0aef",
+    "title": "Vercel AI Gateway · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://vercel.com/ai-gateway",
+    "start_date": null,
+    "end_date": null,
+    "value": "每个 Vercel 团队的免费档每月含 $5 推理额度，从该团队首次请求 AI Gateway 开始。",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "仅限 Free Tier 模型，按模型限流，超限返回 429。免费档不支持 BYOK。出现 customer_verification_required 时，团队须添加有效支付方式才能使用免费额度。购买 AI Gateway Credits 后转为付费档，月度免费额度停止。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-17cd4ae214",
+    "title": "Lightning AI Studio · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://studio.lightning.ai/",
+    "start_date": null,
+    "end_date": null,
+    "value": "免费账户可同时运行 1 个基础 CPU Studio，官方定价页标为 Free、内存 16 GB。",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "免费档每次可运行 1 个 CPU Studio，每 4 小时需重启。Lightning AI 可能要求手机号以防滥用。切换到付费算力前请核对价格。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-88664d9884",
+    "title": "Vikasit AI · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://vikasit.ai/inference",
+    "start_date": null,
+    "end_date": null,
+    "value": "Vikasit Nova 每天免费 200 万 Token",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "开发者登录即可，无需绑卡。仅限 Nova 推理 API，其他模型按量计费；官方注明免费日额可能调整。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-67efe14abf",
+    "title": "Scaleway · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.scaleway.com/en/generative-apis/",
+    "start_date": null,
+    "end_date": null,
+    "value": "Scaleway Generative APIs 免费档含 100 万 Token，用完后按量计费",
+    "requirements": [
+      "TokenMost 核验于 2026-12-29，资格和额度以官网为准"
+    ],
+    "description": "免费档按组织内各项目的用量比例分摊；超过 100 万后按量计费，先抵扣最贵的 Token 类型，最小计费单位 1,000 Token。另含 60 分钟音频转写。官方 FAQ 未写仅限新客户，也未写按月重置，这里按一次性额度计。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-2a6655f6a1",
+    "title": "IBM watsonx.ai · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.ibm.com/products/watsonx-ai/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "Lite 免费档基础模型推理每月 30 万 Token",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "每个 Lite 计划限 2 次推理请求/秒，工具算力和文档额度另计。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-806fdf9e5a",
+    "title": "Free.ai · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://free.ai/developer/",
+    "start_date": null,
+    "end_date": null,
+    "value": "验证邮箱后，自托管聊天每天最多 3 万 Token",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "网页和 API 共池，UTC 零点重置。仅按自托管文本的实际 Token 计；免费 API 每把 Key 每月限 1000 次请求，没有每秒限速。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-3fee6d6934",
+    "title": "DreamPrompting · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://dreamprompting.com/api-docs?lang=en",
+    "start_date": null,
+    "end_date": null,
+    "value": "托管 API 每个账号滚动 24 小时最多 50 万 Token",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "每 24 小时最多 5000 次请求，额度按账号计、多把 Key 共用。上游模型不可用时返回 503 model_unavailable，不会换别的模型作答。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-009ef6b822",
+    "title": "Regolo.ai · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://regolo.ai/pricing/",
+    "start_date": null,
+    "end_date": null,
+    "value": "新户试用 30 天，每天 100 万额度 Token",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "免绑卡。按 1 倍模型 gpt-oss-120b 折合 30 天 3000 万原始 Token，其他倍率依所选模型而变。每账号试用一次。",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-4995e8cc4d",
+    "title": "OpenAI · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
+    "start_date": null,
+    "end_date": null,
+    "value": "API 数据共享组织每日免费 Token，按组织档位与模型组计算",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "仅限符合资格且有正余额的组织。所有者须自愿共享 API 输入与输出，两个模型组各自共池，每天 00:00 UTC 重置。跨过限额的请求可能整笔收费。仅含官方所列模型，微调模型、微调训练、评测与工具调用不含；OpenAI 称终止该计划会提前 30 天通知。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-2f41ab65ec",
+    "title": "Suno · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://suno.com/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "Suno Free：每天重置为 50 创作积分，免费档歌曲限个人非商用",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "免费账号按 UTC 每日恢复至 50 创作积分，余额不跨天累加。生成的歌曲可分享，限个人非商用，不能变现。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-9ecf5062e1",
+    "title": "Kiro · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://kiro.dev/pricing/",
+    "start_date": null,
+    "end_date": null,
+    "value": "Kiro Free：免费个人档每月 50 Credits",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "新用户从免费档开始，额度用于 Kiro 支持的功能。定价页列有开放权重模型和 Claude Sonnet 4.5，适用限制以端内为准。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-335d32a897",
+    "title": "智谱 AutoClaw · 新用户福利",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://autoclaw.zhipuai.cn/",
+    "start_date": null,
+    "end_date": null,
+    "value": "AutoClaw 官网新人礼横幅：领取 2 亿 tokens（标注价值 120 元）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "12-08 官网首页横幅直读「领取 2亿 tokens，价值 120 元」；领取路径需登录产品内，未实测到账；与 M11W3/M11W4 登录活动同源迭代（历史档已过期）；额度用完即止，以产品内到账为准。",
+    "tags": [
+      "TokenMost",
+      "新用户福利",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-beb39795b7",
+    "title": "华为 DevEco Code · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://developer.huawei.com/consumer/cn/deveco-studio/",
+    "start_date": null,
+    "end_date": null,
+    "value": "华为 DevEco Code：鸿蒙 AI 编程终端与 DevEco Studio 插件，内置 DeepSeek V4.1 Flash 免费用（模型动态调整）——登录华为账号并完成个人实名认证即可，无需 API Key；每日免费 5 亿 Token（2026-12-31 实测确认，官方问答书面口径 5000 万偏保守）、次日重置",
+    "requirements": [
+      "TokenMost 核验于 2026-12-31，资格和额度以官网为准"
+    ],
+    "description": "DevEco Code 是鸿蒙应用开发专属 AI 编程工具，提供终端 CLI（npm install -g @deveco/deveco-code@stable 后运行 deveco）与 DevEco Studio 插件两种方式，支持 Windows/macOS/鸿蒙电脑；内置 HarmonyOS 知识库与 ArkTS/HDS 适配。使用需注册华为开发者账号并完成个人实名认证，登录后无需 API Key。每日免费额度：官方支持问答（2026-12-21）书面口径为「5000万Tokens，额度用完后将于第二天重置」；联盟博客宣发帖（2026-12-22）与运营者 2026-12-31 实测均为「每天 5 亿 Token」——按实测 5 亿/天记账，5000 万视为问答区偏保守的书面值，两类口径并存注明。内置模型动态调整：2026-12-14 复核时为 GLM-5.1/GLM-5.3 免费限免与每分钟 50 次请求；12-30 复核设置页当前为 DeepSeek-V4.1-Flash-1214（社区帖记 1017），另有内置千问模型仅由系统任务自动调用、不对外暴露。免费期限官方未公布；按实测 5 亿/天原值计入首月参考。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-a6613a01dd",
+    "title": "Railway · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://railway.com/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "Railway Free 计划：每月 $5 用量额度，无需信用卡，永不过期",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "官方 FAQ 原文：Free 计划「includes $5 of usage credits every month, with no credit card required」且「The Free plan does not expire」。额度按用量计扣；免费层服务在无出站流量数分钟后自动休眠、有请求即唤醒（静态站不休眠）。免费层规格：1 项目 3 服务、每服务 1 vCPU / 0.5 GB RAM、0.5 GB 卷存储、1 副本、无自定义域名，含一键 Postgres / Redis / MySQL / MongoDB。另有一次性 Trial：$5 额度 30 天有效，同样无需信用卡；升级 Hobby/Pro 才需绑卡，余额结转。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-d5ba81e066",
+    "title": "OpenAI · 学生权益",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://chatgpt.com/codex/students/",
+    "start_date": null,
+    "end_date": null,
+    "value": "OpenAI Codex 学生优惠：SheerID 验证送 $100 Codex 额度（2500 credits），发放后 12 个月有效",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "官方页原文：限「current students enrolled at degree-granting universities in the United States or Canada」，申领时须身处美加；需 ChatGPT Free / Go / Plus / Pro 计划（免费计划即可），用大学邮箱走 SheerID 验证；「Only one credit offer per student」。额度为 2500 credits（官方口径等值 $100），属 ChatGPT credits 而非 API credits，用于超出计划限额后继续使用 Codex；「expire 12 months after the grant date」。验证通过自动到账，多工作区账户计入个人工作区，余额在 Codex usage 页查看。页面未给出活动截止日。",
+    "tags": [
+      "TokenMost",
+      "学生权益",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-0b4afd499d",
+    "title": "Gonka Broker · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://gonkabroker.com",
+    "start_date": null,
+    "end_date": null,
+    "value": "Gonka Broker：每账户每月至少 100 万 tokens 免费额度，无需信用卡",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "官方首页原文「Every account includes a free tier of at least 1M tokens of any model, renewed every calendar month」，每月 1 日重置；FAQ 原文「No credit card required」。邮箱或 Google 注册即得（官方强调无需钱包/助记词/加密货币）。额度适用目录内任意模型，充值后免费额度仍先消耗。目录含 MiniMax M2、DeepSeek V4 Flash、GLM-5.3-Flash、BGE-M3 等，官方注明目录会持续增长。将 OpenAI 或 Anthropic 客户端指向其代理端点即可。嵌入模型按输入 tokens 计费。免费层具体限速未在首页公布（官方另有 free LLM API 说明页）。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-90fe7aff56",
+    "title": "OVHcloud · 免费模型",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+    "start_date": null,
+    "end_date": null,
+    "value": "OVHcloud AI Endpoints：免注册直接试用的 Free 模型（文本生成、TTS、图像生成等，以目录页实时标注为准）",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "官方目录页原文「Compare and test open-weight models for text, code, voice and vision, no sign-up required」。目录中部分模型标 Free 定价：文本生成 Olala 系列（Olala-v1.0-summarise / Olala-v1.0-translate / Olala-v1.0-mini-7A1B，Apache 2.0）、TTS nvr-tts 系列（Riva 许可）、图像生成 stable-diffusion-xl-base-v10（官方标注 2027-02-10 退役）。模型清单随目录更新，个数以目录页实时为准。免注册试用的具体限速未在目录页公布；产品页列 Base mode 限流「Flow limit: 400 requests per minute per project」（项目内调用口径），SLA 99.5%。付费模型按 token/小时计价（如 DeepSeek-V4.1-Flash $0.31/Mtoken 输入）。",
+    "tags": [
+      "TokenMost",
+      "免费模型",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-59c31b63aa",
+    "title": "OCR.space · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://ocr.space/ocrapi/freekey",
+    "start_date": null,
+    "end_date": null,
+    "value": "OCR.space 免费 API 每月可请求 25,000 次，Engine 3 另有 1,000 次转换",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "用邮箱申请免费密钥。Engine 1 的请求会转到 Engine 2，两者共用月额度。免费档每个 IP 每天最多 500 次请求，单个文件限 1 MB，PDF 限 3 页。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-79b9fba5ae",
+    "title": "Tavily · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://www.tavily.com/pricing",
+    "start_date": null,
+    "end_date": null,
+    "value": "Tavily Researcher 每月免费 1,000 个 API 积分，无需绑卡",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "注册后获取密钥，额度每月 1 日重置。基础搜索每次扣 1 积分，高级搜索扣 2 积分。免费额度用尽后可等下月重置。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-e6811fc891",
+    "title": "PhanthyWork · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://code.phanthy.com/r/U0aVlRWTkUsfaz1rgTUuASEjb9KlRkaU",
+    "start_date": null,
+    "end_date": null,
+    "value": "PhanthyWork 免费套餐每 30 天 3,000 积分 + 每日签到 300 积分（1,000 积分 = $1 模型额度），限时开放全部模型",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "官方邀请落地页原文：符合条件的被邀请人在免费套餐每月 3,000 积分之外，额外获得 3,000 邀请奖励积分（两类积分分别记录）；被邀请人通过邀请注册后需下载并登录 PhanthyWork 客户端使用，系统自动为邀请人和被邀请人各发放 3,000 邀请奖励积分；每位邀请人最多可获得 20 位被邀请人的邀请奖励；邀请奖励到账后 6 个月（180 天）内有效，受资格核验、活动开关和额度限制。定价页口径：免费套餐每 30 天发放 3,000 积分（大陆手机号注册+短信验证，桌面端设备资格核验），每日签到固定 300 积分（不补签），1,000 积分 = 1 美元模型额度；支持 Claude / GPT / DeepSeek / Qwen / Kimi / GLM 等主流强模型。用户 2026-12-24 单模型实测参考：约 DeepSeek V4.1 Flash 7 亿 tokens、GLM-5.3 Flash 17 亿 tokens/月（构成未提供，不可假定仅由签到积分构成、亦不可与邀请奖励叠加声称，非官方口径）。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-fa089af54a",
+    "title": "Capy · 免费额度",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://capy.ai/free",
+    "start_date": null,
+    "end_date": null,
+    "value": "Capy 免费档：完整桌面端（macOS/Win/Linux）+ 4 个无限量免费模型（Particle-1 全球可用无广告；DeepSeek V4.1 Flash 1214/1017 与 GLM-5.3-Flash 限美加英澳 4 国）+ 每月 100 次 Review 积分，无需绑卡",
+    "requirements": [
+      "TokenMost 核验于 2027-01-01，资格和额度以官网为准"
+    ],
+    "description": "官网 free 页原文「Get the full Capy app, 4 unlimited models and 100 free review credits a month. No card required.」；「All four have unlimited use, with Particle-1 free everywhere and three available in 4 countries on web and desktop」——Particle-1 全球可用且无广告（low/medium/high 推理档），DeepSeek V4.1 Flash 1214（默认免费模型，支持视觉与可选推理）、DeepSeek V4.1 Flash 1017 与 GLM-5.3-Flash 仅在美国、加拿大、英国、澳大利亚的 Capy web/desktop 线程内免费，由 composer 上方小广告卡支持（广告不进代码与 pull request）；免费档 agent 与 Captain 只在本机桌面端运行（每个本地线程独立 git worktree），云端机器需付费档或 Capy 积分（付费自 Lite $20/月起）；Review 计分 Low=1、Medium=5、High=10 积分/次。",
+    "tags": [
+      "TokenMost",
+      "免费额度",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "tokenmost-f1269d36a8",
+    "title": "dots Studio · 免费模型",
+    "category": "ai",
+    "source_url": "https://github.com/KJAI123/free-ai-tokens",
+    "claim_url": "https://studio.dots.ai/dots/dots3-zh.html",
+    "start_date": null,
+    "end_date": null,
+    "value": "小红系 dots Studio 开源 dots3-note Preview（280B 总参/16B 激活、512K 上下文、文本视觉语音多模态，Apache 2.0），官方 API 开放平台可申请（+86 手机号或小红书扫码登录）",
+    "requirements": [
+      "TokenMost 核验于 2026-12-25，资格和额度以官网为准"
+    ],
+    "description": "发布页原文「今天，我们开源 dots3-note Preview。作为目前 dots3 系列中最轻量的模型，note 的总参数为 280B、激活参数为 16B，支持 512K 上下文，具备文本、视觉和语音的多模态理解能力」「如需使用模型 API，可访问这里申请」；模型按 Apache 2.0 发布于 Hugging Face 与 GitHub（dots-studio/dots3-note-prev）；API 开放平台 dots.ai/platform 登录页实测需 +86 手机号验证码或小红书扫码（新用户可直接登录）；免费期与调用配额以登录后平台显示为准，本条不折算 Token；dots3 完整系列将含 note/jazz/aria。",
+    "tags": [
+      "TokenMost",
+      "免费模型",
+      "CC BY 4.0"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  }
+]
