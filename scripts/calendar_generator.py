@@ -18,6 +18,7 @@ from utils import (
     is_long_term,
     load_json,
     log,
+    md_cell,
     now_bj,
     parse_date,
     save_json,
@@ -137,8 +138,8 @@ def _md_table(acts: list[dict]) -> str:
     status_icon = {"active": "🟢", "upcoming": "🟡", "ended": "⚫"}
     for a in sorted_acts:
         icon = status_icon.get(a["status"], "⚪")
-        title = a["title"].replace("|", "\\|")
-        value = (a.get("value") or "—").replace("|", "\\|")
+        title = md_cell(a["title"])
+        value = md_cell(a.get("value") or "—")
         # end_date 为空 = 长期免费（如开源工具），不显示假日期
         end = a.get("end_date")
         if end:

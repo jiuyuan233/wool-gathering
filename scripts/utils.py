@@ -134,6 +134,16 @@ def env(key: str, default: str | None = None, required: bool = False) -> str:
     return v or ""
 
 
+def md_cell(s: Any) -> str:
+    """把任意文本压成单行 Markdown 表格单元格。
+
+    抓取到的标题/福利常带内部换行（论坛帖正文被当标题时尤其明显），
+    只转义 `|` 不够：换行会把一行表格撑成多行，后面的列全部错位。
+    这里把所有空白串（换行/制表/连续空格）折叠成单个空格，再转义 `|`。
+    """
+    return " ".join(str(s or "").split()).replace("|", "\\|")
+
+
 def safe_text(s: Any, max_len: int = 500) -> str:
     if s is None:
         return ""
