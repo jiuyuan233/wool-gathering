@@ -12161,5 +12161,43 @@
     "discovered_at": "2026-12-24",
     "last_seen": "2026-12-26",
     "status": "ended"
+  },
+  {
+    "id": "epic-game-store-sea-of-stars-324b8c88d7",
+    "title": "[Epic Game Store] Sea of Stars（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/sea-of-stars/info/",
+    "claim_url": "https://isthereanydeal.com/game/sea-of-stars/info/",
+    "start_date": "2026-12-25",
+    "end_date": "2027-01-01",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: Sea of Stars",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "status": "ended"
+  },
+  {
+    "id": "itch-io-to-all-ends-e2fb36e6f8",
+    "title": "[itch.io] To All Ends（限免）",
+    "category": "games",
+    "source_url": "https://thru2am.itch.io/to-all-ends",
+    "claim_url": "https://thru2am.itch.io/to-all-ends",
+    "start_date": "2026-12-25",
+    "end_date": "2027-01-01",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: To All Ends",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-25",
+    "last_seen": "2026-12-30",
+    "status": "ended"
   }
 ]

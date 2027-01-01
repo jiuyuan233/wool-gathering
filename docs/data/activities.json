@@ -17,9 +17,9 @@
     "discovered_at": "2026-12-22",
     "last_seen": "2026-12-27",
     "status": "active",
-    "progress_pct": 84.6,
+    "progress_pct": 92.3,
     "total_days": 13,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "vmware-workstation-fusion-pro-49993f676e",
@@ -39,9 +39,9 @@
     "discovered_at": "2026-12-22",
     "last_seen": "2026-12-27",
     "status": "active",
-    "progress_pct": 84.6,
+    "progress_pct": 92.3,
     "total_days": 13,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "30-ai-agent-21142da738",
@@ -61,141 +61,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-28",
     "status": "active",
-    "progress_pct": 89.3,
+    "progress_pct": 92.9,
     "total_days": 28,
-    "days_left": 3
-  },
-  {
-    "id": "-c254ed05f4",
-    "title": "甲骨文免费额度两个口径对不上，我干脆做了个计算器",
-    "category": "ai",
-    "source_url": "https://www.v2ex.com/t/1268007",
-    "claim_url": "https://www.v2ex.com/t/1268007",
-    "start_date": "2026-12-28",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: V2EX-cloud",
-    "tags": [
-      "blog",
-      "V2EX-cloud"
-    ],
-    "discovered_at": "2026-12-28",
-    "last_seen": "2026-12-31",
-    "status": "active",
-    "progress_pct": 45.5,
-    "total_days": 11,
-    "days_left": 6
-  },
-  {
-    "id": "racknerd-vps-9dd1f327e1",
-    "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/p/racknerd",
-    "claim_url": "https://www.iplaysoft.com/p/racknerd",
-    "start_date": "2026-12-02",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-31",
-    "status": "active",
-    "progress_pct": 83.8,
-    "total_days": 37,
-    "days_left": 6
-  },
-  {
-    "id": "12-6-fences-7-start11-unfold-80b2db7ee7",
-    "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/news/6671",
-    "claim_url": "https://www.iplaysoft.com/news/6671",
-    "start_date": "2026-12-14",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-31",
-    "status": "active",
-    "progress_pct": 76.0,
-    "total_days": 25,
-    "days_left": 6
-  },
-  {
-    "id": "vmware-workstation-pro-26h2-20f50315fe",
-    "title": "VMware Workstation Pro 26H2 - 最新免费虚拟机软件专业版 (中文汉化版 / 免激活)",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/vmware-workstation.html",
-    "claim_url": "https://www.iplaysoft.com/vmware-workstation.html",
-    "start_date": "2026-12-22",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-31",
-    "status": "active",
-    "progress_pct": 64.7,
-    "total_days": 17,
-    "days_left": 6
-  },
-  {
-    "id": "vmware-fusion-pro-26h2-mac-m-w-fa6b5c0204",
-    "title": "VMWare Fusion Pro 26H2 - 最新苹果 Mac 免费虚拟机 (支持M芯片 / Win11 ARM)",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/vmware-fusion.html",
-    "claim_url": "https://www.iplaysoft.com/vmware-fusion.html",
-    "start_date": "2026-12-22",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-31",
-    "status": "active",
-    "progress_pct": 64.7,
-    "total_days": 17,
-    "days_left": 6
-  },
-  {
-    "id": "fences-7-windows-4921689a8f",
-    "title": "Fences 7 最新版激活码优惠！永久解决 Windows 桌面图标杂乱",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/p/fences7",
-    "claim_url": "https://www.iplaysoft.com/p/fences7",
-    "start_date": "2026-12-25",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-31",
-    "status": "active",
-    "progress_pct": 57.1,
-    "total_days": 14,
-    "days_left": 6
+    "days_left": 2
   },
   {
     "id": "gog-0260b3309d",
@@ -215,8 +83,140 @@
     "discovered_at": "2026-12-27",
     "last_seen": "2026-12-31",
     "status": "active",
+    "progress_pct": 58.3,
+    "total_days": 12,
+    "days_left": 5
+  },
+  {
+    "id": "-c254ed05f4",
+    "title": "甲骨文免费额度两个口径对不上，我干脆做了个计算器",
+    "category": "ai",
+    "source_url": "https://www.v2ex.com/t/1268007",
+    "claim_url": "https://www.v2ex.com/t/1268007",
+    "start_date": "2026-12-28",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-cloud",
+    "tags": [
+      "blog",
+      "V2EX-cloud"
+    ],
+    "discovered_at": "2026-12-28",
+    "last_seen": "2027-01-01",
+    "status": "active",
     "progress_pct": 50.0,
     "total_days": 12,
+    "days_left": 6
+  },
+  {
+    "id": "racknerd-vps-9dd1f327e1",
+    "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/p/racknerd",
+    "claim_url": "https://www.iplaysoft.com/p/racknerd",
+    "start_date": "2026-12-02",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2027-01-01",
+    "status": "active",
+    "progress_pct": 84.2,
+    "total_days": 38,
+    "days_left": 6
+  },
+  {
+    "id": "12-6-fences-7-start11-unfold-80b2db7ee7",
+    "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/news/6671",
+    "claim_url": "https://www.iplaysoft.com/news/6671",
+    "start_date": "2026-12-14",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2027-01-01",
+    "status": "active",
+    "progress_pct": 76.9,
+    "total_days": 26,
+    "days_left": 6
+  },
+  {
+    "id": "vmware-workstation-pro-26h2-20f50315fe",
+    "title": "VMware Workstation Pro 26H2 - 最新免费虚拟机软件专业版 (中文汉化版 / 免激活)",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/vmware-workstation.html",
+    "claim_url": "https://www.iplaysoft.com/vmware-workstation.html",
+    "start_date": "2026-12-22",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2027-01-01",
+    "status": "active",
+    "progress_pct": 66.7,
+    "total_days": 18,
+    "days_left": 6
+  },
+  {
+    "id": "vmware-fusion-pro-26h2-mac-m-w-fa6b5c0204",
+    "title": "VMWare Fusion Pro 26H2 - 最新苹果 Mac 免费虚拟机 (支持M芯片 / Win11 ARM)",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/vmware-fusion.html",
+    "claim_url": "https://www.iplaysoft.com/vmware-fusion.html",
+    "start_date": "2026-12-22",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2027-01-01",
+    "status": "active",
+    "progress_pct": 66.7,
+    "total_days": 18,
+    "days_left": 6
+  },
+  {
+    "id": "fences-7-windows-4921689a8f",
+    "title": "Fences 7 最新版激活码优惠！永久解决 Windows 桌面图标杂乱",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/p/fences7",
+    "claim_url": "https://www.iplaysoft.com/p/fences7",
+    "start_date": "2026-12-25",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-25",
+    "last_seen": "2027-01-01",
+    "status": "active",
+    "progress_pct": 60.0,
+    "total_days": 15,
     "days_left": 6
   },
   {
@@ -226,7 +226,7 @@
     "source_url": "https://www.appinn.com/epic-monument-valley-3-free/",
     "claim_url": "https://www.appinn.com/epic-monument-valley-3-free/",
     "start_date": "2026-12-28",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-08",
     "value": "",
     "requirements": [],
     "description": "来源: 小众软件",
@@ -235,10 +235,10 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-28",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active",
-    "progress_pct": 45.5,
-    "total_days": 11,
+    "progress_pct": 50.0,
+    "total_days": 12,
     "days_left": 6
   },
   {
@@ -259,9 +259,9 @@
     "discovered_at": "2026-10-19T11:37:08.835788+08:00",
     "last_seen": "2027-01-01",
     "status": "active",
-    "progress_pct": 71.4,
+    "progress_pct": 72.4,
     "total_days": 105,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_b9088095b507",
@@ -281,9 +281,9 @@
     "discovered_at": "2026-10-19T11:37:12.559443+08:00",
     "last_seen": "2027-01-01",
     "status": "active",
-    "progress_pct": 71.4,
+    "progress_pct": 72.4,
     "total_days": 105,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_e75f23a2006f",
@@ -303,9 +303,9 @@
     "discovered_at": "2026-10-19T13:16:14.748266+08:00",
     "last_seen": "2027-01-01",
     "status": "active",
-    "progress_pct": 71.4,
+    "progress_pct": 72.4,
     "total_days": 105,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_4d4fd319df26",
@@ -325,9 +325,9 @@
     "discovered_at": "2026-10-19T13:16:15.804000+08:00",
     "last_seen": "2027-01-01",
     "status": "active",
-    "progress_pct": 71.4,
+    "progress_pct": 72.4,
     "total_days": 105,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_3dfb1407dfbe",
@@ -347,9 +347,9 @@
     "discovered_at": "2026-10-19T13:16:18.485054+08:00",
     "last_seen": "2027-01-01",
     "status": "active",
-    "progress_pct": 71.4,
+    "progress_pct": 72.4,
     "total_days": 105,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_5cfd79b201c8",
@@ -369,9 +369,9 @@
     "discovered_at": "2026-10-19T13:16:22.768559+08:00",
     "last_seen": "2027-01-01",
     "status": "active",
-    "progress_pct": 71.4,
+    "progress_pct": 72.4,
     "total_days": 105,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_8ff1ec8d1772",
@@ -391,9 +391,9 @@
     "discovered_at": "2026-10-19T16:30:00+08:00",
     "last_seen": "2027-01-01",
     "requirements": [],
-    "progress_pct": 71.4,
+    "progress_pct": 72.4,
     "total_days": 105,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_a6638bd2c0cc",
@@ -413,9 +413,9 @@
     "discovered_at": "2026-10-19T16:46:02.531627+08:00",
     "last_seen": "2027-01-01",
     "status": "active",
-    "progress_pct": 71.4,
+    "progress_pct": 72.4,
     "total_days": 105,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_4b7a798bd85e",
@@ -435,9 +435,9 @@
     "discovered_at": "2026-10-19T16:46:04.603884+08:00",
     "last_seen": "2027-01-01",
     "status": "active",
-    "progress_pct": 71.4,
+    "progress_pct": 72.4,
     "total_days": 105,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_8a5fcce5d067",
@@ -457,9 +457,9 @@
     "discovered_at": "2026-10-19T16:46:06.353735+08:00",
     "last_seen": "2027-01-01",
     "status": "active",
-    "progress_pct": 71.4,
+    "progress_pct": 72.4,
     "total_days": 105,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_e9c81e3c3f4a",
@@ -479,9 +479,9 @@
     "discovered_at": "2026-10-19T16:46:07.791323+08:00",
     "last_seen": "2027-01-01",
     "status": "active",
-    "progress_pct": 71.4,
+    "progress_pct": 72.4,
     "total_days": 105,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "ai-agent-cefaaa69",
@@ -502,9 +502,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 17.1,
+    "progress_pct": 17.3,
     "total_days": 439,
-    "days_left": 364
+    "days_left": 363
   },
   {
     "id": "ai-agent-1a83eebb",
@@ -526,9 +526,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 17.1,
+    "progress_pct": 17.3,
     "total_days": 439,
-    "days_left": 364
+    "days_left": 363
   },
   {
     "id": "ai-agent-e66621c6",
@@ -549,9 +549,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 17.1,
+    "progress_pct": 17.3,
     "total_days": 439,
-    "days_left": 364
+    "days_left": 363
   },
   {
     "id": "ai-agent-a983e290",
@@ -572,9 +572,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 17.1,
+    "progress_pct": 17.3,
     "total_days": 439,
-    "days_left": 364
+    "days_left": 363
   },
   {
     "id": "ai-agent-fac0be86",
@@ -595,9 +595,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 17.1,
+    "progress_pct": 17.3,
     "total_days": 439,
-    "days_left": 364
+    "days_left": 363
   },
   {
     "id": "ai-agent-af3a32c5",
@@ -619,9 +619,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 17.1,
+    "progress_pct": 17.3,
     "total_days": 439,
-    "days_left": 364
+    "days_left": 363
   },
   {
     "id": "zzzzzzzzzbv-lv-12-deepseek-qq-82106f31ac",
@@ -1182,7 +1182,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1566,7 +1566,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1676,7 +1676,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1720,7 +1720,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -1962,7 +1962,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2006,7 +2006,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2072,7 +2072,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2094,7 +2094,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-28",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2116,7 +2116,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-28",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2138,7 +2138,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-29",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2160,7 +2160,29 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-30",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
+    "status": "active",
+    "progress_pct": 100,
+    "total_days": null,
+    "days_left": null
+  },
+  {
+    "id": "0-12-viewrs-win-mac-linux-547c48026b",
+    "title": "启动仅 0.12 秒！“秒开”看图工具 ViewRS ！小巧免费开源跨平台 (Win/Mac/Linux)",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/viewrs.html",
+    "claim_url": "https://www.iplaysoft.com/viewrs.html",
+    "start_date": "2027-01-01",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
@@ -2184,9 +2206,9 @@
     "discovered_at": "2026-12-26",
     "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "85-ip-6a4687ca47",
@@ -2206,9 +2228,9 @@
     "discovered_at": "2026-12-26",
     "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "-c94577184e",
@@ -2228,9 +2250,9 @@
     "discovered_at": "2026-12-27",
     "last_seen": "2026-12-27",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "-2e606c0d86",
@@ -2250,9 +2272,9 @@
     "discovered_at": "2026-12-27",
     "last_seen": "2026-12-27",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "crab-ai-ai-api-plus-115-gpt-6-836205c919",
@@ -2272,9 +2294,9 @@
     "discovered_at": "2026-12-28",
     "last_seen": "2026-12-28",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "7-b06a8be35b",
@@ -2294,9 +2316,9 @@
     "discovered_at": "2026-12-28",
     "last_seen": "2026-12-28",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "ip-5-f0461ea23a",
@@ -2316,9 +2338,9 @@
     "discovered_at": "2026-12-28",
     "last_seen": "2026-12-28",
     "status": "active",
-    "progress_pct": 62.5,
+    "progress_pct": 75.0,
     "total_days": 8,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "-b61451e918",
@@ -2338,9 +2360,9 @@
     "discovered_at": "2026-12-29",
     "last_seen": "2026-12-29",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "suhubai-0-1x-900-1095fff57c",
@@ -2360,9 +2382,9 @@
     "discovered_at": "2026-12-29",
     "last_seen": "2026-12-29",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "zooproxy-5-e9094cf818",
@@ -2382,9 +2404,9 @@
     "discovered_at": "2026-12-29",
     "last_seen": "2026-12-29",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "ip-cdk-80b28b5880",
@@ -2404,9 +2426,9 @@
     "discovered_at": "2026-12-30",
     "last_seen": "2026-12-30",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "eva-magi-2-5-1080p-2-5-30-2-5-71ec280094",
@@ -2426,9 +2448,9 @@
     "discovered_at": "2026-12-30",
     "last_seen": "2026-12-30",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "9key-token-100-0-10000-token-5f11cd998b",
@@ -2448,9 +2470,9 @@
     "discovered_at": "2026-12-31",
     "last_seen": "2026-12-31",
     "status": "active",
-    "progress_pct": 25.0,
+    "progress_pct": 37.5,
     "total_days": 8,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "ip-7234a3dc39",
@@ -2470,9 +2492,9 @@
     "discovered_at": "2026-12-31",
     "last_seen": "2026-12-31",
     "status": "active",
-    "progress_pct": 25.0,
+    "progress_pct": 37.5,
     "total_days": 8,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "rust-180121efab",
@@ -2491,6 +2513,50 @@
     ],
     "discovered_at": "2026-12-31",
     "last_seen": "2026-12-31",
+    "status": "active",
+    "progress_pct": 37.5,
+    "total_days": 8,
+    "days_left": 5
+  },
+  {
+    "id": "hiapi-ai-2-000-pro-79-a8345944f1",
+    "title": "元旦快乐，来个福利（真诚征集大家对于 hiapi.ai 的建议和看法）送 2,000 积分（可以拿来测试生图）+ 抽 小米遥控器/Pro $79 套餐/真金白银算力",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1269269",
+    "claim_url": "https://www.v2ex.com/t/1269269",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "status": "active",
+    "progress_pct": 25.0,
+    "total_days": 8,
+    "days_left": 6
+  },
+  {
+    "id": "chatgpt-plus-8-58-88-1-3-24-0-da1192b202",
+    "title": "智友社元旦特惠：ChatGPT PLUS 稳定特殊渠道独享月卡成品号 8 活动价 58.88，数量有限，售完即止（截止 1 月 3 日 24:00）",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1269234",
+    "claim_url": "https://www.v2ex.com/t/1269234",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2607,50 +2673,6 @@
     "days_left": null
   },
   {
-    "id": "epic-game-store-sea-of-stars-324b8c88d7",
-    "title": "[Epic Game Store] Sea of Stars（限免）",
-    "category": "games",
-    "source_url": "https://isthereanydeal.com/game/sea-of-stars/info/",
-    "claim_url": "https://isthereanydeal.com/game/sea-of-stars/info/",
-    "start_date": "2026-12-25",
-    "end_date": "2027-01-01",
-    "value": "",
-    "requirements": [],
-    "description": "Epic Game Store 100% off 限免: Sea of Stars",
-    "tags": [
-      "blog",
-      "IsThereAnyDeal"
-    ],
-    "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-25",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
-    "id": "itch-io-to-all-ends-e2fb36e6f8",
-    "title": "[itch.io] To All Ends（限免）",
-    "category": "games",
-    "source_url": "https://thru2am.itch.io/to-all-ends",
-    "claim_url": "https://thru2am.itch.io/to-all-ends",
-    "start_date": "2026-12-25",
-    "end_date": "2027-01-01",
-    "value": "",
-    "requirements": [],
-    "description": "itch.io 限时免费: To All Ends",
-    "tags": [
-      "blog",
-      "itch.io"
-    ],
-    "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-30",
-    "status": "active",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
-  },
-  {
     "id": "epic-game-store-deathloop-e44150621b",
     "title": "[Epic Game Store] DEATHLOOP（限免）",
     "category": "games",
@@ -2668,9 +2690,9 @@
     "discovered_at": "2026-12-26",
     "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "epic-game-store-the-seven-enc-dfd13b4047",
@@ -2690,9 +2712,9 @@
     "discovered_at": "2026-12-26",
     "last_seen": "2026-12-26",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "epic-game-store-together-afte-cd41366fe5",
@@ -2712,9 +2734,9 @@
     "discovered_at": "2026-12-26",
     "last_seen": "2026-12-27",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-insomnia-christmas-402d91d284",
@@ -2732,11 +2754,11 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-26",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-02",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-benboquest-69f339be17",
@@ -2756,9 +2778,9 @@
     "discovered_at": "2026-12-26",
     "last_seen": "2026-12-29",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "epic-game-store-unbeatable-0685bee078",
@@ -2778,9 +2800,9 @@
     "discovered_at": "2026-12-27",
     "last_seen": "2026-12-27",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "epic-game-store-the-seven-enc-5aa8c4eb87",
@@ -2800,9 +2822,9 @@
     "discovered_at": "2026-12-27",
     "last_seen": "2026-12-30",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-ages-of-conflict-a7655afb2c",
@@ -2820,10 +2842,29 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-02",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
+    "days_left": 1
+  },
+  {
+    "id": "steam-free-company-demo-c785a079c0",
+    "title": "Steam 免费周末: Free Company Demo",
+    "category": "games",
+    "source_url": "https://store.steampowered.com/app/5978980",
+    "claim_url": "https://store.steampowered.com/app/5978980",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-04",
+    "value": "",
+    "requirements": [],
+    "description": "Steam Store | 分类: 即将推出",
+    "tags": [],
+    "discovered_at": "2027-01-01T21:55:15.740623+08:00",
+    "last_seen": "2027-01-01",
+    "status": "active",
+    "progress_pct": 50.0,
+    "total_days": 4,
     "days_left": 2
   },
   {
@@ -2842,11 +2883,11 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-29",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-02",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "epic-game-store-two-skateboar-dade924f1b",
@@ -2866,9 +2907,9 @@
     "discovered_at": "2026-12-29",
     "last_seen": "2026-12-30",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "epic-game-store-alien-isolati-98475cbcd7",
@@ -2888,9 +2929,9 @@
     "discovered_at": "2026-12-29",
     "last_seen": "2026-12-29",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "itch-io-mycopsychosys-45099ddf1b",
@@ -2910,9 +2951,9 @@
     "discovered_at": "2026-12-29",
     "last_seen": "2026-12-29",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "epic-game-store-alien-isolati-b071278e31",
@@ -2932,9 +2973,9 @@
     "discovered_at": "2026-12-30",
     "last_seen": "2026-12-30",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "epic-game-store-the-survivali-d39db574cb",
@@ -2954,9 +2995,9 @@
     "discovered_at": "2026-12-30",
     "last_seen": "2026-12-30",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "epic-game-store-two-skateboar-7a37916629",
@@ -2974,11 +3015,11 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-30",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-02",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "epic-2-c44c4e8654",
@@ -2995,9 +3036,9 @@
     "discovered_at": "2026-10-19T11:17:11.082882+08:00",
     "last_seen": "2026-12-09",
     "status": "active",
-    "progress_pct": 79.3,
+    "progress_pct": 82.8,
     "total_days": 29,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "epic-bread-and-fred-288ff839ce",
@@ -3014,9 +3055,9 @@
     "discovered_at": "2026-11-24T13:18:45.211585+08:00",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 79.3,
+    "progress_pct": 82.8,
     "total_days": 29,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "epic-game-store-another-crab-a3086ec068",
@@ -3036,9 +3077,9 @@
     "discovered_at": "2026-12-31",
     "last_seen": "2026-12-31",
     "status": "active",
-    "progress_pct": 25.0,
+    "progress_pct": 37.5,
     "total_days": 8,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "itch-io-glory-hunters-a3bfb1defb",
@@ -3056,11 +3097,11 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-31",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-02",
     "status": "active",
-    "progress_pct": 25.0,
+    "progress_pct": 37.5,
     "total_days": 8,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "itch-io-ragbox-fbd2a2abba",
@@ -3078,11 +3119,33 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-31",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-02",
     "status": "active",
-    "progress_pct": 25.0,
+    "progress_pct": 37.5,
     "total_days": 8,
-    "days_left": 6
+    "days_left": 5
+  },
+  {
+    "id": "epic-game-store-payday-3-72cdd5a975",
+    "title": "[Epic Game Store] PAYDAY 3（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/payday-3/info/",
+    "claim_url": "https://isthereanydeal.com/game/payday-3/info/",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-09",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: PAYDAY 3",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "status": "active",
+    "progress_pct": 12.5,
+    "total_days": 8,
+    "days_left": 7
   },
   {
     "id": "bug-lv-10-steam-steam-steam-10-fde4953f58",
@@ -4340,6 +4403,29 @@
     "days_left": null
   },
   {
+    "id": "lv-22-1-2-3-steam-392-3-1-2-3-e941615eff",
+    "title": "米迪拉 Lv.22 【1.2】仅剩3天！Steam冬促倒计时！查漏补缺！392款佳作！最低3元 【1.2】仅剩3天！Steam冬促倒计时！查漏补缺！392款佳作！最低3元大家新年快乐，元旦假期快乐，",
+    "category": "game-discount",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/201871416",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/201871416",
+    "start_date": "2027-01-02",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区合集帖 | game-discount",
+    "tags": [
+      "小黑盒",
+      "game-discount",
+      "合集"
+    ],
+    "discovered_at": "2027-01-02T00:00:00.000000+08:00",
+    "last_seen": "2027-01-02",
+    "status": "active",
+    "progress_pct": 100,
+    "total_days": null,
+    "days_left": null
+  },
+  {
     "id": "tokenmost-cedcebc587",
     "title": "MOSS API · 免费模型",
     "category": "ai",
@@ -4358,7 +4444,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4384,7 +4470,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4410,7 +4496,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4436,7 +4522,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4462,7 +4548,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4488,7 +4574,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4514,7 +4600,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4540,7 +4626,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4566,7 +4652,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4592,7 +4678,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4618,7 +4704,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4644,7 +4730,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4670,7 +4756,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4696,7 +4782,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4722,7 +4808,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4748,7 +4834,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4774,7 +4860,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4800,7 +4886,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4826,7 +4912,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4852,7 +4938,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4878,7 +4964,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4904,7 +4990,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4930,7 +5016,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4956,7 +5042,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -4982,7 +5068,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5008,7 +5094,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5034,7 +5120,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5060,7 +5146,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5086,7 +5172,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5112,7 +5198,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5138,7 +5224,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5164,7 +5250,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5190,7 +5276,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5216,7 +5302,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5242,7 +5328,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5268,7 +5354,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5294,7 +5380,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5320,7 +5406,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5346,7 +5432,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5372,7 +5458,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5398,7 +5484,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5424,7 +5510,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5450,7 +5536,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5476,7 +5562,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5502,7 +5588,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5528,7 +5614,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5554,7 +5640,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5580,7 +5666,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5606,7 +5692,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5632,7 +5718,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5658,7 +5744,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5684,7 +5770,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5710,7 +5796,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5736,7 +5822,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5762,7 +5848,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5788,7 +5874,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5814,7 +5900,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5840,7 +5926,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5866,7 +5952,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5892,7 +5978,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5918,7 +6004,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5944,7 +6030,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5970,7 +6056,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -5996,7 +6082,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6022,7 +6108,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6048,7 +6134,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6074,7 +6160,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6100,7 +6186,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6126,7 +6212,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6152,7 +6238,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6178,7 +6264,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6204,7 +6290,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6230,7 +6316,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6256,7 +6342,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6282,7 +6368,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6308,7 +6394,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6334,7 +6420,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6360,7 +6446,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6386,7 +6472,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6412,7 +6498,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6438,7 +6524,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6464,7 +6550,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6490,7 +6576,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6516,7 +6602,7 @@
       "CC BY 4.0"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "TokenMost",
     "progress_pct": 100,
@@ -6539,7 +6625,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6562,7 +6648,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6585,7 +6671,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6608,7 +6694,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6631,7 +6717,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6654,7 +6740,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6677,7 +6763,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6700,7 +6786,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6723,7 +6809,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6746,7 +6832,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6769,7 +6855,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6792,7 +6878,7 @@
       "免费模型"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "OpenRouter",
     "progress_pct": 100,
@@ -6817,37 +6903,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 25.0,
+    "progress_pct": 37.5,
     "total_days": 8,
-    "days_left": 6
-  },
-  {
-    "id": "gamerpower-d8813b1d77",
-    "title": "PAYDAY 3 (Epic Games)",
-    "category": "games",
-    "source_url": "https://www.gamerpower.com/payday-3-epic-games-giveaway",
-    "claim_url": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
-    "start_date": "2026-12-31",
-    "end_date": "2027-01-07",
-    "value": "游戏本体 · PC, Epic Games Store",
-    "requirements": [
-      "日期沿用 GamerPower 公告，截止时间和地区限制以商店为准。DLC 可能需要本体。"
-    ],
-    "description": "The heist is back on. PAYDAY 3 is free to keep on the Epic Games Store for a week, so grab your crew and claim it before January 7. Plan the job and pull off co-op robberies with up to three friends, just try not to trip the alarm on your way out.",
-    "tags": [
-      "GamerPower",
-      "游戏本体"
-    ],
-    "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "active",
-    "free_feed": "GamerPower",
-    "progress_pct": 25.0,
-    "total_days": 8,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "gamerpower-3f13c9f36d",
@@ -6867,12 +6928,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 75.0,
+    "progress_pct": 100,
     "total_days": 4,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "gamerpower-4b58c269ca",
@@ -6892,37 +6953,12 @@
       "DLC / 礼包"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 53.3,
+    "progress_pct": 60.0,
     "total_days": 15,
-    "days_left": 7
-  },
-  {
-    "id": "gamerpower-63e3b3400e",
-    "title": "Hotdog Killer (Itch.io)",
-    "category": "games",
-    "source_url": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
-    "claim_url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
-    "start_date": "2026-12-25",
-    "end_date": "2027-01-01",
-    "value": "游戏本体 · PC, Itch.io",
-    "requirements": [
-      "日期沿用 GamerPower 公告，截止时间和地区限制以商店为准。DLC 可能需要本体。"
-    ],
-    "description": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
-    "tags": [
-      "GamerPower",
-      "游戏本体"
-    ],
-    "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "active",
-    "free_feed": "GamerPower",
-    "progress_pct": 100,
-    "total_days": 8,
-    "days_left": 0
+    "days_left": 6
   },
   {
     "id": "gamerpower-744482d615",
@@ -6942,12 +6978,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 66.7,
+    "progress_pct": 75.0,
     "total_days": 12,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "gamerpower-37c501eba6",
@@ -6967,37 +7003,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 66.7,
+    "progress_pct": 75.0,
     "total_days": 12,
-    "days_left": 4
-  },
-  {
-    "id": "gamerpower-0b68a55ce3",
-    "title": "Liminal Lane (itch.io)",
-    "category": "games",
-    "source_url": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
-    "claim_url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
-    "start_date": "2026-12-23",
-    "end_date": "2027-01-01",
-    "value": "游戏本体 · PC, Itch.io, DRM-Free",
-    "requirements": [
-      "日期沿用 GamerPower 公告，截止时间和地区限制以商店为准。DLC 可能需要本体。"
-    ],
-    "description": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
-    "tags": [
-      "GamerPower",
-      "游戏本体"
-    ],
-    "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "active",
-    "free_feed": "GamerPower",
-    "progress_pct": 100,
-    "total_days": 10,
-    "days_left": 0
+    "days_left": 3
   },
   {
     "id": "gamerpower-781067b179",
@@ -7017,12 +7028,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 71.4,
+    "progress_pct": 78.6,
     "total_days": 14,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "gamerpower-1f12fac7e6",
@@ -7042,37 +7053,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 71.4,
+    "progress_pct": 78.6,
     "total_days": 14,
-    "days_left": 4
-  },
-  {
-    "id": "gamerpower-916c9dfd03",
-    "title": "Liminal Space Holiday (Itch.io)",
-    "category": "games",
-    "source_url": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
-    "claim_url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
-    "start_date": "2026-12-23",
-    "end_date": "2027-01-01",
-    "value": "游戏本体 · PC, Itch.io, DRM-Free",
-    "requirements": [
-      "日期沿用 GamerPower 公告，截止时间和地区限制以商店为准。DLC 可能需要本体。"
-    ],
-    "description": "Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.",
-    "tags": [
-      "GamerPower",
-      "游戏本体"
-    ],
-    "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "active",
-    "free_feed": "GamerPower",
-    "progress_pct": 100,
-    "total_days": 10,
-    "days_left": 0
+    "days_left": 3
   },
   {
     "id": "gamerpower-f900d16855",
@@ -7092,37 +7078,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 2.7,
+    "progress_pct": 2.9,
     "total_days": 374,
-    "days_left": 364
-  },
-  {
-    "id": "gamerpower-6c309bb545",
-    "title": "The Lost Painter (itchio)",
-    "category": "games",
-    "source_url": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
-    "claim_url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
-    "start_date": "2026-12-23",
-    "end_date": "2027-01-01",
-    "value": "游戏本体 · PC, Itch.io, DRM-Free",
-    "requirements": [
-      "日期沿用 GamerPower 公告，截止时间和地区限制以商店为准。DLC 可能需要本体。"
-    ],
-    "description": "Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.",
-    "tags": [
-      "GamerPower",
-      "游戏本体"
-    ],
-    "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "active",
-    "free_feed": "GamerPower",
-    "progress_pct": 100,
-    "total_days": 10,
-    "days_left": 0
+    "days_left": 363
   },
   {
     "id": "gamerpower-38f4ac2926",
@@ -7142,12 +7103,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 71.4,
+    "progress_pct": 78.6,
     "total_days": 14,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "gamerpower-50c1e0dccc",
@@ -7167,12 +7128,12 @@
       "DLC / 礼包"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 84.2,
+    "progress_pct": 89.5,
     "total_days": 19,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "gamerpower-ad13d0f388",
@@ -7192,12 +7153,12 @@
       "DLC / 礼包"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 84.2,
+    "progress_pct": 89.5,
     "total_days": 19,
-    "days_left": 3
+    "days_left": 2
   },
   {
     "id": "gamerpower-2c706e7cab",
@@ -7217,12 +7178,12 @@
       "DLC / 礼包"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 72.7,
+    "progress_pct": 77.3,
     "total_days": 22,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "gamerpower-6fce1dbe1d",
@@ -7242,12 +7203,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 90.0,
+    "progress_pct": 95.0,
     "total_days": 20,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "gamerpower-893f2122b4",
@@ -7267,12 +7228,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 84.6,
+    "progress_pct": 88.5,
     "total_days": 26,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "gamerpower-a954ede763",
@@ -7292,12 +7253,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 75.0,
+    "progress_pct": 78.1,
     "total_days": 32,
-    "days_left": 8
+    "days_left": 7
   },
   {
     "id": "gamerpower-3a04c2486b",
@@ -7317,12 +7278,12 @@
       "游戏本体"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 75.0,
+    "progress_pct": 78.1,
     "total_days": 32,
-    "days_left": 8
+    "days_left": 7
   },
   {
     "id": "gamerpower-8e3992faa2",
@@ -7342,37 +7303,12 @@
       "DLC / 礼包"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 70.6,
+    "progress_pct": 73.5,
     "total_days": 34,
-    "days_left": 10
-  },
-  {
-    "id": "gamerpower-844bfda734",
-    "title": "Sleep Demon (Itchio)",
-    "category": "games",
-    "source_url": "https://www.gamerpower.com/sleep-demon-itchio-giveaway",
-    "claim_url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
-    "start_date": "2026-07-01",
-    "end_date": "2027-01-01",
-    "value": "游戏本体 · PC, Itch.io, DRM-Free",
-    "requirements": [
-      "日期沿用 GamerPower 公告，截止时间和地区限制以商店为准。DLC 可能需要本体。"
-    ],
-    "description": "Download Sleep Demon for free on Itch.io, a indie single player walking simulator game about sleep paralysis.",
-    "tags": [
-      "GamerPower",
-      "游戏本体"
-    ],
-    "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
-    "status": "active",
-    "free_feed": "GamerPower",
-    "progress_pct": 100,
-    "total_days": 185,
-    "days_left": 0
+    "days_left": 9
   },
   {
     "id": "gamerpower-3c1a39b55a",
@@ -7392,11 +7328,11 @@
       "DLC / 礼包"
     ],
     "discovered_at": "2027-01-01",
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "status": "active",
     "free_feed": "GamerPower",
-    "progress_pct": 34.6,
+    "progress_pct": 34.8,
     "total_days": 558,
-    "days_left": 365
+    "days_left": 364
   }
 ]
