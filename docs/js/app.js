@@ -91,7 +91,7 @@
     else if (currentFilter !== "all") list = list.filter(a => a.category === currentFilter);
     // 排序：active 优先
     const order = { active: 0, upcoming: 1, ended: 2 };
-    list.sort((a, b) => (order[a.status] - order[b.status]) || ((a.end_date || "").localeCompare(b.end_date || "")));
+    list.sort((a, b) => (order[a.status] - order[b.status]) || ((a.end_date || "9999").localeCompare(b.end_date || "9999")));
     return list;
   }
 
@@ -99,7 +99,7 @@
     const root = document.getElementById("timeline");
     const showEnded = document.getElementById("showEnded").checked;
     const showUpcoming = document.getElementById("showUpcoming").checked;
-    let list = getFiltered();
+    let list = getFiltered().filter(a => a.start_date && a.end_date);
     if (!showEnded) list = list.filter(a => a.status !== "ended");
     if (!showUpcoming) list = list.filter(a => a.status !== "upcoming");
 
@@ -186,7 +186,8 @@
       const statusLabel = { active: "🟢 进行中", upcoming: "🟡 即将开始", ended: "⚫ 已结束" }[a.status] || a.status;
       const claimUrl = a.claim_url || a.source_url || "#";
       const sourceUrl = a.source_url || "#";
-      const time = `${fmtDate(a.start_date)} ~ ${fmtDate(a.end_date)}`;
+      const time = !a.end_date ? (a.free_feed ? "未注明截止日" : "长期免费")
+        : !a.start_date ? `截至 ${fmtDate(a.end_date)}` : `${fmtDate(a.start_date)} ~ ${fmtDate(a.end_date)}`;
       const progress = a.progress_pct || 0;
       const daysLeft = a.days_left;
       const totalDays = a.total_days;

@@ -589,6 +589,10 @@ def finalize() -> int:
     log("归档过期活动...")
     archive_expired()
 
+    # 每日一次，用最新快照刷新不适合永久合并的免费目录。
+    from free_feeds import refresh_feeds
+    refresh_feeds()
+
     # 生成前端数据
     log("生成前端数据...")
     generate_docs_data()

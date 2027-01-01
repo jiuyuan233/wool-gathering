@@ -65,6 +65,8 @@ def _all_activities() -> list[dict]:
     for cat in CATEGORIES:
         data = load_json(DATA_DIR / cat / "activities.json") or []
         out.extend(data)
+    from free_feeds import current_offers
+    out += list(current_offers(out, today_bj()))
     return out
 
 
@@ -140,9 +142,9 @@ def _md_table(acts: list[dict]) -> str:
         # end_date 为空 = 长期免费（如开源工具），不显示假日期
         end = a.get("end_date")
         if end:
-            time_str = f"{a.get('start_date') or '?'} ~ {end}"
+            time_str = f"{a['start_date']} ~ {end}" if a.get("start_date") else f"截至 {end}"
         else:
-            time_str = "长期免费"
+            time_str = "未注明截止日" if a.get("free_feed") else "长期免费"
         dl = a.get("days_left")
         left = f"{dl} 天" if dl is not None else "—"
         url = a.get("claim_url") or a.get("source_url") or ""
@@ -192,7 +194,7 @@ def generate_readme() -> None:
     """读取 scripts/readme_template.md，替换占位符后写入 README.md。
 
     分类活动按两大超级分区组织：
-    - 🆓 纯免费（open-source + games + drive）：完全免费、0 元可领取
+    - 🆓 纯免费（独立免费目录 + open-source + games + drive）：完全免费、0 元可领取
     - 💰 打折优惠（ai + shopping + video-vip + netdisk-vip + game-discount）：有折扣但仍需付费
 
     已结束（ended）活动不进 README：finalize 阶段 archive_expired() 会把它们归档到
@@ -212,11 +214,12 @@ def generate_readme() -> None:
     sections: list[str] = []
 
     # 🆓 纯免费
-    free_acts = [a for a in acts if a["category"] in FREE_CATS]
+    free_acts = [a for a in acts if a["category"] in FREE_CATS or a.get("free_feed")]
     free_active = sum(1 for a in free_acts if a["status"] == "active")
     sections.append(f"### 🆓 纯免费（{len(free_acts)} 条，活跃 {free_active}）\n")
-    sections.append("> 完全免费、0 元可领取的项目\n")
-    for cat in FREE_CATS:
+    sections.append("> 领取资格、试用期和超额计费以官方说明为准。游戏 DLC 可能需要本体。\n")
+    sections.append("> 来源：[TokenMost](https://github.com/KJAI123/free-ai-tokens)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，已筛选、整理）、[OpenRouter](https://openrouter.ai/models)、[GamerPower](https://www.gamerpower.com/)。\n")
+    for cat in ["ai", *FREE_CATS]:
         cat_acts = [a for a in free_acts if a["category"] == cat]
         if not cat_acts:
             continue
@@ -226,7 +229,7 @@ def generate_readme() -> None:
             sections.append(f"#### {CAT_EMOJI[cat]} {CAT_LABEL[cat]}（{len(cat_acts)} 条）\n\n" + _md_table(cat_acts))
 
     # 💰 打折优惠
-    discount_acts = [a for a in acts if a["category"] in DISCOUNT_CATS]
+    discount_acts = [a for a in acts if a["category"] in DISCOUNT_CATS and not a.get("free_feed")]
     discount_active = sum(1 for a in discount_acts if a["status"] == "active")
     sections.append(f"\n### 💰 打折优惠（{len(discount_acts)} 条，活跃 {discount_active}）\n")
     sections.append("> 有折扣但仍需付费的项目\n")
@@ -253,6 +256,7 @@ def generate_readme() -> None:
     pages_url = _guess_pages_url()
     readme = (
         template
+        .replace("{{FEED_COUNT}}", str(sum(bool(a.get("free_feed")) for a in active)))
         .replace("{{PAGES_URL}}", pages_url)
         .replace("{{GENERATED_AT}}", now_bj().strftime("%Y-%m-%d %H:%M"))
         .replace("{{ACTIVE_COUNT}}", str(len(active)))
