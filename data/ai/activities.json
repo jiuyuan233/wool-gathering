@@ -76,101 +76,6 @@
     "status": "active"
   },
   {
-    "id": "racknerd-vps-9dd1f327e1",
-    "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/p/racknerd",
-    "claim_url": "https://www.iplaysoft.com/p/racknerd",
-    "start_date": "2026-12-02",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-31",
-    "status": "active"
-  },
-  {
-    "id": "12-6-fences-7-start11-unfold-80b2db7ee7",
-    "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/news/6671",
-    "claim_url": "https://www.iplaysoft.com/news/6671",
-    "start_date": "2026-12-14",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-14",
-    "last_seen": "2026-12-31",
-    "status": "active"
-  },
-  {
-    "id": "vmware-workstation-pro-26h2-20f50315fe",
-    "title": "VMware Workstation Pro 26H2 - 最新免费虚拟机软件专业版 (中文汉化版 / 免激活)",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/vmware-workstation.html",
-    "claim_url": "https://www.iplaysoft.com/vmware-workstation.html",
-    "start_date": "2026-12-22",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-31",
-    "status": "active"
-  },
-  {
-    "id": "vmware-fusion-pro-26h2-mac-m-w-fa6b5c0204",
-    "title": "VMWare Fusion Pro 26H2 - 最新苹果 Mac 免费虚拟机 (支持M芯片 / Win11 ARM)",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/vmware-fusion.html",
-    "claim_url": "https://www.iplaysoft.com/vmware-fusion.html",
-    "start_date": "2026-12-22",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-22",
-    "last_seen": "2026-12-31",
-    "status": "active"
-  },
-  {
-    "id": "fences-7-windows-4921689a8f",
-    "title": "Fences 7 最新版激活码优惠！永久解决 Windows 桌面图标杂乱",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/p/fences7",
-    "claim_url": "https://www.iplaysoft.com/p/fences7",
-    "start_date": "2026-12-25",
-    "end_date": "2027-01-07",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-12-25",
-    "last_seen": "2026-12-31",
-    "status": "active"
-  },
-  {
     "id": "gog-0260b3309d",
     "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
     "category": "ai",
@@ -190,13 +95,108 @@
     "status": "active"
   },
   {
+    "id": "racknerd-vps-9dd1f327e1",
+    "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/p/racknerd",
+    "claim_url": "https://www.iplaysoft.com/p/racknerd",
+    "start_date": "2026-12-02",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "12-6-fences-7-start11-unfold-80b2db7ee7",
+    "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/news/6671",
+    "claim_url": "https://www.iplaysoft.com/news/6671",
+    "start_date": "2026-12-14",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-14",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "vmware-workstation-pro-26h2-20f50315fe",
+    "title": "VMware Workstation Pro 26H2 - 最新免费虚拟机软件专业版 (中文汉化版 / 免激活)",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/vmware-workstation.html",
+    "claim_url": "https://www.iplaysoft.com/vmware-workstation.html",
+    "start_date": "2026-12-22",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "vmware-fusion-pro-26h2-mac-m-w-fa6b5c0204",
+    "title": "VMWare Fusion Pro 26H2 - 最新苹果 Mac 免费虚拟机 (支持M芯片 / Win11 ARM)",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/vmware-fusion.html",
+    "claim_url": "https://www.iplaysoft.com/vmware-fusion.html",
+    "start_date": "2026-12-22",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-22",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "fences-7-windows-4921689a8f",
+    "title": "Fences 7 最新版激活码优惠！永久解决 Windows 桌面图标杂乱",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/p/fences7",
+    "claim_url": "https://www.iplaysoft.com/p/fences7",
+    "start_date": "2026-12-25",
+    "end_date": "2027-01-08",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-25",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
     "id": "epic-3-24-799e368a54",
     "title": "赛博领鸡蛋：Epic 免费送《纪念碑谷 3》，仅限 24 小时",
     "category": "ai",
     "source_url": "https://www.appinn.com/epic-monument-valley-3-free/",
     "claim_url": "https://www.appinn.com/epic-monument-valley-3-free/",
     "start_date": "2026-12-28",
-    "end_date": "2027-01-07",
+    "end_date": "2027-01-08",
     "value": "",
     "requirements": [],
     "description": "来源: 小众软件",
@@ -205,7 +205,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-28",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {

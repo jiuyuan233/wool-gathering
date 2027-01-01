@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {
@@ -462,7 +462,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-02",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {
@@ -557,7 +557,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-08",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {
@@ -595,7 +595,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-13",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {
@@ -804,7 +804,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {
@@ -842,7 +842,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {
@@ -899,7 +899,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {
@@ -918,7 +918,7 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-12-28",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {
@@ -937,7 +937,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-28",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {
@@ -956,7 +956,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-29",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "status": "active"
   },
   {
@@ -975,7 +975,26 @@
       "小众软件"
     ],
     "discovered_at": "2026-12-30",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
+    "status": "active"
+  },
+  {
+    "id": "0-12-viewrs-win-mac-linux-547c48026b",
+    "title": "启动仅 0.12 秒！“秒开”看图工具 ViewRS ！小巧免费开源跨平台 (Win/Mac/Linux)",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/viewrs.html",
+    "claim_url": "https://www.iplaysoft.com/viewrs.html",
+    "start_date": "2027-01-01",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2027-01-01",
+    "last_seen": "2027-01-01",
     "status": "active"
   }
 ]
